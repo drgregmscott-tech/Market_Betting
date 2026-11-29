@@ -1,9 +1,9 @@
-# Pipeline Digest -- 2026-11-29T01:14:05Z
+# Pipeline Digest -- 2026-11-29T13:14:51Z
 
 ## Run summary
-- Ingestion: 37652 rows (PrizePicks OK, Underdog OK)
-- Estimation: 37652 rows estimated (from 37652 ingested props)
-- CLV logging: 14 newly flagged, 0 newly closed, 83 still open (112513 total ever logged)
+- Ingestion: 36033 rows (PrizePicks OK, Underdog OK)
+- Estimation: 36033 rows estimated (from 36033 ingested props)
+- CLV logging: 1 newly flagged, 0 newly closed, 82 still open (112514 total ever logged)
 
 ## Currently open flags
 Sizing is a manual step (sizing_engine.py, Session 2.6) -- this table is what to scan to pick a pair worth sizing.
@@ -11,8 +11,8 @@ Sizing is a manual step (sizing_engine.py, Session 2.6) -- this table is what to
 | flag_id | platform | player_name | stat_type | flagged_side | first_flagged_edge | first_flagged_at | game_start_time |
 |---|---|---|---|---|---|---|---|
 | prizepicks|17371820 | prizepicks | Anthony Richardson Sr. | Pass Yards | under | 0.35094246505677495 | 2026-11-24T14:47:41Z | 2026-11-29T13:00:00.000-05:00 |
-| prizepicks|17564817 | prizepicks | J.J. McCarthy | Pass+Rush+Rec TDs | under | 0.35094246505677495 | 2026-11-28T07:42:51Z | 2026-11-29T13:00:00.000-05:00 |
 | prizepicks|17572778 | prizepicks | Jake Moody | Fantasy Score | under | 0.35094246505677495 | 2026-11-28T07:42:51Z | 2026-11-29T13:00:00.000-05:00 |
+| prizepicks|17564817 | prizepicks | J.J. McCarthy | Pass+Rush+Rec TDs | under | 0.35094246505677495 | 2026-11-28T07:42:51Z | 2026-11-29T13:00:00.000-05:00 |
 | prizepicks|17433884 | prizepicks | Baker Mayfield | Pass+Rush+Rec TDs | under | 0.33619322591662215 | 2026-11-25T00:43:43Z | 2026-11-30T20:15:00.000-05:00 |
 | prizepicks|17588547 | prizepicks | Simi Fehoko | Recs | under | 0.3326557485877636 | 2026-11-29T01:15:43Z | 2026-11-29T16:25:00.000-05:00 |
 | prizepicks|17371817 | prizepicks | Michael Penix Jr. | Pass Yards | under | 0.3322469500724762 | 2026-11-24T14:47:41Z | 2026-11-29T13:00:00.000-05:00 |
@@ -28,7 +28,6 @@ Sizing is a manual step (sizing_engine.py, Session 2.6) -- this table is what to
 | prizepicks|17372148 | prizepicks | Jordyn Tyson | Rec Yards | under | 0.17546756736578828 | 2026-11-24T14:47:41Z | 2026-11-29T13:00:00.000-05:00 |
 | prizepicks|17565600 | prizepicks | Simi Fehoko | Rec Targets | under | 0.16596914229116055 | 2026-11-28T07:42:51Z | 2026-11-29T16:25:00.000-05:00 |
 | prizepicks|17565645 | prizepicks | Josh Cameron | Rec Targets | under | 0.16576211439261157 | 2026-11-28T07:42:51Z | 2026-11-29T13:00:00.000-05:00 |
-| prizepicks|17588537 | prizepicks | Anthony Gould | Recs | under | 0.16529141562474525 | 2026-11-29T01:15:43Z | 2026-11-29T13:00:00.000-05:00 |
 | prizepicks|17492664 | prizepicks | Anthony Gould | Recs | under | 0.16518930019593403 | 2026-11-26T00:22:01Z | 2026-11-29T13:00:00.000-05:00 |
 | prizepicks|17588538 | prizepicks | Jakobi Meyers | Recs | under | 0.16054965284965528 | 2026-11-29T01:15:43Z | 2026-11-29T13:00:00.000-05:00 |
 | prizepicks|17565638 | prizepicks | Deion Burks | Rec Targets | under | 0.14601428224317403 | 2026-11-28T07:42:51Z | 2026-11-29T13:00:00.000-05:00 |
@@ -75,13 +74,13 @@ Sizing is a manual step (sizing_engine.py, Session 2.6) -- this table is what to
 | prizepicks|17492667 | prizepicks | Chimere Dike | Recs | under | 0.054578030690095924 | 2026-11-26T00:22:01Z | 2026-11-29T13:00:00.000-05:00 |
 | prizepicks|17372152 | prizepicks | Trey McBride | Rec Yards | under | 0.05443598118688209 | 2026-11-24T14:47:41Z | 2026-11-29T16:25:00.000-05:00 |
 | prizepicks|17565610 | prizepicks | Rashod Bateman | Rec Targets | under | 0.046406948782009017 | 2026-11-28T07:42:51Z | 2026-11-29T13:00:00.000-05:00 |
-| prizepicks|17495355 | prizepicks | Josiah Freeman | Recs | under | 0.04620563052488713 | 2026-11-29T01:15:43Z | 2026-11-28T22:00:00.000-05:00 |
 | prizepicks|17588668 | prizepicks | Kimani Vidal | Rec Targets | under | 0.04564768071387182 | 2026-11-29T01:15:43Z | 2026-11-29T16:05:00.000-05:00 |
 | prizepicks|17588548 | prizepicks | Antonio Williams | Recs | under | 0.04499620707886509 | 2026-11-29T01:15:43Z | 2026-11-29T16:25:00.000-05:00 |
 | prizepicks|17565751 | prizepicks | Stefon Diggs | Rec Targets | under | 0.04436378997402801 | 2026-11-28T07:42:51Z | 2026-11-29T16:25:00.000-05:00 |
 | prizepicks|17372147 | prizepicks | Chris Olave | Rec Yards | under | 0.04392985951025752 | 2026-11-24T14:47:41Z | 2026-11-29T13:00:00.000-05:00 |
 | prizepicks|17492663 | prizepicks | Drake London | Recs | under | 0.043057861482137194 | 2026-11-26T00:22:01Z | 2026-11-29T13:00:00.000-05:00 |
 | prizepicks|17565719 | prizepicks | Jordyn Tyson | Rec Targets | under | 0.042183584880765346 | 2026-11-28T07:42:51Z | 2026-11-29T13:00:00.000-05:00 |
+| prizepicks|17587431 | prizepicks | Evan McPherson | Kicking Points | under | 0.042060568615327476 | 2026-11-29T13:18:09Z | 2026-11-29T13:00:00.000-05:00 |
 | prizepicks|17565625 | prizepicks | Harold Fannin Jr. | Rec Targets | under | 0.041627709557591985 | 2026-11-28T07:42:51Z | 2026-11-29T20:20:00.000-05:00 |
 | prizepicks|17588552 | prizepicks | Mike Evans | Recs | under | 0.03936995572105639 | 2026-11-29T01:15:43Z | 2026-11-29T16:25:00.000-05:00 |
 | prizepicks|17565744 | prizepicks | Elic Ayomanor | Rec Targets | under | 0.036664858918087795 | 2026-11-28T07:42:51Z | 2026-11-29T13:00:00.000-05:00 |
