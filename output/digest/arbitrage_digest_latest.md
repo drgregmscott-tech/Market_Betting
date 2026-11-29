@@ -1,8 +1,8 @@
-# Arbitrage Pipeline Digest -- 2026-11-28T20:55:39Z
+# Arbitrage Pipeline Digest -- 2026-11-29T21:18:58Z
 
 ## Run summary
-- Kalshi ingestion: 3222 rows kept (762 target series, 95 down-ballot)
-- Polymarket ingestion: 23511 rows
+- Kalshi ingestion: 3247 rows kept (762 target series, 95 down-ballot)
+- Polymarket ingestion: 23618 rows
 - Venue matching: 10 candidate pairs (0 elections-wide)
 - Detection: 1 flags (0 single-venue, 1 cross-venue) from 10 candidate pairs checked
 
