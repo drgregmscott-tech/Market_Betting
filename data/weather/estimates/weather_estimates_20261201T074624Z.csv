@@ -1,0 +1,361 @@
+series_ticker,market_ticker,city_label,station_id,target_date,strike_type,floor_strike,cap_strike,yes_bid,yes_ask,no_bid,no_ask,forecast_kind,forecast_value_f,lead_days,model_sigma_f,sigma_source,model_prob_yes,model_status,pulled_at
+KXLOWTLAX,KXLOWTLAX-26DEC01-T60,Lowest Temperature in LA,KLAX,2026-12-01,greater,60.0,,0.02,0.06,0.94,0.98,min,62.0,0,1.93,real_measured,0.8502,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTLAX,KXLOWTLAX-26DEC01-T53,Lowest Temperature in LA,KLAX,2026-12-01,less,,53.0,0.01,0.02,0.98,0.99,min,62.0,0,1.93,real_measured,0.0,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTLAX,KXLOWTLAX-26DEC01-B59.5,Lowest Temperature in LA,KLAX,2026-12-01,between,59.0,60.0,0.05,0.12,0.88,0.95,min,62.0,0,1.93,real_measured,0.0899,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTLAX,KXLOWTLAX-26DEC01-B57.5,Lowest Temperature in LA,KLAX,2026-12-01,between,57.0,58.0,0.31,0.42,0.58,0.69,min,62.0,0,1.93,real_measured,0.0143,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTLAX,KXLOWTLAX-26DEC01-B55.5,Lowest Temperature in LA,KLAX,2026-12-01,between,55.0,56.0,0.29,0.61,0.39,0.71,min,62.0,0,1.93,real_measured,0.0008,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTLAX,KXLOWTLAX-26DEC01-B53.5,Lowest Temperature in LA,KLAX,2026-12-01,between,53.0,54.0,0.04,0.06,0.94,0.96,min,62.0,0,1.93,real_measured,0.0,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTLAX,KXLOWTLAX-26NOV30-T63,Lowest Temperature in LA,KLAX,2026-11-30,greater,63.0,,0.0,0.01,0.99,1.0,min,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXLOWTLAX,KXLOWTLAX-26NOV30-T56,Lowest Temperature in LA,KLAX,2026-11-30,less,,56.0,0.0,0.01,0.99,1.0,min,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXLOWTLAX,KXLOWTLAX-26NOV30-B62.5,Lowest Temperature in LA,KLAX,2026-11-30,between,62.0,63.0,0.97,0.98,0.02,0.03,min,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXLOWTLAX,KXLOWTLAX-26NOV30-B60.5,Lowest Temperature in LA,KLAX,2026-11-30,between,60.0,61.0,0.01,0.03,0.97,0.99,min,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXLOWTLAX,KXLOWTLAX-26NOV30-B58.5,Lowest Temperature in LA,KLAX,2026-11-30,between,58.0,59.0,0.0,0.02,0.98,1.0,min,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXLOWTLAX,KXLOWTLAX-26NOV30-B56.5,Lowest Temperature in LA,KLAX,2026-11-30,between,56.0,57.0,0.0,0.01,0.99,1.0,min,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXLOWTDC,KXLOWTDC-26DEC01-T37,Lowest Temperature DC ,KDCA,2026-12-01,greater,37.0,,0.15,0.38,0.62,0.85,min,37.0,0,1.93,real_measured,0.5,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTDC,KXLOWTDC-26DEC01-T30,Lowest Temperature DC ,KDCA,2026-12-01,less,,30.0,0.0,0.01,0.99,1.0,min,37.0,0,1.93,real_measured,0.0001,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTDC,KXLOWTDC-26DEC01-B36.5,Lowest Temperature DC ,KDCA,2026-12-01,between,36.0,37.0,0.34,0.5,0.5,0.66,min,37.0,0,1.93,real_measured,0.198,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTDC,KXLOWTDC-26DEC01-B34.5,Lowest Temperature DC ,KDCA,2026-12-01,between,34.0,35.0,0.2,0.53,0.47,0.8,min,37.0,0,1.93,real_measured,0.0899,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTDC,KXLOWTDC-26DEC01-B32.5,Lowest Temperature DC ,KDCA,2026-12-01,between,32.0,33.0,0.01,0.02,0.98,0.99,min,37.0,0,1.93,real_measured,0.0143,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTDC,KXLOWTDC-26DEC01-B30.5,Lowest Temperature DC ,KDCA,2026-12-01,between,30.0,31.0,0.0,0.01,0.99,1.0,min,37.0,0,1.93,real_measured,0.0008,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTHOU,KXHIGHTHOU-26DEC01-T79,Daily High Temperature Houston,KHOU,2026-12-01,greater,79.0,,0.0,0.01,0.99,1.0,max,65.0,0,1.93,real_measured,0.0,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTHOU,KXHIGHTHOU-26DEC01-T72,Daily High Temperature Houston,KHOU,2026-12-01,less,,72.0,0.01,0.02,0.98,0.99,max,65.0,0,1.93,real_measured,0.9999,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTHOU,KXHIGHTHOU-26DEC01-B78.5,Daily High Temperature Houston,KHOU,2026-12-01,between,78.0,79.0,0.0,0.02,0.98,1.0,max,65.0,0,1.93,real_measured,0.0,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTHOU,KXHIGHTHOU-26DEC01-B76.5,Daily High Temperature Houston,KHOU,2026-12-01,between,76.0,77.0,0.09,0.1,0.9,0.91,max,65.0,0,1.93,real_measured,0.0,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTHOU,KXHIGHTHOU-26DEC01-B74.5,Daily High Temperature Houston,KHOU,2026-12-01,between,74.0,75.0,0.72,0.73,0.27,0.28,max,65.0,0,1.93,real_measured,0.0,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTHOU,KXHIGHTHOU-26DEC01-B72.5,Daily High Temperature Houston,KHOU,2026-12-01,between,72.0,73.0,0.19,0.2,0.8,0.81,max,65.0,0,1.93,real_measured,0.0001,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTBOS,KXHIGHTBOS-26DEC01-T48,Boston Maximum Daily Temperature,KBOS,2026-12-01,greater,48.0,,0.0,0.01,0.99,1.0,max,47.0,0,1.93,real_measured,0.302,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTBOS,KXHIGHTBOS-26DEC01-T41,Boston Maximum Daily Temperature,KBOS,2026-12-01,less,,41.0,0.0,0.01,0.99,1.0,max,47.0,0,1.93,real_measured,0.0009,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTBOS,KXHIGHTBOS-26DEC01-B47.5,Boston Maximum Daily Temperature,KBOS,2026-12-01,between,47.0,48.0,0.14,0.15,0.85,0.86,max,47.0,0,1.93,real_measured,0.198,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTBOS,KXHIGHTBOS-26DEC01-B45.5,Boston Maximum Daily Temperature,KBOS,2026-12-01,between,45.0,46.0,0.79,0.8,0.2,0.21,max,47.0,0,1.93,real_measured,0.1522,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTBOS,KXHIGHTBOS-26DEC01-B43.5,Boston Maximum Daily Temperature,KBOS,2026-12-01,between,43.0,44.0,0.08,0.09,0.91,0.92,max,47.0,0,1.93,real_measured,0.0408,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTBOS,KXHIGHTBOS-26DEC01-B41.5,Boston Maximum Daily Temperature,KBOS,2026-12-01,between,41.0,42.0,0.01,0.02,0.98,0.99,max,47.0,0,1.93,real_measured,0.0038,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTNYC,KXLOWTNYC-26DEC01-T41,Lowest temperature in NYC,KNYC,2026-12-01,greater,41.0,,0.02,0.1,0.9,0.98,min,40.0,0,1.93,real_measured,0.302,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTNYC,KXLOWTNYC-26DEC01-T34,Lowest temperature in NYC,KNYC,2026-12-01,less,,34.0,0.0,0.01,0.99,1.0,min,40.0,0,1.93,real_measured,0.0009,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTNYC,KXLOWTNYC-26DEC01-B40.5,Lowest temperature in NYC,KNYC,2026-12-01,between,40.0,41.0,0.65,0.73,0.27,0.35,min,40.0,0,1.93,real_measured,0.198,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTNYC,KXLOWTNYC-26DEC01-B38.5,Lowest temperature in NYC,KNYC,2026-12-01,between,38.0,39.0,0.26,0.37,0.63,0.74,min,40.0,0,1.93,real_measured,0.1522,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTNYC,KXLOWTNYC-26DEC01-B36.5,Lowest temperature in NYC,KNYC,2026-12-01,between,36.0,37.0,0.01,0.03,0.97,0.99,min,40.0,0,1.93,real_measured,0.0408,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTNYC,KXLOWTNYC-26DEC01-B34.5,Lowest temperature in NYC,KNYC,2026-12-01,between,34.0,35.0,0.0,0.01,0.99,1.0,min,40.0,0,1.93,real_measured,0.0038,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHAUS,KXHIGHAUS-26DEC01-T78,Highest temperature in Austin,KAUS,2026-12-01,greater,78.0,,0.0,0.01,0.99,1.0,max,65.0,0,1.93,real_measured,0.0,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHAUS,KXHIGHAUS-26DEC01-T71,Highest temperature in Austin,KAUS,2026-12-01,less,,71.0,0.0,0.01,0.99,1.0,max,65.0,0,1.93,real_measured,0.9991,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHAUS,KXHIGHAUS-26DEC01-B77.5,Highest temperature in Austin,KAUS,2026-12-01,between,77.0,78.0,0.01,0.02,0.98,0.99,max,65.0,0,1.93,real_measured,0.0,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHAUS,KXHIGHAUS-26DEC01-B75.5,Highest temperature in Austin,KAUS,2026-12-01,between,75.0,76.0,0.36,0.39,0.61,0.64,max,65.0,0,1.93,real_measured,0.0,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHAUS,KXHIGHAUS-26DEC01-B73.5,Highest temperature in Austin,KAUS,2026-12-01,between,73.0,74.0,0.56,0.6,0.4,0.44,max,65.0,0,1.93,real_measured,0.0,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHAUS,KXHIGHAUS-26DEC01-B71.5,Highest temperature in Austin,KAUS,2026-12-01,between,71.0,72.0,0.05,0.06,0.94,0.95,max,65.0,0,1.93,real_measured,0.0008,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHPHIL,KXHIGHPHIL-26DEC01-T52,Highest temperature in Philadelphia,KPHL,2026-12-01,greater,52.0,,0.0,0.01,0.99,1.0,max,48.0,0,1.93,real_measured,0.019,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHPHIL,KXHIGHPHIL-26DEC01-T45,Highest temperature in Philadelphia,KPHL,2026-12-01,less,,45.0,0.0,0.01,0.99,1.0,max,48.0,0,1.93,real_measured,0.0599,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHPHIL,KXHIGHPHIL-26DEC01-B51.5,Highest temperature in Philadelphia,KPHL,2026-12-01,between,51.0,52.0,0.36,0.37,0.63,0.64,max,48.0,0,1.93,real_measured,0.0408,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHPHIL,KXHIGHPHIL-26DEC01-B49.5,Highest temperature in Philadelphia,KPHL,2026-12-01,between,49.0,50.0,0.6,0.61,0.39,0.4,max,48.0,0,1.93,real_measured,0.1522,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHPHIL,KXHIGHPHIL-26DEC01-B47.5,Highest temperature in Philadelphia,KPHL,2026-12-01,between,47.0,48.0,0.04,0.07,0.93,0.96,max,48.0,0,1.93,real_measured,0.198,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHPHIL,KXHIGHPHIL-26DEC01-B45.5,Highest temperature in Philadelphia,KPHL,2026-12-01,between,45.0,46.0,0.0,0.01,0.99,1.0,max,48.0,0,1.93,real_measured,0.0899,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTMIA,KXLOWTMIA-26DEC01-T74,Lowest temperature in Miami,KMIA,2026-12-01,greater,74.0,,0.65,0.82,0.18,0.35,min,74.0,0,1.93,real_measured,0.5,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTMIA,KXLOWTMIA-26DEC01-T67,Lowest temperature in Miami,KMIA,2026-12-01,less,,67.0,0.0,0.01,0.99,1.0,min,74.0,0,1.93,real_measured,0.0001,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTMIA,KXLOWTMIA-26DEC01-B73.5,Lowest temperature in Miami,KMIA,2026-12-01,between,73.0,74.0,0.2,0.23,0.77,0.8,min,74.0,0,1.93,real_measured,0.198,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTMIA,KXLOWTMIA-26DEC01-B71.5,Lowest temperature in Miami,KMIA,2026-12-01,between,71.0,72.0,0.02,0.04,0.96,0.98,min,74.0,0,1.93,real_measured,0.0899,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTMIA,KXLOWTMIA-26DEC01-B69.5,Lowest temperature in Miami,KMIA,2026-12-01,between,69.0,70.0,0.01,0.02,0.98,0.99,min,74.0,0,1.93,real_measured,0.0143,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTMIA,KXLOWTMIA-26DEC01-B67.5,Lowest temperature in Miami,KMIA,2026-12-01,between,67.0,68.0,0.0,0.01,0.99,1.0,min,74.0,0,1.93,real_measured,0.0008,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTOKC,KXHIGHTOKC-26DEC01-T69,Oklahoma City Maximum High Temperature,KOKC,2026-12-01,greater,69.0,,0.0,0.01,0.99,1.0,max,58.0,0,1.93,real_measured,0.0,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTOKC,KXHIGHTOKC-26DEC01-T62,Oklahoma City Maximum High Temperature,KOKC,2026-12-01,less,,62.0,0.25,0.28,0.72,0.75,max,58.0,0,1.93,real_measured,0.981,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTOKC,KXHIGHTOKC-26DEC01-B68.5,Oklahoma City Maximum High Temperature,KOKC,2026-12-01,between,68.0,69.0,0.0,0.01,0.99,1.0,max,58.0,0,1.93,real_measured,0.0,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTOKC,KXHIGHTOKC-26DEC01-B66.5,Oklahoma City Maximum High Temperature,KOKC,2026-12-01,between,66.0,67.0,0.02,0.03,0.97,0.98,max,58.0,0,1.93,real_measured,0.0,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTOKC,KXHIGHTOKC-26DEC01-B64.5,Oklahoma City Maximum High Temperature,KOKC,2026-12-01,between,64.0,65.0,0.19,0.24,0.76,0.81,max,58.0,0,1.93,real_measured,0.0008,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTOKC,KXHIGHTOKC-26DEC01-B62.5,Oklahoma City Maximum High Temperature,KOKC,2026-12-01,between,62.0,63.0,0.46,0.49,0.51,0.54,max,58.0,0,1.93,real_measured,0.0143,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTPHX,KXHIGHTPHX-26DEC01-T86,Phoenix High Temperature Daily,KPHX,2026-12-01,greater,86.0,,0.0,0.01,0.99,1.0,max,76.0,0,1.93,real_measured,0.0,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTPHX,KXHIGHTPHX-26DEC01-T79,Phoenix High Temperature Daily,KPHX,2026-12-01,less,,79.0,0.03,0.05,0.95,0.97,max,76.0,0,1.93,real_measured,0.9401,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTPHX,KXHIGHTPHX-26DEC01-B85.5,Phoenix High Temperature Daily,KPHX,2026-12-01,between,85.0,86.0,0.01,0.02,0.98,0.99,max,76.0,0,1.93,real_measured,0.0,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTPHX,KXHIGHTPHX-26DEC01-B83.5,Phoenix High Temperature Daily,KPHX,2026-12-01,between,83.0,84.0,0.17,0.18,0.82,0.83,max,76.0,0,1.93,real_measured,0.0001,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTPHX,KXHIGHTPHX-26DEC01-B81.5,Phoenix High Temperature Daily,KPHX,2026-12-01,between,81.0,82.0,0.63,0.64,0.36,0.37,max,76.0,0,1.93,real_measured,0.0038,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTPHX,KXHIGHTPHX-26DEC01-B79.5,Phoenix High Temperature Daily,KPHX,2026-12-01,between,79.0,80.0,0.18,0.19,0.81,0.82,max,76.0,0,1.93,real_measured,0.0408,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTEWR,KXLOWTEWR-26DEC01-T38,"Newark, NJ (EWR) Daily Low Temp",KEWR,2026-12-01,greater,38.0,,0.1,0.5,0.5,0.9,min,38.0,0,1.93,real_measured,0.5,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTEWR,KXLOWTEWR-26DEC01-T31,"Newark, NJ (EWR) Daily Low Temp",KEWR,2026-12-01,less,,31.0,0.0,0.01,0.99,1.0,min,38.0,0,1.93,real_measured,0.0001,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTEWR,KXLOWTEWR-26DEC01-B37.5,"Newark, NJ (EWR) Daily Low Temp",KEWR,2026-12-01,between,37.0,38.0,0.35,0.71,0.29,0.65,min,38.0,0,1.93,real_measured,0.198,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTEWR,KXLOWTEWR-26DEC01-B35.5,"Newark, NJ (EWR) Daily Low Temp",KEWR,2026-12-01,between,35.0,36.0,0.04,0.64,0.36,0.96,min,38.0,0,1.93,real_measured,0.0899,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTEWR,KXLOWTEWR-26DEC01-B33.5,"Newark, NJ (EWR) Daily Low Temp",KEWR,2026-12-01,between,33.0,34.0,0.02,0.05,0.95,0.98,min,38.0,0,1.93,real_measured,0.0143,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTEWR,KXLOWTEWR-26DEC01-B31.5,"Newark, NJ (EWR) Daily Low Temp",KEWR,2026-12-01,between,31.0,32.0,0.0,0.01,0.99,1.0,min,38.0,0,1.93,real_measured,0.0008,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTMIN,KXLOWTMIN-26DEC01-T36,Low temperature Minneapolis,KMSP,2026-12-01,greater,36.0,,0.46,0.73,0.27,0.54,min,35.0,0,1.93,real_measured,0.302,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTMIN,KXLOWTMIN-26DEC01-T29,Low temperature Minneapolis,KMSP,2026-12-01,less,,29.0,0.0,0.01,0.99,1.0,min,35.0,0,1.93,real_measured,0.0009,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTMIN,KXLOWTMIN-26DEC01-B35.5,Low temperature Minneapolis,KMSP,2026-12-01,between,35.0,36.0,0.25,0.52,0.48,0.75,min,35.0,0,1.93,real_measured,0.198,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTMIN,KXLOWTMIN-26DEC01-B33.5,Low temperature Minneapolis,KMSP,2026-12-01,between,33.0,34.0,0.04,0.05,0.95,0.96,min,35.0,0,1.93,real_measured,0.1522,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTMIN,KXLOWTMIN-26DEC01-B31.5,Low temperature Minneapolis,KMSP,2026-12-01,between,31.0,32.0,0.01,0.02,0.98,0.99,min,35.0,0,1.93,real_measured,0.0408,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTMIN,KXLOWTMIN-26DEC01-B29.5,Low temperature Minneapolis,KMSP,2026-12-01,between,29.0,30.0,0.01,0.02,0.98,0.99,min,35.0,0,1.93,real_measured,0.0038,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTDAL,KXHIGHTDAL-26DEC01-T75,Dallas Maximum Temperature,KDFW,2026-12-01,greater,75.0,,0.0,0.01,0.99,1.0,max,61.0,0,1.93,real_measured,0.0,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTDAL,KXHIGHTDAL-26DEC01-T68,Dallas Maximum Temperature,KDFW,2026-12-01,less,,68.0,0.0,0.01,0.99,1.0,max,61.0,0,1.93,real_measured,0.9999,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTDAL,KXHIGHTDAL-26DEC01-B74.5,Dallas Maximum Temperature,KDFW,2026-12-01,between,74.0,75.0,0.03,0.04,0.96,0.97,max,61.0,0,1.93,real_measured,0.0,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTDAL,KXHIGHTDAL-26DEC01-B72.5,Dallas Maximum Temperature,KDFW,2026-12-01,between,72.0,73.0,0.36,0.4,0.6,0.64,max,61.0,0,1.93,real_measured,0.0,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTDAL,KXHIGHTDAL-26DEC01-B70.5,Dallas Maximum Temperature,KDFW,2026-12-01,between,70.0,71.0,0.46,0.49,0.51,0.54,max,61.0,0,1.93,real_measured,0.0,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTDAL,KXHIGHTDAL-26DEC01-B68.5,Dallas Maximum Temperature,KDFW,2026-12-01,between,68.0,69.0,0.06,0.1,0.9,0.94,max,61.0,0,1.93,real_measured,0.0001,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTSDF,KXLOWTSDF-26DEC01-T36,Lowest Temperature SDF,KSDF,2026-12-01,greater,36.0,,0.0,0.01,0.99,1.0,min,30.0,0,1.93,real_measured,0.0009,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTSDF,KXLOWTSDF-26DEC01-T29,Lowest Temperature SDF,KSDF,2026-12-01,less,,29.0,0.01,0.02,0.98,0.99,min,30.0,0,1.93,real_measured,0.302,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTSDF,KXLOWTSDF-26DEC01-B35.5,Lowest Temperature SDF,KSDF,2026-12-01,between,35.0,36.0,0.0,0.01,0.99,1.0,min,30.0,0,1.93,real_measured,0.0038,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTSDF,KXLOWTSDF-26DEC01-B33.5,Lowest Temperature SDF,KSDF,2026-12-01,between,33.0,34.0,0.0,0.01,0.99,1.0,min,30.0,0,1.93,real_measured,0.0408,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTSDF,KXLOWTSDF-26DEC01-B31.5,Lowest Temperature SDF,KSDF,2026-12-01,between,31.0,32.0,0.34,0.82,0.18,0.66,min,30.0,0,1.93,real_measured,0.1522,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTSDF,KXLOWTSDF-26DEC01-B29.5,Lowest Temperature SDF,KSDF,2026-12-01,between,29.0,30.0,0.09,0.55,0.45,0.91,min,30.0,0,1.93,real_measured,0.198,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTDAL,KXLOWTDAL-26DEC01-T45,Lowest temperature Dallas,KDFW,2026-12-01,greater,45.0,,0.17,0.47,0.53,0.83,min,45.0,0,1.93,real_measured,0.5,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTDAL,KXLOWTDAL-26DEC01-T38,Lowest temperature Dallas,KDFW,2026-12-01,less,,38.0,0.0,0.01,0.99,1.0,min,45.0,0,1.93,real_measured,0.0001,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTDAL,KXLOWTDAL-26DEC01-B44.5,Lowest temperature Dallas,KDFW,2026-12-01,between,44.0,45.0,0.4,0.56,0.44,0.6,min,45.0,0,1.93,real_measured,0.198,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTDAL,KXLOWTDAL-26DEC01-B42.5,Lowest temperature Dallas,KDFW,2026-12-01,between,42.0,43.0,0.05,0.22,0.78,0.95,min,45.0,0,1.93,real_measured,0.0899,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTDAL,KXLOWTDAL-26DEC01-B40.5,Lowest temperature Dallas,KDFW,2026-12-01,between,40.0,41.0,0.01,0.04,0.96,0.99,min,45.0,0,1.93,real_measured,0.0143,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTDAL,KXLOWTDAL-26DEC01-B38.5,Lowest temperature Dallas,KDFW,2026-12-01,between,38.0,39.0,0.0,0.01,0.99,1.0,min,45.0,0,1.93,real_measured,0.0008,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTEWR,KXHIGHTEWR-26DEC01-T52,"Newark, NJ (EWR) Daily Max Temp",KEWR,2026-12-01,greater,52.0,,0.0,0.01,0.99,1.0,max,52.0,0,1.93,real_measured,0.5,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTEWR,KXHIGHTEWR-26DEC01-T45,"Newark, NJ (EWR) Daily Max Temp",KEWR,2026-12-01,less,,45.0,0.0,0.01,0.99,1.0,max,52.0,0,1.93,real_measured,0.0001,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTEWR,KXHIGHTEWR-26DEC01-B51.5,"Newark, NJ (EWR) Daily Max Temp",KEWR,2026-12-01,between,51.0,52.0,0.27,0.53,0.47,0.73,max,52.0,0,1.93,real_measured,0.198,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTEWR,KXHIGHTEWR-26DEC01-B49.5,"Newark, NJ (EWR) Daily Max Temp",KEWR,2026-12-01,between,49.0,50.0,0.34,0.62,0.38,0.66,max,52.0,0,1.93,real_measured,0.0899,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTEWR,KXHIGHTEWR-26DEC01-B47.5,"Newark, NJ (EWR) Daily Max Temp",KEWR,2026-12-01,between,47.0,48.0,0.01,0.03,0.97,0.99,max,52.0,0,1.93,real_measured,0.0143,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTEWR,KXHIGHTEWR-26DEC01-B45.5,"Newark, NJ (EWR) Daily Max Temp",KEWR,2026-12-01,between,45.0,46.0,0.01,0.02,0.98,0.99,max,52.0,0,1.93,real_measured,0.0008,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTTTN,KXHIGHTTTN-26DEC01-T51,"Trenton, NJ Daily Max Temp",KTTN,2026-12-01,greater,51.0,,0.0,0.01,0.99,1.0,max,47.0,0,1.93,real_measured,0.019,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTTTN,KXHIGHTTTN-26DEC01-T44,"Trenton, NJ Daily Max Temp",KTTN,2026-12-01,less,,44.0,0.0,0.01,0.99,1.0,max,47.0,0,1.93,real_measured,0.0599,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTTTN,KXHIGHTTTN-26DEC01-B50.5,"Trenton, NJ Daily Max Temp",KTTN,2026-12-01,between,50.0,51.0,0.2,0.26,0.74,0.8,max,47.0,0,1.93,real_measured,0.0408,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTTTN,KXHIGHTTTN-26DEC01-B48.5,"Trenton, NJ Daily Max Temp",KTTN,2026-12-01,between,48.0,49.0,0.68,0.77,0.23,0.32,max,47.0,0,1.93,real_measured,0.1522,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTTTN,KXHIGHTTTN-26DEC01-B46.5,"Trenton, NJ Daily Max Temp",KTTN,2026-12-01,between,46.0,47.0,0.03,0.1,0.9,0.97,max,47.0,0,1.93,real_measured,0.198,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTTTN,KXHIGHTTTN-26DEC01-B44.5,"Trenton, NJ Daily Max Temp",KTTN,2026-12-01,between,44.0,45.0,0.01,0.02,0.98,0.99,max,47.0,0,1.93,real_measured,0.0899,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHDEN,KXHIGHDEN-26DEC01-T61,Highest temperature in Denver,KDEN,2026-12-01,greater,61.0,,0.05,0.06,0.94,0.95,max,59.0,0,1.93,real_measured,0.1498,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHDEN,KXHIGHDEN-26DEC01-T54,Highest temperature in Denver,KDEN,2026-12-01,less,,54.0,0.0,0.01,0.99,1.0,max,59.0,0,1.93,real_measured,0.0048,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHDEN,KXHIGHDEN-26DEC01-B60.5,Highest temperature in Denver,KDEN,2026-12-01,between,60.0,61.0,0.17,0.22,0.78,0.83,max,59.0,0,1.93,real_measured,0.1522,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHDEN,KXHIGHDEN-26DEC01-B58.5,Highest temperature in Denver,KDEN,2026-12-01,between,58.0,59.0,0.41,0.47,0.53,0.59,max,59.0,0,1.93,real_measured,0.198,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHDEN,KXHIGHDEN-26DEC01-B56.5,Highest temperature in Denver,KDEN,2026-12-01,between,56.0,57.0,0.25,0.27,0.73,0.75,max,59.0,0,1.93,real_measured,0.0899,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHDEN,KXHIGHDEN-26DEC01-B54.5,Highest temperature in Denver,KDEN,2026-12-01,between,54.0,55.0,0.04,0.05,0.95,0.96,max,59.0,0,1.93,real_measured,0.0143,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHDEN,KXHIGHDEN-26NOV30-T62,Highest temperature in Denver,KDEN,2026-11-30,greater,62.0,,0.0,0.01,0.99,1.0,max,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXHIGHDEN,KXHIGHDEN-26NOV30-T55,Highest temperature in Denver,KDEN,2026-11-30,less,,55.0,0.0,0.01,0.99,1.0,max,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXHIGHDEN,KXHIGHDEN-26NOV30-B61.5,Highest temperature in Denver,KDEN,2026-11-30,between,61.0,62.0,0.0,0.01,0.99,1.0,max,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXHIGHDEN,KXHIGHDEN-26NOV30-B59.5,Highest temperature in Denver,KDEN,2026-11-30,between,59.0,60.0,0.99,1.0,0.0,0.01,max,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXHIGHDEN,KXHIGHDEN-26NOV30-B57.5,Highest temperature in Denver,KDEN,2026-11-30,between,57.0,58.0,0.0,0.01,0.99,1.0,max,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXHIGHDEN,KXHIGHDEN-26NOV30-B55.5,Highest temperature in Denver,KDEN,2026-11-30,between,55.0,56.0,0.0,0.01,0.99,1.0,max,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXLOWTSEA,KXLOWTSEA-26DEC01-T44,Low Temperature Seattle,KSEA,2026-12-01,greater,44.0,,0.01,0.02,0.98,0.99,min,46.0,0,1.93,real_measured,0.8502,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTSEA,KXLOWTSEA-26DEC01-T37,Low Temperature Seattle,KSEA,2026-12-01,less,,37.0,0.0,0.01,0.99,1.0,min,46.0,0,1.93,real_measured,0.0,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTSEA,KXLOWTSEA-26DEC01-B43.5,Low Temperature Seattle,KSEA,2026-12-01,between,43.0,44.0,0.41,0.54,0.46,0.59,min,46.0,0,1.93,real_measured,0.0899,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTSEA,KXLOWTSEA-26DEC01-B41.5,Low Temperature Seattle,KSEA,2026-12-01,between,41.0,42.0,0.46,0.49,0.51,0.54,min,46.0,0,1.93,real_measured,0.0143,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTSEA,KXLOWTSEA-26DEC01-B39.5,Low Temperature Seattle,KSEA,2026-12-01,between,39.0,40.0,0.01,0.02,0.98,0.99,min,46.0,0,1.93,real_measured,0.0008,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTSEA,KXLOWTSEA-26DEC01-B37.5,Low Temperature Seattle,KSEA,2026-12-01,between,37.0,38.0,0.0,0.02,0.98,1.0,min,46.0,0,1.93,real_measured,0.0,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTSEA,KXLOWTSEA-26NOV30-T46,Low Temperature Seattle,KSEA,2026-11-30,greater,46.0,,0.0,0.01,0.99,1.0,min,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXLOWTSEA,KXLOWTSEA-26NOV30-T39,Low Temperature Seattle,KSEA,2026-11-30,less,,39.0,0.0,0.01,0.99,1.0,min,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXLOWTSEA,KXLOWTSEA-26NOV30-B45.5,Low Temperature Seattle,KSEA,2026-11-30,between,45.0,46.0,0.0,0.01,0.99,1.0,min,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXLOWTSEA,KXLOWTSEA-26NOV30-B43.5,Low Temperature Seattle,KSEA,2026-11-30,between,43.0,44.0,0.0,0.01,0.99,1.0,min,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXLOWTSEA,KXLOWTSEA-26NOV30-B41.5,Low Temperature Seattle,KSEA,2026-11-30,between,41.0,42.0,0.99,1.0,0.0,0.01,min,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXLOWTSEA,KXLOWTSEA-26NOV30-B39.5,Low Temperature Seattle,KSEA,2026-11-30,between,39.0,40.0,0.0,0.01,0.99,1.0,min,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXLOWTDEN,KXLOWTDEN-26DEC01-T33,Lowest temperature in Denver,KDEN,2026-12-01,greater,33.0,,0.0,0.01,0.99,1.0,min,32.0,0,1.93,real_measured,0.302,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTDEN,KXLOWTDEN-26DEC01-T26,Lowest temperature in Denver,KDEN,2026-12-01,less,,26.0,0.01,0.02,0.98,0.99,min,32.0,0,1.93,real_measured,0.0009,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTDEN,KXLOWTDEN-26DEC01-B32.5,Lowest temperature in Denver,KDEN,2026-12-01,between,32.0,33.0,0.15,0.36,0.64,0.85,min,32.0,0,1.93,real_measured,0.198,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTDEN,KXLOWTDEN-26DEC01-B30.5,Lowest temperature in Denver,KDEN,2026-12-01,between,30.0,31.0,0.06,0.56,0.44,0.94,min,32.0,0,1.93,real_measured,0.1522,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTDEN,KXLOWTDEN-26DEC01-B28.5,Lowest temperature in Denver,KDEN,2026-12-01,between,28.0,29.0,0.12,0.37,0.63,0.88,min,32.0,0,1.93,real_measured,0.0408,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTDEN,KXLOWTDEN-26DEC01-B26.5,Lowest temperature in Denver,KDEN,2026-12-01,between,26.0,27.0,0.06,0.09,0.91,0.94,min,32.0,0,1.93,real_measured,0.0038,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTDEN,KXLOWTDEN-26NOV30-T31,Lowest temperature in Denver,KDEN,2026-11-30,greater,31.0,,0.0,0.01,0.99,1.0,min,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXLOWTDEN,KXLOWTDEN-26NOV30-T24,Lowest temperature in Denver,KDEN,2026-11-30,less,,24.0,0.0,0.01,0.99,1.0,min,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXLOWTDEN,KXLOWTDEN-26NOV30-B30.5,Lowest temperature in Denver,KDEN,2026-11-30,between,30.0,31.0,0.0,0.01,0.99,1.0,min,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXLOWTDEN,KXLOWTDEN-26NOV30-B28.5,Lowest temperature in Denver,KDEN,2026-11-30,between,28.0,29.0,0.0,0.01,0.99,1.0,min,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXLOWTDEN,KXLOWTDEN-26NOV30-B26.5,Lowest temperature in Denver,KDEN,2026-11-30,between,26.0,27.0,0.0,0.01,0.99,1.0,min,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXLOWTDEN,KXLOWTDEN-26NOV30-B24.5,Lowest temperature in Denver,KDEN,2026-11-30,between,24.0,25.0,0.99,1.0,0.0,0.01,min,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXLOWTSAN,KXLOWTSAN-26DEC01-T58,Low Temperature San Diego,KSAN,2026-12-01,greater,58.0,,0.04,0.09,0.91,0.96,min,60.0,0,1.93,real_measured,0.8502,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTSAN,KXLOWTSAN-26DEC01-T51,Low Temperature San Diego,KSAN,2026-12-01,less,,51.0,0.0,0.02,0.98,1.0,min,60.0,0,1.93,real_measured,0.0,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTSAN,KXLOWTSAN-26DEC01-B57.5,Low Temperature San Diego,KSAN,2026-12-01,between,57.0,58.0,0.19,0.24,0.76,0.81,min,60.0,0,1.93,real_measured,0.0899,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTSAN,KXLOWTSAN-26DEC01-B55.5,Low Temperature San Diego,KSAN,2026-12-01,between,55.0,56.0,0.27,0.45,0.55,0.73,min,60.0,0,1.93,real_measured,0.0143,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTSAN,KXLOWTSAN-26DEC01-B53.5,Low Temperature San Diego,KSAN,2026-12-01,between,53.0,54.0,0.25,0.34,0.66,0.75,min,60.0,0,1.93,real_measured,0.0008,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTSAN,KXLOWTSAN-26DEC01-B51.5,Low Temperature San Diego,KSAN,2026-12-01,between,51.0,52.0,0.01,0.03,0.97,0.99,min,60.0,0,1.93,real_measured,0.0,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTSAN,KXLOWTSAN-26NOV30-T61,Low Temperature San Diego,KSAN,2026-11-30,greater,61.0,,0.98,0.99,0.01,0.02,min,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXLOWTSAN,KXLOWTSAN-26NOV30-T54,Low Temperature San Diego,KSAN,2026-11-30,less,,54.0,0.0,0.01,0.99,1.0,min,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXLOWTSAN,KXLOWTSAN-26NOV30-B60.5,Low Temperature San Diego,KSAN,2026-11-30,between,60.0,61.0,0.0,0.02,0.98,1.0,min,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXLOWTSAN,KXLOWTSAN-26NOV30-B58.5,Low Temperature San Diego,KSAN,2026-11-30,between,58.0,59.0,0.0,0.02,0.98,1.0,min,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXLOWTSAN,KXLOWTSAN-26NOV30-B56.5,Low Temperature San Diego,KSAN,2026-11-30,between,56.0,57.0,0.0,0.01,0.99,1.0,min,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXLOWTSAN,KXLOWTSAN-26NOV30-B54.5,Low Temperature San Diego,KSAN,2026-11-30,between,54.0,55.0,0.0,0.02,0.98,1.0,min,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXHIGHTATL,KXHIGHTATL-26DEC01-T63,Atlanta Max Temperature,KATL,2026-12-01,greater,63.0,,0.06,0.09,0.91,0.94,max,56.0,0,1.93,real_measured,0.0001,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTATL,KXHIGHTATL-26DEC01-T56,Atlanta Max Temperature,KATL,2026-12-01,less,,56.0,0.0,0.01,0.99,1.0,max,56.0,0,1.93,real_measured,0.5,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTATL,KXHIGHTATL-26DEC01-B62.5,Atlanta Max Temperature,KATL,2026-12-01,between,62.0,63.0,0.61,0.67,0.33,0.39,max,56.0,0,1.93,real_measured,0.0008,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTATL,KXHIGHTATL-26DEC01-B60.5,Atlanta Max Temperature,KATL,2026-12-01,between,60.0,61.0,0.23,0.24,0.76,0.77,max,56.0,0,1.93,real_measured,0.0143,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTATL,KXHIGHTATL-26DEC01-B58.5,Atlanta Max Temperature,KATL,2026-12-01,between,58.0,59.0,0.03,0.04,0.96,0.97,max,56.0,0,1.93,real_measured,0.0899,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTATL,KXHIGHTATL-26DEC01-B56.5,Atlanta Max Temperature,KATL,2026-12-01,between,56.0,57.0,0.01,0.02,0.98,0.99,max,56.0,0,1.93,real_measured,0.198,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTSATX,KXHIGHTSATX-26DEC01-T77,San Antonio Daily Maximum Temperature,KSAT,2026-12-01,greater,77.0,,0.0,0.01,0.99,1.0,max,64.0,0,1.93,real_measured,0.0,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTSATX,KXHIGHTSATX-26DEC01-T70,San Antonio Daily Maximum Temperature,KSAT,2026-12-01,less,,70.0,0.01,0.02,0.98,0.99,max,64.0,0,1.93,real_measured,0.9991,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTSATX,KXHIGHTSATX-26DEC01-B76.5,San Antonio Daily Maximum Temperature,KSAT,2026-12-01,between,76.0,77.0,0.0,0.01,0.99,1.0,max,64.0,0,1.93,real_measured,0.0,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTSATX,KXHIGHTSATX-26DEC01-B74.5,San Antonio Daily Maximum Temperature,KSAT,2026-12-01,between,74.0,75.0,0.29,0.31,0.69,0.71,max,64.0,0,1.93,real_measured,0.0,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTSATX,KXHIGHTSATX-26DEC01-B72.5,San Antonio Daily Maximum Temperature,KSAT,2026-12-01,between,72.0,73.0,0.65,0.66,0.34,0.35,max,64.0,0,1.93,real_measured,0.0,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTSATX,KXHIGHTSATX-26DEC01-B70.5,San Antonio Daily Maximum Temperature,KSAT,2026-12-01,between,70.0,71.0,0.06,0.07,0.93,0.94,max,64.0,0,1.93,real_measured,0.0008,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTLV,KXLOWTLV-26DEC01-T52,Las Vegas Daily Low Temperature,KLAS,2026-12-01,greater,52.0,,0.5,0.7,0.3,0.5,min,52.0,0,1.93,real_measured,0.5,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTLV,KXLOWTLV-26DEC01-T45,Las Vegas Daily Low Temperature,KLAS,2026-12-01,less,,45.0,0.0,0.01,0.99,1.0,min,52.0,0,1.93,real_measured,0.0001,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTLV,KXLOWTLV-26DEC01-B51.5,Las Vegas Daily Low Temperature,KLAS,2026-12-01,between,51.0,52.0,0.18,0.33,0.67,0.82,min,52.0,0,1.93,real_measured,0.198,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTLV,KXLOWTLV-26DEC01-B49.5,Las Vegas Daily Low Temperature,KLAS,2026-12-01,between,49.0,50.0,0.02,0.05,0.95,0.98,min,52.0,0,1.93,real_measured,0.0899,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTLV,KXLOWTLV-26DEC01-B47.5,Las Vegas Daily Low Temperature,KLAS,2026-12-01,between,47.0,48.0,0.01,0.03,0.97,0.99,min,52.0,0,1.93,real_measured,0.0143,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTLV,KXLOWTLV-26DEC01-B45.5,Las Vegas Daily Low Temperature,KLAS,2026-12-01,between,45.0,46.0,0.0,0.02,0.98,1.0,min,52.0,0,1.93,real_measured,0.0008,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTLV,KXLOWTLV-26NOV30-T49,Las Vegas Daily Low Temperature,KLAS,2026-11-30,greater,49.0,,0.99,1.0,0.0,0.01,min,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXLOWTLV,KXLOWTLV-26NOV30-T42,Las Vegas Daily Low Temperature,KLAS,2026-11-30,less,,42.0,0.0,0.01,0.99,1.0,min,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXLOWTLV,KXLOWTLV-26NOV30-B48.5,Las Vegas Daily Low Temperature,KLAS,2026-11-30,between,48.0,49.0,0.0,0.01,0.99,1.0,min,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXLOWTLV,KXLOWTLV-26NOV30-B46.5,Las Vegas Daily Low Temperature,KLAS,2026-11-30,between,46.0,47.0,0.0,0.01,0.99,1.0,min,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXLOWTLV,KXLOWTLV-26NOV30-B44.5,Las Vegas Daily Low Temperature,KLAS,2026-11-30,between,44.0,45.0,0.0,0.01,0.99,1.0,min,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXLOWTLV,KXLOWTLV-26NOV30-B42.5,Las Vegas Daily Low Temperature,KLAS,2026-11-30,between,42.0,43.0,0.0,0.01,0.99,1.0,min,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXHIGHNY,KXHIGHNY-26DEC01-T51,Highest temperature in NYC,KNYC,2026-12-01,greater,51.0,,0.01,0.02,0.98,0.99,max,50.0,0,1.93,real_measured,0.302,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHNY,KXHIGHNY-26DEC01-T44,Highest temperature in NYC,KNYC,2026-12-01,less,,44.0,0.0,0.01,0.99,1.0,max,50.0,0,1.93,real_measured,0.0009,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHNY,KXHIGHNY-26DEC01-B50.5,Highest temperature in NYC,KNYC,2026-12-01,between,50.0,51.0,0.25,0.26,0.74,0.75,max,50.0,0,1.93,real_measured,0.198,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHNY,KXHIGHNY-26DEC01-B48.5,Highest temperature in NYC,KNYC,2026-12-01,between,48.0,49.0,0.64,0.65,0.35,0.36,max,50.0,0,1.93,real_measured,0.1522,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHNY,KXHIGHNY-26DEC01-B46.5,Highest temperature in NYC,KNYC,2026-12-01,between,46.0,47.0,0.12,0.13,0.87,0.88,max,50.0,0,1.93,real_measured,0.0408,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHNY,KXHIGHNY-26DEC01-B44.5,Highest temperature in NYC,KNYC,2026-12-01,between,44.0,45.0,0.01,0.02,0.98,0.99,max,50.0,0,1.93,real_measured,0.0038,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHMIA,KXHIGHMIA-26DEC01-T87,Highest temperature in Miami,KMIA,2026-12-01,greater,87.0,,0.01,0.02,0.98,0.99,max,84.0,0,1.93,real_measured,0.0599,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHMIA,KXHIGHMIA-26DEC01-T80,Highest temperature in Miami,KMIA,2026-12-01,less,,80.0,0.0,0.01,0.99,1.0,max,84.0,0,1.93,real_measured,0.019,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHMIA,KXHIGHMIA-26DEC01-B86.5,Highest temperature in Miami,KMIA,2026-12-01,between,86.0,87.0,0.21,0.24,0.76,0.79,max,84.0,0,1.93,real_measured,0.0899,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHMIA,KXHIGHMIA-26DEC01-B84.5,Highest temperature in Miami,KMIA,2026-12-01,between,84.0,85.0,0.51,0.52,0.48,0.49,max,84.0,0,1.93,real_measured,0.198,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHMIA,KXHIGHMIA-26DEC01-B82.5,Highest temperature in Miami,KMIA,2026-12-01,between,82.0,83.0,0.17,0.18,0.82,0.83,max,84.0,0,1.93,real_measured,0.1522,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHMIA,KXHIGHMIA-26DEC01-B80.5,Highest temperature in Miami,KMIA,2026-12-01,between,80.0,81.0,0.01,0.02,0.98,0.99,max,84.0,0,1.93,real_measured,0.0408,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTNOLA,KXLOWTNOLA-26DEC01-T46,NOLA Low Temperature,KMSY,2026-12-01,greater,46.0,,0.0,0.01,0.99,1.0,min,43.0,0,1.93,real_measured,0.0599,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTNOLA,KXLOWTNOLA-26DEC01-T39,NOLA Low Temperature,KMSY,2026-12-01,less,,39.0,0.0,0.02,0.98,1.0,min,43.0,0,1.93,real_measured,0.019,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTNOLA,KXLOWTNOLA-26DEC01-B45.5,NOLA Low Temperature,KMSY,2026-12-01,between,45.0,46.0,0.0,0.01,0.99,1.0,min,43.0,0,1.93,real_measured,0.0899,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTNOLA,KXLOWTNOLA-26DEC01-B43.5,NOLA Low Temperature,KMSY,2026-12-01,between,43.0,44.0,0.09,0.22,0.78,0.91,min,43.0,0,1.93,real_measured,0.198,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTNOLA,KXLOWTNOLA-26DEC01-B41.5,NOLA Low Temperature,KMSY,2026-12-01,between,41.0,42.0,0.34,0.51,0.49,0.66,min,43.0,0,1.93,real_measured,0.1522,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTNOLA,KXLOWTNOLA-26DEC01-B39.5,NOLA Low Temperature,KMSY,2026-12-01,between,39.0,40.0,0.16,0.34,0.66,0.84,min,43.0,0,1.93,real_measured,0.0408,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTSAN,KXHIGHTSAN-26DEC01-T75,High Temperature San Diego,KSAN,2026-12-01,greater,75.0,,0.0,0.01,0.99,1.0,max,70.0,0,1.93,real_measured,0.0048,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTSAN,KXHIGHTSAN-26DEC01-T68,High Temperature San Diego,KSAN,2026-12-01,less,,68.0,0.14,0.22,0.78,0.86,max,70.0,0,1.93,real_measured,0.1498,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTSAN,KXHIGHTSAN-26DEC01-B74.5,High Temperature San Diego,KSAN,2026-12-01,between,74.0,75.0,0.02,0.03,0.97,0.98,max,70.0,0,1.93,real_measured,0.0143,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTSAN,KXHIGHTSAN-26DEC01-B72.5,High Temperature San Diego,KSAN,2026-12-01,between,72.0,73.0,0.02,0.03,0.97,0.98,max,70.0,0,1.93,real_measured,0.0899,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTSAN,KXHIGHTSAN-26DEC01-B70.5,High Temperature San Diego,KSAN,2026-12-01,between,70.0,71.0,0.3,0.35,0.65,0.7,max,70.0,0,1.93,real_measured,0.198,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTSAN,KXHIGHTSAN-26DEC01-B68.5,High Temperature San Diego,KSAN,2026-12-01,between,68.0,69.0,0.38,0.43,0.57,0.62,max,70.0,0,1.93,real_measured,0.1522,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTSAN,KXHIGHTSAN-26NOV30-T77,High Temperature San Diego,KSAN,2026-11-30,greater,77.0,,0.0,0.01,0.99,1.0,max,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXHIGHTSAN,KXHIGHTSAN-26NOV30-T70,High Temperature San Diego,KSAN,2026-11-30,less,,70.0,0.9,0.99,0.01,0.1,max,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXHIGHTSAN,KXHIGHTSAN-26NOV30-B76.5,High Temperature San Diego,KSAN,2026-11-30,between,76.0,77.0,0.0,0.01,0.99,1.0,max,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXHIGHTSAN,KXHIGHTSAN-26NOV30-B74.5,High Temperature San Diego,KSAN,2026-11-30,between,74.0,75.0,0.0,0.01,0.99,1.0,max,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXHIGHTSAN,KXHIGHTSAN-26NOV30-B72.5,High Temperature San Diego,KSAN,2026-11-30,between,72.0,73.0,0.0,0.01,0.99,1.0,max,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXHIGHTSAN,KXHIGHTSAN-26NOV30-B70.5,High Temperature San Diego,KSAN,2026-11-30,between,70.0,71.0,0.02,0.09,0.91,0.98,max,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXLOWTHOU,KXLOWTHOU-26DEC01-T47,Low Temperature Houston,KHOU,2026-12-01,greater,47.0,,0.0,0.01,0.99,1.0,min,45.0,0,1.93,real_measured,0.1498,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTHOU,KXLOWTHOU-26DEC01-T40,Low Temperature Houston,KHOU,2026-12-01,less,,40.0,0.0,0.02,0.98,1.0,min,45.0,0,1.93,real_measured,0.0048,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTHOU,KXLOWTHOU-26DEC01-B46.5,Low Temperature Houston,KHOU,2026-12-01,between,46.0,47.0,0.14,0.61,0.39,0.86,min,45.0,0,1.93,real_measured,0.1522,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTHOU,KXLOWTHOU-26DEC01-B44.5,Low Temperature Houston,KHOU,2026-12-01,between,44.0,45.0,0.07,0.37,0.63,0.93,min,45.0,0,1.93,real_measured,0.198,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTHOU,KXLOWTHOU-26DEC01-B42.5,Low Temperature Houston,KHOU,2026-12-01,between,42.0,43.0,0.02,0.34,0.66,0.98,min,45.0,0,1.93,real_measured,0.0899,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTHOU,KXLOWTHOU-26DEC01-B40.5,Low Temperature Houston,KHOU,2026-12-01,between,40.0,41.0,0.01,0.06,0.94,0.99,min,45.0,0,1.93,real_measured,0.0143,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHCHI,KXHIGHCHI-26DEC01-T51,Highest temperature in Chicago,KMDW,2026-12-01,greater,51.0,,0.0,0.01,0.99,1.0,max,43.0,0,1.93,real_measured,0.0,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHCHI,KXHIGHCHI-26DEC01-T44,Highest temperature in Chicago,KMDW,2026-12-01,less,,44.0,0.02,0.03,0.97,0.98,max,43.0,0,1.93,real_measured,0.698,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHCHI,KXHIGHCHI-26DEC01-B50.5,Highest temperature in Chicago,KMDW,2026-12-01,between,50.0,51.0,0.0,0.01,0.99,1.0,max,43.0,0,1.93,real_measured,0.0001,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHCHI,KXHIGHCHI-26DEC01-B48.5,Highest temperature in Chicago,KMDW,2026-12-01,between,48.0,49.0,0.05,0.06,0.94,0.95,max,43.0,0,1.93,real_measured,0.0038,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHCHI,KXHIGHCHI-26DEC01-B46.5,Highest temperature in Chicago,KMDW,2026-12-01,between,46.0,47.0,0.49,0.5,0.5,0.51,max,43.0,0,1.93,real_measured,0.0408,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHCHI,KXHIGHCHI-26DEC01-B44.5,Highest temperature in Chicago,KMDW,2026-12-01,between,44.0,45.0,0.42,0.44,0.56,0.58,max,43.0,0,1.93,real_measured,0.1522,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTMIN,KXHIGHTMIN-26DEC01-T52,Minneapolis Daily High Temperature,KMSP,2026-12-01,greater,52.0,,0.0,0.01,0.99,1.0,max,42.0,0,1.93,real_measured,0.0,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTMIN,KXHIGHTMIN-26DEC01-T45,Minneapolis Daily High Temperature,KMSP,2026-12-01,less,,45.0,0.01,0.02,0.98,0.99,max,42.0,0,1.93,real_measured,0.9401,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTMIN,KXHIGHTMIN-26DEC01-B51.5,Minneapolis Daily High Temperature,KMSP,2026-12-01,between,51.0,52.0,0.02,0.03,0.97,0.98,max,42.0,0,1.93,real_measured,0.0,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTMIN,KXHIGHTMIN-26DEC01-B49.5,Minneapolis Daily High Temperature,KMSP,2026-12-01,between,49.0,50.0,0.28,0.33,0.67,0.72,max,42.0,0,1.93,real_measured,0.0001,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTMIN,KXHIGHTMIN-26DEC01-B47.5,Minneapolis Daily High Temperature,KMSP,2026-12-01,between,47.0,48.0,0.51,0.53,0.47,0.49,max,42.0,0,1.93,real_measured,0.0038,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTMIN,KXHIGHTMIN-26DEC01-B45.5,Minneapolis Daily High Temperature,KMSP,2026-12-01,between,45.0,46.0,0.1,0.15,0.85,0.9,max,42.0,0,1.93,real_measured,0.0408,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTSFO,KXHIGHTSFO-26DEC01-T67,San Francisco High Temperature Daily,KSFO,2026-12-01,greater,67.0,,0.0,0.01,0.99,1.0,max,62.0,0,1.93,real_measured,0.0048,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTSFO,KXHIGHTSFO-26DEC01-T60,San Francisco High Temperature Daily,KSFO,2026-12-01,less,,60.0,0.01,0.02,0.98,0.99,max,62.0,0,1.93,real_measured,0.1498,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTSFO,KXHIGHTSFO-26DEC01-B66.5,San Francisco High Temperature Daily,KSFO,2026-12-01,between,66.0,67.0,0.01,0.02,0.98,0.99,max,62.0,0,1.93,real_measured,0.0143,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTSFO,KXHIGHTSFO-26DEC01-B64.5,San Francisco High Temperature Daily,KSFO,2026-12-01,between,64.0,65.0,0.15,0.19,0.81,0.85,max,62.0,0,1.93,real_measured,0.0899,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTSFO,KXHIGHTSFO-26DEC01-B62.5,San Francisco High Temperature Daily,KSFO,2026-12-01,between,62.0,63.0,0.68,0.69,0.31,0.32,max,62.0,0,1.93,real_measured,0.198,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTSFO,KXHIGHTSFO-26DEC01-B60.5,San Francisco High Temperature Daily,KSFO,2026-12-01,between,60.0,61.0,0.11,0.12,0.88,0.89,max,62.0,0,1.93,real_measured,0.1522,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTSFO,KXHIGHTSFO-26NOV30-T66,San Francisco High Temperature Daily,KSFO,2026-11-30,greater,66.0,,0.0,0.01,0.99,1.0,max,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXHIGHTSFO,KXHIGHTSFO-26NOV30-T59,San Francisco High Temperature Daily,KSFO,2026-11-30,less,,59.0,0.0,0.01,0.99,1.0,max,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXHIGHTSFO,KXHIGHTSFO-26NOV30-B65.5,San Francisco High Temperature Daily,KSFO,2026-11-30,between,65.0,66.0,0.0,0.01,0.99,1.0,max,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXHIGHTSFO,KXHIGHTSFO-26NOV30-B63.5,San Francisco High Temperature Daily,KSFO,2026-11-30,between,63.0,64.0,0.0,0.01,0.99,1.0,max,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXHIGHTSFO,KXHIGHTSFO-26NOV30-B61.5,San Francisco High Temperature Daily,KSFO,2026-11-30,between,61.0,62.0,0.99,1.0,0.0,0.01,max,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXHIGHTSFO,KXHIGHTSFO-26NOV30-B59.5,San Francisco High Temperature Daily,KSFO,2026-11-30,between,59.0,60.0,0.0,0.01,0.99,1.0,max,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXLOWTTTN,KXLOWTTTN-26DEC01-T33,Trenton Daily low temp ,KTTN,2026-12-01,greater,33.0,,0.12,0.69,0.31,0.88,min,32.0,0,1.93,real_measured,0.302,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTTTN,KXLOWTTTN-26DEC01-T26,Trenton Daily low temp ,KTTN,2026-12-01,less,,26.0,0.0,0.01,0.99,1.0,min,32.0,0,1.93,real_measured,0.0009,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTTTN,KXLOWTTTN-26DEC01-B32.5,Trenton Daily low temp ,KTTN,2026-12-01,between,32.0,33.0,0.25,0.71,0.29,0.75,min,32.0,0,1.93,real_measured,0.198,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTTTN,KXLOWTTTN-26DEC01-B30.5,Trenton Daily low temp ,KTTN,2026-12-01,between,30.0,31.0,0.02,0.59,0.41,0.98,min,32.0,0,1.93,real_measured,0.1522,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTTTN,KXLOWTTTN-26DEC01-B28.5,Trenton Daily low temp ,KTTN,2026-12-01,between,28.0,29.0,0.01,0.05,0.95,0.99,min,32.0,0,1.93,real_measured,0.0408,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTTTN,KXLOWTTTN-26DEC01-B26.5,Trenton Daily low temp ,KTTN,2026-12-01,between,26.0,27.0,0.0,0.01,0.99,1.0,min,32.0,0,1.93,real_measured,0.0038,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTBOS,KXLOWTBOS-26DEC01-T38,Low Temperature Boston,KBOS,2026-12-01,greater,38.0,,0.0,0.01,0.99,1.0,min,37.0,0,1.93,real_measured,0.302,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTBOS,KXLOWTBOS-26DEC01-T31,Low Temperature Boston,KBOS,2026-12-01,less,,31.0,0.0,0.01,0.99,1.0,min,37.0,0,1.93,real_measured,0.0009,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTBOS,KXLOWTBOS-26DEC01-B37.5,Low Temperature Boston,KBOS,2026-12-01,between,37.0,38.0,0.17,0.42,0.58,0.83,min,37.0,0,1.93,real_measured,0.198,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTBOS,KXLOWTBOS-26DEC01-B35.5,Low Temperature Boston,KBOS,2026-12-01,between,35.0,36.0,0.57,0.81,0.19,0.43,min,37.0,0,1.93,real_measured,0.1522,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTBOS,KXLOWTBOS-26DEC01-B33.5,Low Temperature Boston,KBOS,2026-12-01,between,33.0,34.0,0.08,0.14,0.86,0.92,min,37.0,0,1.93,real_measured,0.0408,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTBOS,KXLOWTBOS-26DEC01-B31.5,Low Temperature Boston,KBOS,2026-12-01,between,31.0,32.0,0.01,0.04,0.96,0.99,min,37.0,0,1.93,real_measured,0.0038,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTCHI,KXLOWTCHI-26DEC01-T35,Lowest Temperature Chicago,KMDW,2026-12-01,greater,35.0,,0.0,0.01,0.99,1.0,min,33.0,0,1.93,real_measured,0.1498,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTCHI,KXLOWTCHI-26DEC01-T28,Lowest Temperature Chicago,KMDW,2026-12-01,less,,28.0,0.0,0.01,0.99,1.0,min,33.0,0,1.93,real_measured,0.0048,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTCHI,KXLOWTCHI-26DEC01-B34.5,Lowest Temperature Chicago,KMDW,2026-12-01,between,34.0,35.0,0.0,0.01,0.99,1.0,min,33.0,0,1.93,real_measured,0.1522,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTCHI,KXLOWTCHI-26DEC01-B32.5,Lowest Temperature Chicago,KMDW,2026-12-01,between,32.0,33.0,0.23,0.44,0.56,0.77,min,33.0,0,1.93,real_measured,0.198,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTCHI,KXLOWTCHI-26DEC01-B30.5,Lowest Temperature Chicago,KMDW,2026-12-01,between,30.0,31.0,0.46,0.67,0.33,0.54,min,33.0,0,1.93,real_measured,0.0899,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTCHI,KXLOWTCHI-26DEC01-B28.5,Lowest Temperature Chicago,KMDW,2026-12-01,between,28.0,29.0,0.0,0.02,0.98,1.0,min,33.0,0,1.93,real_measured,0.0143,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTATL,KXLOWTATL-26DEC01-T42,Low Temperature Atlanta,KATL,2026-12-01,greater,42.0,,0.0,0.01,0.99,1.0,min,40.0,0,1.93,real_measured,0.1498,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTATL,KXLOWTATL-26DEC01-T35,Low Temperature Atlanta,KATL,2026-12-01,less,,35.0,0.0,0.01,0.99,1.0,min,40.0,0,1.93,real_measured,0.0048,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTATL,KXLOWTATL-26DEC01-B41.5,Low Temperature Atlanta,KATL,2026-12-01,between,41.0,42.0,0.45,0.68,0.32,0.55,min,40.0,0,1.93,real_measured,0.1522,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTATL,KXLOWTATL-26DEC01-B39.5,Low Temperature Atlanta,KATL,2026-12-01,between,39.0,40.0,0.37,0.38,0.62,0.63,min,40.0,0,1.93,real_measured,0.198,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTATL,KXLOWTATL-26DEC01-B37.5,Low Temperature Atlanta,KATL,2026-12-01,between,37.0,38.0,0.02,0.08,0.92,0.98,min,40.0,0,1.93,real_measured,0.0899,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTATL,KXLOWTATL-26DEC01-B35.5,Low Temperature Atlanta,KATL,2026-12-01,between,35.0,36.0,0.01,0.02,0.98,0.99,min,40.0,0,1.93,real_measured,0.0143,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTSDF,KXHIGHTSDF-26DEC01-T57,HIGHEST Temperature Louisville,KSDF,2026-12-01,greater,57.0,,0.0,0.01,0.99,1.0,max,47.0,0,1.93,real_measured,0.0,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTSDF,KXHIGHTSDF-26DEC01-T50,HIGHEST Temperature Louisville,KSDF,2026-12-01,less,,50.0,0.0,0.01,0.99,1.0,max,47.0,0,1.93,real_measured,0.9401,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTSDF,KXHIGHTSDF-26DEC01-B56.5,HIGHEST Temperature Louisville,KSDF,2026-12-01,between,56.0,57.0,0.15,0.26,0.74,0.85,max,47.0,0,1.93,real_measured,0.0,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTSDF,KXHIGHTSDF-26DEC01-B54.5,HIGHEST Temperature Louisville,KSDF,2026-12-01,between,54.0,55.0,0.41,0.55,0.45,0.59,max,47.0,0,1.93,real_measured,0.0001,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTSDF,KXHIGHTSDF-26DEC01-B52.5,HIGHEST Temperature Louisville,KSDF,2026-12-01,between,52.0,53.0,0.25,0.42,0.58,0.75,max,47.0,0,1.93,real_measured,0.0038,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTSDF,KXHIGHTSDF-26DEC01-B50.5,HIGHEST Temperature Louisville,KSDF,2026-12-01,between,50.0,51.0,0.01,0.14,0.86,0.99,max,47.0,0,1.93,real_measured,0.0408,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHLAX,KXHIGHLAX-26DEC01-T70,Highest temperature in Los Angeles,KLAX,2026-12-01,greater,70.0,,0.0,0.01,0.99,1.0,max,68.0,0,1.93,real_measured,0.1498,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHLAX,KXHIGHLAX-26DEC01-T63,Highest temperature in Los Angeles,KLAX,2026-12-01,less,,63.0,0.03,0.04,0.96,0.97,max,68.0,0,1.93,real_measured,0.0048,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHLAX,KXHIGHLAX-26DEC01-B69.5,Highest temperature in Los Angeles,KLAX,2026-12-01,between,69.0,70.0,0.01,0.03,0.97,0.99,max,68.0,0,1.93,real_measured,0.1522,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHLAX,KXHIGHLAX-26DEC01-B67.5,Highest temperature in Los Angeles,KLAX,2026-12-01,between,67.0,68.0,0.1,0.12,0.88,0.9,max,68.0,0,1.93,real_measured,0.198,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHLAX,KXHIGHLAX-26DEC01-B65.5,Highest temperature in Los Angeles,KLAX,2026-12-01,between,65.0,66.0,0.56,0.59,0.41,0.44,max,68.0,0,1.93,real_measured,0.0899,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHLAX,KXHIGHLAX-26DEC01-B63.5,Highest temperature in Los Angeles,KLAX,2026-12-01,between,63.0,64.0,0.28,0.3,0.7,0.72,max,68.0,0,1.93,real_measured,0.0143,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHLAX,KXHIGHLAX-26NOV30-T74,Highest temperature in Los Angeles,KLAX,2026-11-30,greater,74.0,,0.0,0.01,0.99,1.0,max,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXHIGHLAX,KXHIGHLAX-26NOV30-T67,Highest temperature in Los Angeles,KLAX,2026-11-30,less,,67.0,0.0,0.01,0.99,1.0,max,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXHIGHLAX,KXHIGHLAX-26NOV30-B73.5,Highest temperature in Los Angeles,KLAX,2026-11-30,between,73.0,74.0,0.0,0.01,0.99,1.0,max,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXHIGHLAX,KXHIGHLAX-26NOV30-B71.5,Highest temperature in Los Angeles,KLAX,2026-11-30,between,71.0,72.0,0.0,0.01,0.99,1.0,max,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXHIGHLAX,KXHIGHLAX-26NOV30-B69.5,Highest temperature in Los Angeles,KLAX,2026-11-30,between,69.0,70.0,0.0,0.01,0.99,1.0,max,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXHIGHLAX,KXHIGHLAX-26NOV30-B67.5,Highest temperature in Los Angeles,KLAX,2026-11-30,between,67.0,68.0,0.98,0.99,0.01,0.02,max,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXLOWTOKC,KXLOWTOKC-26DEC01-T43,Low Temperature Oklahoma City,KOKC,2026-12-01,greater,43.0,,0.01,0.02,0.98,0.99,min,42.0,0,1.93,real_measured,0.302,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTOKC,KXLOWTOKC-26DEC01-T36,Low Temperature Oklahoma City,KOKC,2026-12-01,less,,36.0,0.01,0.02,0.98,0.99,min,42.0,0,1.93,real_measured,0.0009,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTOKC,KXLOWTOKC-26DEC01-B42.5,Low Temperature Oklahoma City,KOKC,2026-12-01,between,42.0,43.0,0.14,0.4,0.6,0.86,min,42.0,0,1.93,real_measured,0.198,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTOKC,KXLOWTOKC-26DEC01-B40.5,Low Temperature Oklahoma City,KOKC,2026-12-01,between,40.0,41.0,0.21,0.55,0.45,0.79,min,42.0,0,1.93,real_measured,0.1522,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTOKC,KXLOWTOKC-26DEC01-B38.5,Low Temperature Oklahoma City,KOKC,2026-12-01,between,38.0,39.0,0.22,0.51,0.49,0.78,min,42.0,0,1.93,real_measured,0.0408,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTOKC,KXLOWTOKC-26DEC01-B36.5,Low Temperature Oklahoma City,KOKC,2026-12-01,between,36.0,37.0,0.05,0.25,0.75,0.95,min,42.0,0,1.93,real_measured,0.0038,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTAUS,KXLOWTAUS-26DEC01-T42,Lowest temperature in Austin,KAUS,2026-12-01,greater,42.0,,0.0,0.01,0.99,1.0,min,38.0,0,1.93,real_measured,0.019,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTAUS,KXLOWTAUS-26DEC01-T35,Lowest temperature in Austin,KAUS,2026-12-01,less,,35.0,0.33,0.39,0.61,0.67,min,38.0,0,1.93,real_measured,0.0599,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTAUS,KXLOWTAUS-26DEC01-B41.5,Lowest temperature in Austin,KAUS,2026-12-01,between,41.0,42.0,0.0,0.01,0.99,1.0,min,38.0,0,1.93,real_measured,0.0408,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTAUS,KXLOWTAUS-26DEC01-B39.5,Lowest temperature in Austin,KAUS,2026-12-01,between,39.0,40.0,0.0,0.01,0.99,1.0,min,38.0,0,1.93,real_measured,0.1522,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTAUS,KXLOWTAUS-26DEC01-B37.5,Lowest temperature in Austin,KAUS,2026-12-01,between,37.0,38.0,0.19,0.25,0.75,0.81,min,38.0,0,1.93,real_measured,0.198,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTAUS,KXLOWTAUS-26DEC01-B35.5,Lowest temperature in Austin,KAUS,2026-12-01,between,35.0,36.0,0.28,0.43,0.57,0.72,min,38.0,0,1.93,real_measured,0.0899,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTPHX,KXLOWTPHX-26DEC01-T57,Low Temperature Phoenix,KPHX,2026-12-01,greater,57.0,,0.36,0.46,0.54,0.64,min,56.0,0,1.93,real_measured,0.302,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTPHX,KXLOWTPHX-26DEC01-T50,Low Temperature Phoenix,KPHX,2026-12-01,less,,50.0,0.0,0.02,0.98,1.0,min,56.0,0,1.93,real_measured,0.0009,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTPHX,KXLOWTPHX-26DEC01-B56.5,Low Temperature Phoenix,KPHX,2026-12-01,between,56.0,57.0,0.3,0.4,0.6,0.7,min,56.0,0,1.93,real_measured,0.198,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTPHX,KXLOWTPHX-26DEC01-B54.5,Low Temperature Phoenix,KPHX,2026-12-01,between,54.0,55.0,0.09,0.19,0.81,0.91,min,56.0,0,1.93,real_measured,0.1522,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTPHX,KXLOWTPHX-26DEC01-B52.5,Low Temperature Phoenix,KPHX,2026-12-01,between,52.0,53.0,0.01,0.05,0.95,0.99,min,56.0,0,1.93,real_measured,0.0408,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTPHX,KXLOWTPHX-26DEC01-B50.5,Low Temperature Phoenix,KPHX,2026-12-01,between,50.0,51.0,0.0,0.02,0.98,1.0,min,56.0,0,1.93,real_measured,0.0038,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTNOLA,KXHIGHTNOLA-26DEC01-T68,New Orleans Max temp Daily,KMSY,2026-12-01,greater,68.0,,0.0,0.01,0.99,1.0,max,59.0,0,1.93,real_measured,0.0,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTNOLA,KXHIGHTNOLA-26DEC01-T61,New Orleans Max temp Daily,KMSY,2026-12-01,less,,61.0,0.01,0.02,0.98,0.99,max,59.0,0,1.93,real_measured,0.8502,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTNOLA,KXHIGHTNOLA-26DEC01-B67.5,New Orleans Max temp Daily,KMSY,2026-12-01,between,67.0,68.0,0.01,0.02,0.98,0.99,max,59.0,0,1.93,real_measured,0.0,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTNOLA,KXHIGHTNOLA-26DEC01-B65.5,New Orleans Max temp Daily,KMSY,2026-12-01,between,65.0,66.0,0.16,0.17,0.83,0.84,max,59.0,0,1.93,real_measured,0.0008,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTNOLA,KXHIGHTNOLA-26DEC01-B63.5,New Orleans Max temp Daily,KMSY,2026-12-01,between,63.0,64.0,0.78,0.79,0.21,0.22,max,59.0,0,1.93,real_measured,0.0143,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTNOLA,KXHIGHTNOLA-26DEC01-B61.5,New Orleans Max temp Daily,KMSY,2026-12-01,between,61.0,62.0,0.06,0.08,0.92,0.94,max,59.0,0,1.93,real_measured,0.0899,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTSEA,KXHIGHTSEA-26DEC01-T55,Seattle Maximum Temperature Daily,KSEA,2026-12-01,greater,55.0,,0.0,0.01,0.99,1.0,max,52.0,0,1.93,real_measured,0.0599,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTSEA,KXHIGHTSEA-26DEC01-T48,Seattle Maximum Temperature Daily,KSEA,2026-12-01,less,,48.0,0.01,0.02,0.98,0.99,max,52.0,0,1.93,real_measured,0.019,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTSEA,KXHIGHTSEA-26DEC01-B54.5,Seattle Maximum Temperature Daily,KSEA,2026-12-01,between,54.0,55.0,0.01,0.02,0.98,0.99,max,52.0,0,1.93,real_measured,0.0899,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTSEA,KXHIGHTSEA-26DEC01-B52.5,Seattle Maximum Temperature Daily,KSEA,2026-12-01,between,52.0,53.0,0.21,0.22,0.78,0.79,max,52.0,0,1.93,real_measured,0.198,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTSEA,KXHIGHTSEA-26DEC01-B50.5,Seattle Maximum Temperature Daily,KSEA,2026-12-01,between,50.0,51.0,0.71,0.72,0.28,0.29,max,52.0,0,1.93,real_measured,0.1522,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTSEA,KXHIGHTSEA-26DEC01-B48.5,Seattle Maximum Temperature Daily,KSEA,2026-12-01,between,48.0,49.0,0.06,0.07,0.93,0.94,max,52.0,0,1.93,real_measured,0.0408,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTSEA,KXHIGHTSEA-26NOV30-T56,Seattle Maximum Temperature Daily,KSEA,2026-11-30,greater,56.0,,0.0,0.01,0.99,1.0,max,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXHIGHTSEA,KXHIGHTSEA-26NOV30-T49,Seattle Maximum Temperature Daily,KSEA,2026-11-30,less,,49.0,0.0,0.01,0.99,1.0,max,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXHIGHTSEA,KXHIGHTSEA-26NOV30-B55.5,Seattle Maximum Temperature Daily,KSEA,2026-11-30,between,55.0,56.0,0.99,1.0,0.0,0.01,max,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXHIGHTSEA,KXHIGHTSEA-26NOV30-B53.5,Seattle Maximum Temperature Daily,KSEA,2026-11-30,between,53.0,54.0,0.0,0.01,0.99,1.0,max,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXHIGHTSEA,KXHIGHTSEA-26NOV30-B51.5,Seattle Maximum Temperature Daily,KSEA,2026-11-30,between,51.0,52.0,0.0,0.01,0.99,1.0,max,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXHIGHTSEA,KXHIGHTSEA-26NOV30-B49.5,Seattle Maximum Temperature Daily,KSEA,2026-11-30,between,49.0,50.0,0.0,0.01,0.99,1.0,max,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXLOWTSFO,KXLOWTSFO-26DEC01-T55,Lowest Temperature San Francisco,KSFO,2026-12-01,greater,55.0,,0.01,0.02,0.98,0.99,min,52.0,0,1.93,real_measured,0.0599,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTSFO,KXLOWTSFO-26DEC01-T48,Lowest Temperature San Francisco,KSFO,2026-12-01,less,,48.0,0.0,0.01,0.99,1.0,min,52.0,0,1.93,real_measured,0.019,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTSFO,KXLOWTSFO-26DEC01-B54.5,Lowest Temperature San Francisco,KSFO,2026-12-01,between,54.0,55.0,0.48,0.57,0.43,0.52,min,52.0,0,1.93,real_measured,0.0899,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTSFO,KXLOWTSFO-26DEC01-B52.5,Lowest Temperature San Francisco,KSFO,2026-12-01,between,52.0,53.0,0.4,0.41,0.59,0.6,min,52.0,0,1.93,real_measured,0.198,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTSFO,KXLOWTSFO-26DEC01-B50.5,Lowest Temperature San Francisco,KSFO,2026-12-01,between,50.0,51.0,0.03,0.08,0.92,0.97,min,52.0,0,1.93,real_measured,0.1522,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTSFO,KXLOWTSFO-26DEC01-B48.5,Lowest Temperature San Francisco,KSFO,2026-12-01,between,48.0,49.0,0.01,0.02,0.98,0.99,min,52.0,0,1.93,real_measured,0.0408,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTSFO,KXLOWTSFO-26NOV30-T57,Lowest Temperature San Francisco,KSFO,2026-11-30,greater,57.0,,0.0,0.01,0.99,1.0,min,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXLOWTSFO,KXLOWTSFO-26NOV30-T50,Lowest Temperature San Francisco,KSFO,2026-11-30,less,,50.0,0.0,0.01,0.99,1.0,min,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXLOWTSFO,KXLOWTSFO-26NOV30-B56.5,Lowest Temperature San Francisco,KSFO,2026-11-30,between,56.0,57.0,0.32,0.52,0.48,0.68,min,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXLOWTSFO,KXLOWTSFO-26NOV30-B54.5,Lowest Temperature San Francisco,KSFO,2026-11-30,between,54.0,55.0,0.5,0.7,0.3,0.5,min,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXLOWTSFO,KXLOWTSFO-26NOV30-B52.5,Lowest Temperature San Francisco,KSFO,2026-11-30,between,52.0,53.0,0.0,0.03,0.97,1.0,min,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXLOWTSFO,KXLOWTSFO-26NOV30-B50.5,Lowest Temperature San Francisco,KSFO,2026-11-30,between,50.0,51.0,0.0,0.01,0.99,1.0,min,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXLOWTPHIL,KXLOWTPHIL-26DEC01-T36,Lowest temperature in Philadelphia,KPHL,2026-12-01,greater,36.0,,0.87,0.96,0.04,0.13,min,36.0,0,1.93,real_measured,0.5,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTPHIL,KXLOWTPHIL-26DEC01-T29,Lowest temperature in Philadelphia,KPHL,2026-12-01,less,,29.0,0.0,0.01,0.99,1.0,min,36.0,0,1.93,real_measured,0.0001,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTPHIL,KXLOWTPHIL-26DEC01-B35.5,Lowest temperature in Philadelphia,KPHL,2026-12-01,between,35.0,36.0,0.05,0.15,0.85,0.95,min,36.0,0,1.93,real_measured,0.198,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTPHIL,KXLOWTPHIL-26DEC01-B33.5,Lowest temperature in Philadelphia,KPHL,2026-12-01,between,33.0,34.0,0.0,0.02,0.98,1.0,min,36.0,0,1.93,real_measured,0.0899,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTPHIL,KXLOWTPHIL-26DEC01-B31.5,Lowest temperature in Philadelphia,KPHL,2026-12-01,between,31.0,32.0,0.0,0.01,0.99,1.0,min,36.0,0,1.93,real_measured,0.0143,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTPHIL,KXLOWTPHIL-26DEC01-B29.5,Lowest temperature in Philadelphia,KPHL,2026-12-01,between,29.0,30.0,0.0,0.01,0.99,1.0,min,36.0,0,1.93,real_measured,0.0008,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTLV,KXHIGHTLV-26DEC01-T65,Las Vegas Max Daily Temperature,KLAS,2026-12-01,greater,65.0,,0.6,0.63,0.37,0.4,max,67.0,0,1.93,real_measured,0.8502,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTLV,KXHIGHTLV-26DEC01-T58,Las Vegas Max Daily Temperature,KLAS,2026-12-01,less,,58.0,0.0,0.01,0.99,1.0,max,67.0,0,1.93,real_measured,0.0,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTLV,KXHIGHTLV-26DEC01-B64.5,Las Vegas Max Daily Temperature,KLAS,2026-12-01,between,64.0,65.0,0.33,0.34,0.66,0.67,max,67.0,0,1.93,real_measured,0.0899,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTLV,KXHIGHTLV-26DEC01-B62.5,Las Vegas Max Daily Temperature,KLAS,2026-12-01,between,62.0,63.0,0.05,0.09,0.91,0.95,max,67.0,0,1.93,real_measured,0.0143,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTLV,KXHIGHTLV-26DEC01-B60.5,Las Vegas Max Daily Temperature,KLAS,2026-12-01,between,60.0,61.0,0.02,0.04,0.96,0.98,max,67.0,0,1.93,real_measured,0.0008,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTLV,KXHIGHTLV-26DEC01-B58.5,Las Vegas Max Daily Temperature,KLAS,2026-12-01,between,58.0,59.0,0.0,0.01,0.99,1.0,max,67.0,0,1.93,real_measured,0.0,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTLV,KXHIGHTLV-26NOV30-T71,Las Vegas Max Daily Temperature,KLAS,2026-11-30,greater,71.0,,0.0,0.01,0.99,1.0,max,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXHIGHTLV,KXHIGHTLV-26NOV30-T64,Las Vegas Max Daily Temperature,KLAS,2026-11-30,less,,64.0,0.0,0.01,0.99,1.0,max,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXHIGHTLV,KXHIGHTLV-26NOV30-B70.5,Las Vegas Max Daily Temperature,KLAS,2026-11-30,between,70.0,71.0,0.99,1.0,0.0,0.01,max,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXHIGHTLV,KXHIGHTLV-26NOV30-B68.5,Las Vegas Max Daily Temperature,KLAS,2026-11-30,between,68.0,69.0,0.0,0.01,0.99,1.0,max,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXHIGHTLV,KXHIGHTLV-26NOV30-B66.5,Las Vegas Max Daily Temperature,KLAS,2026-11-30,between,66.0,67.0,0.0,0.01,0.99,1.0,max,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXHIGHTLV,KXHIGHTLV-26NOV30-B64.5,Las Vegas Max Daily Temperature,KLAS,2026-11-30,between,64.0,65.0,0.0,0.01,0.99,1.0,max,,-1,,,,target_date_passed,2026-12-01T07:46:24.714529+00:00
+KXHIGHTDC,KXHIGHTDC-26DEC01-T55,Washington DC Daily Max Temp,KDCA,2026-12-01,greater,55.0,,0.0,0.01,0.99,1.0,max,59.0,0,1.93,real_measured,0.981,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTDC,KXHIGHTDC-26DEC01-T48,Washington DC Daily Max Temp,KDCA,2026-12-01,less,,48.0,0.01,0.02,0.98,0.99,max,59.0,0,1.93,real_measured,0.0,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTDC,KXHIGHTDC-26DEC01-B54.5,Washington DC Daily Max Temp,KDCA,2026-12-01,between,54.0,55.0,0.02,0.03,0.97,0.98,max,59.0,0,1.93,real_measured,0.0143,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTDC,KXHIGHTDC-26DEC01-B52.5,Washington DC Daily Max Temp,KDCA,2026-12-01,between,52.0,53.0,0.59,0.63,0.37,0.41,max,59.0,0,1.93,real_measured,0.0008,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTDC,KXHIGHTDC-26DEC01-B50.5,Washington DC Daily Max Temp,KDCA,2026-12-01,between,50.0,51.0,0.33,0.39,0.61,0.67,max,59.0,0,1.93,real_measured,0.0,estimated,2026-12-01T07:46:24.714529+00:00
+KXHIGHTDC,KXHIGHTDC-26DEC01-B48.5,Washington DC Daily Max Temp,KDCA,2026-12-01,between,48.0,49.0,0.01,0.02,0.98,0.99,max,59.0,0,1.93,real_measured,0.0,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTSATX,KXLOWTSATX-26DEC01-T43,Lowest Temperature SATX,KSAT,2026-12-01,greater,43.0,,0.07,0.4,0.6,0.93,min,41.0,0,1.93,real_measured,0.1498,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTSATX,KXLOWTSATX-26DEC01-T36,Lowest Temperature SATX,KSAT,2026-12-01,less,,36.0,0.0,0.02,0.98,1.0,min,41.0,0,1.93,real_measured,0.0048,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTSATX,KXLOWTSATX-26DEC01-B42.5,Lowest Temperature SATX,KSAT,2026-12-01,between,42.0,43.0,0.15,0.56,0.44,0.85,min,41.0,0,1.93,real_measured,0.1522,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTSATX,KXLOWTSATX-26DEC01-B40.5,Lowest Temperature SATX,KSAT,2026-12-01,between,40.0,41.0,0.21,0.46,0.54,0.79,min,41.0,0,1.93,real_measured,0.198,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTSATX,KXLOWTSATX-26DEC01-B38.5,Lowest Temperature SATX,KSAT,2026-12-01,between,38.0,39.0,0.03,0.21,0.79,0.97,min,41.0,0,1.93,real_measured,0.0899,estimated,2026-12-01T07:46:24.714529+00:00
+KXLOWTSATX,KXLOWTSATX-26DEC01-B36.5,Lowest Temperature SATX,KSAT,2026-12-01,between,36.0,37.0,0.01,0.05,0.95,0.99,min,41.0,0,1.93,real_measured,0.0143,estimated,2026-12-01T07:46:24.714529+00:00
