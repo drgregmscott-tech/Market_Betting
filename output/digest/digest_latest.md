@@ -1,9 +1,9 @@
-# Pipeline Digest -- 2026-12-05T07:30:13Z
+# Pipeline Digest -- 2026-12-05T17:06:11Z
 
 ## Run summary
-- Ingestion: 56168 rows (PrizePicks OK, Underdog OK)
-- Estimation: 56168 rows estimated (from 56168 ingested props)
-- CLV logging: 19 newly flagged, 0 newly closed, 64 still open (112609 total ever logged)
+- Ingestion: 49900 rows (PrizePicks OK, Underdog OK)
+- Estimation: 49900 rows estimated (from 49900 ingested props)
+- CLV logging: 1 newly flagged, 0 newly closed, 65 still open (112610 total ever logged)
 
 ## Currently open flags
 Sizing is a manual step (sizing_engine.py, Session 2.6) -- this table is what to scan to pick a pair worth sizing.
@@ -61,6 +61,7 @@ Sizing is a manual step (sizing_engine.py, Session 2.6) -- this table is what to
 | prizepicks|17823967 | prizepicks | Harrison Wallace III | Rec Targets | under | 0.041866722411096347 | 2026-12-05T07:35:39Z | 2026-12-06T16:05:00.000-05:00 |
 | prizepicks|17825713 | prizepicks | Austin Ekeler | Recs | under | 0.04081500754277034 | 2026-12-05T07:35:39Z | 2026-12-06T13:00:00.000-05:00 |
 | prizepicks|17823986 | prizepicks | Pat Bryant | Rec Targets | under | 0.04069435736990834 | 2026-12-05T07:35:39Z | 2026-12-06T16:05:00.000-05:00 |
+| prizepicks|17825712 | prizepicks | Dylan Sampson | Recs | under | 0.03947922830979089 | 2026-12-05T17:12:37Z | 2026-12-06T13:00:00.000-05:00 |
 | prizepicks|17824006 | prizepicks | Elic Ayomanor | Rec Targets | under | 0.03775453596119982 | 2026-12-05T07:35:39Z | 2026-12-06T13:00:00.000-05:00 |
 | prizepicks|17707760 | prizepicks | Clint Walker | Rec Yards | over | 0.03773583755034249 | 2026-12-02T13:55:39Z | 2026-12-05T12:00:00.000-05:00 |
 | prizepicks|17797424 | prizepicks | Tony Pollard | Rec Targets | under | 0.03736872269425906 | 2026-12-04T10:23:02Z | 2026-12-06T13:00:00.000-05:00 |
