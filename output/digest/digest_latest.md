@@ -1,17 +1,17 @@
-# Pipeline Digest -- 2026-12-10T02:54:31Z
+# Pipeline Digest -- 2026-12-10T19:32:57Z
 
 ## Run summary
-- Ingestion: 55826 rows (PrizePicks OK, Underdog OK)
-- Estimation: 55826 rows estimated (from 55826 ingested props)
-- CLV logging: 44 newly flagged, 0 newly closed, 78 still open (112725 total ever logged)
+- Ingestion: 62554 rows (PrizePicks OK, Underdog OK)
+- Estimation: 62554 rows estimated (from 62554 ingested props)
+- CLV logging: 1 newly flagged, 0 newly closed, 77 still open (112726 total ever logged)
 
 ## Currently open flags
 Sizing is a manual step (sizing_engine.py, Session 2.6) -- this table is what to scan to pick a pair worth sizing.
 
 | flag_id | platform | player_name | stat_type | flagged_side | first_flagged_edge | first_flagged_at | game_start_time |
 |---|---|---|---|---|---|---|---|
-| prizepicks|17949577 | prizepicks | Justin Jefferson | Recs | under | 0.35094246505677495 | 2026-12-08T23:32:50Z | 2026-12-10T20:15:00.000-05:00 |
 | prizepicks|17920160 | prizepicks | Justin Herbert | Pass Yards | under | 0.35094246505677495 | 2026-12-08T10:51:50Z | 2026-12-13T16:05:00.000-05:00 |
+| prizepicks|17949577 | prizepicks | Justin Jefferson | Recs | under | 0.35094246505677495 | 2026-12-08T23:32:50Z | 2026-12-10T20:15:00.000-05:00 |
 | prizepicks|17920156 | prizepicks | Cam Ward | Pass Yards | under | 0.3074498814254364 | 2026-12-08T10:51:50Z | 2026-12-13T13:00:00.000-05:00 |
 | prizepicks|17920152 | prizepicks | Joe Milton III | Pass Yards | under | 0.2856961515724393 | 2026-12-08T10:51:50Z | 2026-12-13T13:00:00.000-05:00 |
 | prizepicks|17920157 | prizepicks | Jared Goff | Pass Yards | under | 0.2718777295038902 | 2026-12-08T10:51:50Z | 2026-12-13T13:00:00.000-05:00 |
@@ -32,7 +32,6 @@ Sizing is a manual step (sizing_engine.py, Session 2.6) -- this table is what to
 | prizepicks|17996281 | prizepicks | Ladd McConkey | Rec Targets | under | 0.10052269185303908 | 2026-12-10T03:02:49Z | 2026-12-13T16:05:00.000-05:00 |
 | prizepicks|17947179 | prizepicks | Blake Corum | Rec Targets | under | 0.08527899213139367 | 2026-12-08T23:32:50Z | 2026-12-13T16:25:00.000-05:00 |
 | prizepicks|17947181 | prizepicks | Xavier Smith | Rec Targets | under | 0.08477723366635204 | 2026-12-08T23:32:50Z | 2026-12-13T16:25:00.000-05:00 |
-| prizepicks|17996237 | prizepicks | Kyle Pitts Sr. | Rec Targets | under | 0.08400673067150399 | 2026-12-10T03:02:49Z | 2026-12-13T13:00:00.000-05:00 |
 | prizepicks|17920958 | prizepicks | Nico Collins | Rec Yards | under | 0.08257774720811761 | 2026-12-08T10:51:50Z | 2026-12-13T13:00:00.000-05:00 |
 | prizepicks|17920762 | prizepicks | Quinshon Judkins | Rush Yards | under | 0.08151446984433175 | 2026-12-08T10:51:50Z | 2026-12-13T13:00:00.000-05:00 |
 | prizepicks|18009320 | prizepicks | Stefon Diggs | Rec Targets | under | 0.07953183937209085 | 2026-12-10T03:02:49Z | 2026-12-13T13:00:00.000-05:00 |
@@ -42,7 +41,6 @@ Sizing is a manual step (sizing_engine.py, Session 2.6) -- this table is what to
 | prizepicks|17920974 | prizepicks | Jameson Williams | Rec Yards | under | 0.07563901981136212 | 2026-12-08T10:51:50Z | 2026-12-13T13:00:00.000-05:00 |
 | prizepicks|17920955 | prizepicks | Caleb Douglas | Rec Yards | under | 0.07539446420127793 | 2026-12-08T10:51:50Z | 2026-12-13T13:00:00.000-05:00 |
 | prizepicks|17996321 | prizepicks | Tony Pollard | Rec Targets | under | 0.0740405001674076 | 2026-12-10T03:02:49Z | 2026-12-13T13:00:00.000-05:00 |
-| prizepicks|17923010 | prizepicks | T.J. Hockenson | Rec Targets | under | 0.071351384069258 | 2026-12-08T10:51:50Z | 2026-12-10T20:15:00.000-05:00 |
 | prizepicks|17920775 | prizepicks | Omarion Hampton | Rush Yards | under | 0.07100204260946685 | 2026-12-08T10:51:50Z | 2026-12-13T16:05:00.000-05:00 |
 | prizepicks|17996312 | prizepicks | Bucky Irving | Rec Targets | under | 0.06986835057679064 | 2026-12-10T03:02:49Z | 2026-12-13T13:00:00.000-05:00 |
 | prizepicks|17920987 | prizepicks | DJ Moore | Rec Yards | under | 0.06757742894414098 | 2026-12-08T10:51:50Z | 2026-12-13T20:20:00.000-05:00 |
@@ -64,6 +62,7 @@ Sizing is a manual step (sizing_engine.py, Session 2.6) -- this table is what to
 | prizepicks|17996268 | prizepicks | Jameson Williams | Rec Targets | under | 0.05042947191201297 | 2026-12-10T03:02:49Z | 2026-12-13T13:00:00.000-05:00 |
 | prizepicks|18009321 | prizepicks | Treylon Burks | Rec Targets | under | 0.05030867886816226 | 2026-12-10T03:02:49Z | 2026-12-13T13:00:00.000-05:00 |
 | prizepicks|17996310 | prizepicks | Jaxon Smith-Njigba | Rec Targets | under | 0.04944836776203465 | 2026-12-10T03:02:49Z | 2026-12-13T16:25:00.000-05:00 |
+| prizepicks|17956762 | prizepicks | Jaxon Smith-Njigba | Recs | under | 0.048240169186960835 | 2026-12-10T19:39:59Z | 2026-12-13T16:25:00.000-05:00 |
 | prizepicks|17956744 | prizepicks | Zach Charbonnet | Recs | under | 0.04658615562328716 | 2026-12-10T03:02:49Z | 2026-12-13T16:25:00.000-05:00 |
 | prizepicks|17996274 | prizepicks | Tyler Warren | Rec Targets | under | 0.046585818947382784 | 2026-12-10T03:02:49Z | 2026-12-13T13:00:00.000-05:00 |
 | prizepicks|17996319 | prizepicks | Elic Ayomanor | Rec Targets | under | 0.0455555331816061 | 2026-12-10T03:02:49Z | 2026-12-13T13:00:00.000-05:00 |
