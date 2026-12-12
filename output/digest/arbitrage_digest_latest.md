@@ -1,8 +1,8 @@
-# Arbitrage Pipeline Digest -- 2026-12-11T06:35:04Z
+# Arbitrage Pipeline Digest -- 2026-12-12T06:33:13Z
 
 ## Run summary
-- Kalshi ingestion: 3263 rows kept (872 target series, 95 down-ballot)
-- Polymarket ingestion: 24320 rows
+- Kalshi ingestion: 2983 rows kept (875 target series, 95 down-ballot)
+- Polymarket ingestion: 24777 rows
 - Venue matching: 10 candidate pairs (0 elections-wide)
 - Detection: 1 flags (0 single-venue, 1 cross-venue) from 10 candidate pairs checked
 
@@ -11,4 +11,4 @@ Sizing is a manual step (`sizing_engine.py arbitrage size`, Session 3.3) -- this
 
 | opportunity_type | platform_a | title_a | leg_a_ask | platform_b | title_b | leg_b_ask | net_profit_per_dollar | liquidity_sufficient | legal_footprint_status |
 |---|---|---|---|---|---|---|---|---|---|
-| cross_venue | polymarket | Will Waymo launch in New York, NY by December 31 2026? | 0.014 | kalshi | Rain in New York City on Dec 31, 2026? | 0.68 | 0.2853 | False | both_venues_available |
+| cross_venue | polymarket | Will Waymo launch in New York, NY by December 31 2026? | 0.014 | kalshi | Rain in New York City on Dec 31, 2026? | 0.63 | 0.3353 | False | both_venues_available |
