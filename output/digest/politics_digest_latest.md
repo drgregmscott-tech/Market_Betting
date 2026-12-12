@@ -1,4 +1,4 @@
-# Politics Pipeline Digest -- 2026-12-11T06:50:31Z
+# Politics Pipeline Digest -- 2026-12-12T06:48:03Z
 
 ## Run summary
 - Race-market ingestion: 427 races (0 on both venues, 95 Kalshi series matched)
