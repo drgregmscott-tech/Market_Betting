@@ -1,11 +1,11 @@
-# Props Pipeline Digest -- 2026-12-12T01:43:52Z
+# Props Pipeline Digest -- 2026-12-12T19:55:33Z
 
 ## Run summary
-- DraftKings ingestion: 673 rows across 8 events (OK)
+- DraftKings ingestion: 686 rows across 8 events (OK)
 - FanDuel ingestion: 0 rows (OK)
-- BetMGM ingestion (via Rotowire): 1126 rows (OK)
-- Estimation: 1799 rows written (from 1799 ingested rows) -- status breakdown: {'estimated': 833, 'unsupported_market_first_scorer': 477, 'unsupported_stat_type': 379, 'no_player_match': 95, 'insufficient_history': 14, 'no_line_value': 1}
-- CLV logging: 3 newly flagged, 0 newly closed, 80 still open (2118 total ever logged)
+- BetMGM ingestion (via Rotowire): 1127 rows (OK)
+- Estimation: 1813 rows written (from 1813 ingested rows) -- status breakdown: {'estimated': 834, 'unsupported_market_first_scorer': 479, 'unsupported_stat_type': 384, 'no_player_match': 91, 'insufficient_history': 24, 'no_line_value': 1}
+- CLV logging: 0 newly flagged, 0 newly closed, 80 still open (2118 total ever logged)
 
 ## Currently open flags
 Sizing is a manual step (`sizing_engine.py props size`, Session 6.4) -- this table is what to scan to pick a flag worth sizing. `implied_prob_includes_field_vig` matters here more than for the other tracks: a row still reporting True carries a real, separate uncertainty (Session 6.4's `PROPS_FIELD_VIG_UNRESOLVED_MULTIPLIER` dampener) that a bigger raw edge number does not describe.
