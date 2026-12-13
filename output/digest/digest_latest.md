@@ -1,9 +1,9 @@
-# Pipeline Digest -- 2026-12-13T00:00:15Z
+# Pipeline Digest -- 2026-12-13T13:13:42Z
 
 ## Run summary
-- Ingestion: 46413 rows (PrizePicks OK, Underdog OK)
-- Estimation: 46413 rows estimated (from 46413 ingested props)
-- CLV logging: 6 newly flagged, 0 newly closed, 79 still open (112745 total ever logged)
+- Ingestion: 37728 rows (PrizePicks OK, Underdog OK)
+- Estimation: 37728 rows estimated (from 37728 ingested props)
+- CLV logging: 2 newly flagged, 0 newly closed, 80 still open (112747 total ever logged)
 
 ## Currently open flags
 Sizing is a manual step (sizing_engine.py, Session 2.6) -- this table is what to scan to pick a pair worth sizing.
@@ -39,6 +39,7 @@ Sizing is a manual step (sizing_engine.py, Session 2.6) -- this table is what to
 | prizepicks|18086532 | prizepicks | Joe Milton III | Pass+Rush+Rec TDs | under | 0.08726889413958683 | 2026-12-13T00:07:15Z | 2026-12-13T13:00:00.000-05:00 |
 | prizepicks|17947179 | prizepicks | Blake Corum | Rec Targets | under | 0.08527899213139367 | 2026-12-08T23:32:50Z | 2026-12-13T16:25:00.000-05:00 |
 | prizepicks|17947181 | prizepicks | Xavier Smith | Rec Targets | under | 0.08477723366635204 | 2026-12-08T23:32:50Z | 2026-12-13T16:25:00.000-05:00 |
+| prizepicks|18098760 | prizepicks | Kyle McCord | Fantasy Score | under | 0.08335478134333751 | 2026-12-13T13:17:33Z | 2026-12-13T13:00:00.000-05:00 |
 | prizepicks|18036626 | prizepicks | Zavion Thomas | Rec Targets | under | 0.08296702596073058 | 2026-12-11T10:18:06Z | 2026-12-13T13:00:00.000-05:00 |
 | prizepicks|17996735 | prizepicks | Tank Dell | Recs | under | 0.07951580127366664 | 2026-12-10T03:02:49Z | 2026-12-13T13:00:00.000-05:00 |
 | prizepicks|18086531 | prizepicks | Cam Ward | Pass+Rush+Rec TDs | under | 0.07831662109639248 | 2026-12-13T00:07:15Z | 2026-12-13T13:00:00.000-05:00 |
@@ -63,13 +64,13 @@ Sizing is a manual step (sizing_engine.py, Session 2.6) -- this table is what to
 | prizepicks|17920766 | prizepicks | Breece Hall | Rush Yards | under | 0.05350806123080798 | 2026-12-08T10:51:50Z | 2026-12-13T13:00:00.000-05:00 |
 | prizepicks|17996299 | prizepicks | Breece Hall | Rec Targets | under | 0.05318848476410276 | 2026-12-10T03:02:49Z | 2026-12-13T13:00:00.000-05:00 |
 | prizepicks|17971338 | prizepicks | Elic Ayomanor | Recs | under | 0.05307060813585185 | 2026-12-10T03:02:49Z | 2026-12-13T13:00:00.000-05:00 |
-| prizepicks|17996309 | prizepicks | Zach Charbonnet | Rec Targets | under | 0.05230197573108475 | 2026-12-10T03:02:49Z | 2026-12-13T16:25:00.000-05:00 |
 | prizepicks|17996268 | prizepicks | Jameson Williams | Rec Targets | under | 0.05042947191201297 | 2026-12-10T03:02:49Z | 2026-12-13T13:00:00.000-05:00 |
 | prizepicks|17996310 | prizepicks | Jaxon Smith-Njigba | Rec Targets | under | 0.04944836776203465 | 2026-12-10T03:02:49Z | 2026-12-13T16:25:00.000-05:00 |
 | prizepicks|17956762 | prizepicks | Jaxon Smith-Njigba | Recs | under | 0.048240169186960835 | 2026-12-10T19:39:59Z | 2026-12-13T16:25:00.000-05:00 |
 | prizepicks|17956744 | prizepicks | Zach Charbonnet | Recs | under | 0.04658615562328716 | 2026-12-10T03:02:49Z | 2026-12-13T16:25:00.000-05:00 |
 | prizepicks|17996274 | prizepicks | Tyler Warren | Rec Targets | under | 0.046585818947382784 | 2026-12-10T03:02:49Z | 2026-12-13T13:00:00.000-05:00 |
 | prizepicks|17968812 | prizepicks | Derrick Henry | Rush TDs | over | 0.04657571356313539 | 2026-12-12T05:52:36Z | 2026-12-13T13:00:00.000-05:00 |
+| prizepicks|18004948 | prizepicks | Zavion Thomas | Recs | under | 0.04583786138815504 | 2026-12-13T13:17:33Z | 2026-12-13T13:00:00.000-05:00 |
 | prizepicks|17996319 | prizepicks | Elic Ayomanor | Rec Targets | under | 0.0455555331816061 | 2026-12-10T03:02:49Z | 2026-12-13T13:00:00.000-05:00 |
 | prizepicks|18009304 | prizepicks | Christian Watson | Rec Targets | under | 0.0435054019343637 | 2026-12-10T03:02:49Z | 2026-12-13T20:20:00.000-05:00 |
 | prizepicks|17996250 | prizepicks | Luther Burden III | Rec Targets | under | 0.042346458130820164 | 2026-12-10T03:02:49Z | 2026-12-13T13:00:00.000-05:00 |
