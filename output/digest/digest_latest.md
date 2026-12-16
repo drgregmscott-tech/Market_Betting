@@ -1,9 +1,9 @@
-# Pipeline Digest -- 2026-12-16T03:41:48Z
+# Pipeline Digest -- 2026-12-16T15:20:21Z
 
 ## Run summary
-- Ingestion: 28709 rows (PrizePicks OK, Underdog OK)
-- Estimation: 28709 rows estimated (from 28709 ingested props)
-- CLV logging: 56 newly flagged, 0 newly closed, 57 still open (112807 total ever logged)
+- Ingestion: 39739 rows (PrizePicks OK, Underdog OK)
+- Estimation: 39739 rows estimated (from 39739 ingested props)
+- CLV logging: 2 newly flagged, 0 newly closed, 56 still open (112809 total ever logged)
 
 ## Currently open flags
 Sizing is a manual step (sizing_engine.py, Session 2.6) -- this table is what to scan to pick a pair worth sizing.
@@ -18,6 +18,7 @@ Sizing is a manual step (sizing_engine.py, Session 2.6) -- this table is what to
 | prizepicks|18152387 | prizepicks | Rome Odunze | Rec Targets | under | 0.17283397521899513 | 2026-12-16T03:50:15Z | 2026-12-19T20:20:00.000-05:00 |
 | prizepicks|18004473 | prizepicks | Addison Ostrenga | Rec Yards | over | 0.16387274265154206 | 2026-12-12T05:52:36Z | 2026-12-19T12:00:00.000-05:00 |
 | prizepicks|18182192 | prizepicks | Konata Mumpfield | Rec Targets | under | 0.16108317645381875 | 2026-12-16T03:50:15Z | 2026-12-20T16:25:00.000-05:00 |
+| prizepicks|18170705 | prizepicks | Fernando Mendoza | Pass Attempts | under | 0.16045234085027327 | 2026-12-16T15:28:22Z | 2026-12-20T16:25:00.000-05:00 |
 | prizepicks|18147018 | prizepicks | David Njoku | Rec Targets | under | 0.14657172470332003 | 2026-12-16T03:50:15Z | 2026-12-17T20:15:00.000-05:00 |
 | prizepicks|18145978 | prizepicks | Emeka Egbuka | Rec Yards | under | 0.1271058884316093 | 2026-12-16T03:50:15Z | 2026-12-20T13:00:00.000-05:00 |
 | prizepicks|18195129 | prizepicks | Luke Farrell | Rec Yards | over | 0.12566610109247567 | 2026-12-16T03:50:15Z | 2026-12-17T20:15:00.000-05:00 |
@@ -26,7 +27,6 @@ Sizing is a manual step (sizing_engine.py, Session 2.6) -- this table is what to
 | prizepicks|18151618 | prizepicks | Patrick Mahomes | Pass Attempts | under | 0.10376901448626075 | 2026-12-16T03:50:15Z | 2026-12-21T20:15:00.000-05:00 |
 | prizepicks|18145969 | prizepicks | Tyler Warren | Rec Yards | under | 0.09850035365214882 | 2026-12-16T03:50:15Z | 2026-12-20T13:00:00.000-05:00 |
 | prizepicks|18182190 | prizepicks | Colby Parkinson | Rec Targets | under | 0.09744440576774072 | 2026-12-16T03:50:15Z | 2026-12-20T16:25:00.000-05:00 |
-| prizepicks|18145172 | prizepicks | Anthony Richardson Sr. | Rush Yards | under | 0.09219510262496111 | 2026-12-16T03:50:15Z | 2026-12-20T13:00:00.000-05:00 |
 | prizepicks|18195131 | prizepicks | Efton Chism III | Rec Yards | over | 0.09163869595842755 | 2026-12-16T03:50:15Z | 2026-12-21T20:15:00.000-05:00 |
 | prizepicks|18145976 | prizepicks | Jordyn Tyson | Rec Yards | under | 0.08916352240853098 | 2026-12-16T03:50:15Z | 2026-12-20T13:00:00.000-05:00 |
 | prizepicks|18147016 | prizepicks | Mike Evans | Rec Targets | under | 0.08779740017097415 | 2026-12-16T03:50:15Z | 2026-12-17T20:15:00.000-05:00 |
@@ -40,10 +40,10 @@ Sizing is a manual step (sizing_engine.py, Session 2.6) -- this table is what to
 | prizepicks|18108615 | prizepicks | PJ Martin | Rush Atts | under | 0.06659251354351003 | 2026-12-16T03:50:15Z | 2026-12-16T19:30:00.000-05:00 |
 | prizepicks|18147014 | prizepicks | Deebo Samuel Sr. | Rec Targets | under | 0.06644616319857732 | 2026-12-16T03:50:15Z | 2026-12-17T20:15:00.000-05:00 |
 | prizepicks|18182211 | prizepicks | Zach Charbonnet | Rec Targets | under | 0.05918764845993307 | 2026-12-16T03:50:15Z | 2026-12-19T17:00:00.000-05:00 |
+| prizepicks|18180589 | prizepicks | LJ Martin | Rush Atts | under | 0.05846600374637578 | 2026-12-16T15:28:22Z | 2026-12-18T20:00:00.000-05:00 |
 | prizepicks|18195001 | prizepicks | Quentin Johnston | Rec Targets | under | 0.05594405942436598 | 2026-12-16T03:50:15Z | 2026-12-17T20:15:00.000-05:00 |
 | prizepicks|18152383 | prizepicks | Khalil Shakir | Rec Targets | under | 0.0559426117362295 | 2026-12-16T03:50:15Z | 2026-12-19T20:20:00.000-05:00 |
 | prizepicks|18145972 | prizepicks | Nico Collins | Rec Yards | under | 0.054349887193952395 | 2026-12-16T03:50:15Z | 2026-12-20T13:00:00.000-05:00 |
-| prizepicks|18145352 | prizepicks | Jonathan Taylor | Rush Yards | under | 0.053991030528435124 | 2026-12-16T03:50:15Z | 2026-12-20T13:00:00.000-05:00 |
 | prizepicks|17988975 | prizepicks | Turbo Richard | Rush Atts | under | 0.04952415260895371 | 2026-12-16T03:50:15Z | 2026-12-18T20:00:00.000-05:00 |
 | prizepicks|18157603 | prizepicks | Jaxon Smith-Njigba | Rec Targets | under | 0.04875674292755616 | 2026-12-16T03:50:15Z | 2026-12-19T17:00:00.000-05:00 |
 | prizepicks|18182193 | prizepicks | Tyler Higbee | Rec Targets | under | 0.048377469374452975 | 2026-12-16T03:50:15Z | 2026-12-20T16:25:00.000-05:00 |
@@ -65,5 +65,4 @@ Sizing is a manual step (sizing_engine.py, Session 2.6) -- this table is what to
 | prizepicks|18194998 | prizepicks | Brock Bowers | Rec Targets | under | 0.03389869318745142 | 2026-12-16T03:50:15Z | 2026-12-20T16:25:00.000-05:00 |
 | prizepicks|18157604 | prizepicks | DeVonta Smith | Rec Targets | under | 0.03359846945862455 | 2026-12-16T03:50:15Z | 2026-12-19T17:00:00.000-05:00 |
 | prizepicks|18145354 | prizepicks | Woody Marks | Rush Yards | under | 0.03266327838291516 | 2026-12-16T03:50:15Z | 2026-12-20T13:00:00.000-05:00 |
-| prizepicks|18196473 | prizepicks | Shuai Zhang | Break Points Won | under | 0.03200982584126233 | 2026-12-16T03:50:15Z | 2026-12-16T05:10:00.000-05:00 |
 | prizepicks|18182215 | prizepicks | Josh Downs | Rec Targets | under | 0.030244093789787985 | 2026-12-16T03:50:15Z | 2026-12-21T20:15:00.000-05:00 |
