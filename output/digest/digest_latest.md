@@ -1,9 +1,9 @@
-# Pipeline Digest -- 2026-12-16T23:02:52Z
+# Pipeline Digest -- 2026-12-17T05:41:18Z
 
 ## Run summary
-- Ingestion: 43144 rows (PrizePicks OK, Underdog OK)
-- Estimation: 43144 rows estimated (from 43144 ingested props)
-- CLV logging: 31 newly flagged, 0 newly closed, 82 still open (112840 total ever logged)
+- Ingestion: 27556 rows (PrizePicks OK, Underdog OK)
+- Estimation: 27556 rows estimated (from 27556 ingested props)
+- CLV logging: 0 newly flagged, 0 newly closed, 80 still open (112840 total ever logged)
 
 ## Currently open flags
 Sizing is a manual step (sizing_engine.py, Session 2.6) -- this table is what to scan to pick a pair worth sizing.
@@ -23,7 +23,6 @@ Sizing is a manual step (sizing_engine.py, Session 2.6) -- this table is what to
 | prizepicks|18147018 | prizepicks | David Njoku | Rec Targets | under | 0.14657172470332003 | 2026-12-16T03:50:15Z | 2026-12-17T20:15:00.000-05:00 |
 | prizepicks|18240047 | prizepicks | Drake London | Rec Targets | under | 0.1450788221945828 | 2026-12-16T23:08:08Z | 2026-12-20T13:00:00.000-05:00 |
 | prizepicks|18240095 | prizepicks | Xavier Restrepo | Rec Targets | under | 0.1418466218247002 | 2026-12-16T23:08:08Z | 2026-12-20T13:00:00.000-05:00 |
-| prizepicks|18145978 | prizepicks | Emeka Egbuka | Rec Yards | under | 0.1271058884316093 | 2026-12-16T03:50:15Z | 2026-12-20T13:00:00.000-05:00 |
 | prizepicks|18195129 | prizepicks | Luke Farrell | Rec Yards | over | 0.12566610109247567 | 2026-12-16T03:50:15Z | 2026-12-17T20:15:00.000-05:00 |
 | prizepicks|18240096 | prizepicks | Chig Okonkwo | Rec Targets | under | 0.11866483853346466 | 2026-12-16T23:08:08Z | 2026-12-20T13:00:00.000-05:00 |
 | prizepicks|18121541 | prizepicks | Ladd McConkey | Recs | under | 0.11780206852918274 | 2026-12-16T23:08:08Z | 2026-12-17T20:15:00.000-05:00 |
@@ -48,7 +47,6 @@ Sizing is a manual step (sizing_engine.py, Session 2.6) -- this table is what to
 | prizepicks|18145991 | prizepicks | Kyle Pitts Sr. | Rec Yards | under | 0.06752620331223247 | 2026-12-16T03:50:15Z | 2026-12-20T13:00:00.000-05:00 |
 | prizepicks|18240042 | prizepicks | Harrison Wallace III | Rec Targets | under | 0.06746767903382611 | 2026-12-16T23:08:08Z | 2026-12-20T16:05:00.000-05:00 |
 | prizepicks|18182204 | prizepicks | Amon-Ra St. Brown | Rec Targets | under | 0.06663583756294456 | 2026-12-16T03:50:15Z | 2026-12-20T20:20:00.000-05:00 |
-| prizepicks|18108615 | prizepicks | PJ Martin | Rush Atts | under | 0.06659251354351003 | 2026-12-16T03:50:15Z | 2026-12-16T19:30:00.000-05:00 |
 | prizepicks|18147014 | prizepicks | Deebo Samuel Sr. | Rec Targets | under | 0.06644616319857732 | 2026-12-16T03:50:15Z | 2026-12-17T20:15:00.000-05:00 |
 | prizepicks|18240045 | prizepicks | Trey McBride | Rec Targets | under | 0.06602243770873195 | 2026-12-16T23:08:08Z | 2026-12-20T16:05:00.000-05:00 |
 | prizepicks|18240070 | prizepicks | Marvin Harrison Jr. | Rec Targets | under | 0.06027862107116022 | 2026-12-16T23:08:08Z | 2026-12-20T13:00:00.000-05:00 |
