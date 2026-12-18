@@ -1,9 +1,9 @@
-# Pipeline Digest -- 2026-12-18T05:06:39Z
+# Pipeline Digest -- 2026-12-18T20:30:23Z
 
 ## Run summary
-- Ingestion: 39985 rows (PrizePicks OK, Underdog OK)
-- Estimation: 39985 rows estimated (from 39985 ingested props)
-- CLV logging: 6 newly flagged, 0 newly closed, 68 still open (112846 total ever logged)
+- Ingestion: 56606 rows (PrizePicks OK, Underdog OK)
+- Estimation: 56606 rows estimated (from 56606 ingested props)
+- CLV logging: 0 newly flagged, 0 newly closed, 66 still open (112846 total ever logged)
 
 ## Currently open flags
 Sizing is a manual step (sizing_engine.py, Session 2.6) -- this table is what to scan to pick a pair worth sizing.
@@ -35,7 +35,6 @@ Sizing is a manual step (sizing_engine.py, Session 2.6) -- this table is what to
 | prizepicks|18195007 | prizepicks | Pat Bryant | Rec Targets | under | 0.08618570152039906 | 2026-12-16T03:50:15Z | 2026-12-20T16:25:00.000-05:00 |
 | prizepicks|18240097 | prizepicks | Stefon Diggs | Rec Targets | under | 0.07895493635086603 | 2026-12-16T23:08:08Z | 2026-12-20T13:00:00.000-05:00 |
 | prizepicks|18182222 | prizepicks | Hunter Henry | Rec Targets | under | 0.07723249253087527 | 2026-12-16T03:50:15Z | 2026-12-21T20:15:00.000-05:00 |
-| prizepicks|18233154 | prizepicks | Cyncir Bowers | Rush Atts | under | 0.07649418265675856 | 2026-12-16T23:08:08Z | 2026-12-18T11:00:00.000-05:00 |
 | prizepicks|18166323 | prizepicks | Javonte Williams | Rush TDs | over | 0.07607774547339885 | 2026-12-16T03:50:15Z | 2026-12-20T16:25:00.000-05:00 |
 | prizepicks|18009950 | prizepicks | Thomas Castellanos | Rush Atts | under | 0.07244410439971727 | 2026-12-16T23:08:08Z | 2026-12-19T19:30:00.000-05:00 |
 | prizepicks|18240042 | prizepicks | Harrison Wallace III | Rec Targets | under | 0.06746767903382611 | 2026-12-16T23:08:08Z | 2026-12-20T16:05:00.000-05:00 |
@@ -50,7 +49,6 @@ Sizing is a manual step (sizing_engine.py, Session 2.6) -- this table is what to
 | prizepicks|18145972 | prizepicks | Nico Collins | Rec Yards | under | 0.054349887193952395 | 2026-12-16T03:50:15Z | 2026-12-20T13:00:00.000-05:00 |
 | prizepicks|18145352 | prizepicks | Jonathan Taylor | Rush Yards | under | 0.053991030528435124 | 2026-12-16T03:50:15Z | 2026-12-20T13:00:00.000-05:00 |
 | prizepicks|17988975 | prizepicks | Turbo Richard | Rush Atts | under | 0.04952415260895371 | 2026-12-16T03:50:15Z | 2026-12-18T20:00:00.000-05:00 |
-| prizepicks|18240051 | prizepicks | Zay Flowers | Rec Targets | under | 0.04935983898226559 | 2026-12-16T23:08:08Z | 2026-12-20T13:00:00.000-05:00 |
 | prizepicks|18240062 | prizepicks | Christian Watson | Rec Targets | under | 0.04923121151690435 | 2026-12-16T23:08:08Z | 2026-12-20T13:00:00.000-05:00 |
 | prizepicks|18240063 | prizepicks | Jonnu Smith | Rec Targets | under | 0.04919363360865203 | 2026-12-16T23:08:08Z | 2026-12-20T13:00:00.000-05:00 |
 | prizepicks|18263298 | prizepicks | Emeka Egbuka | Rec Targets | under | 0.04779729369945784 | 2026-12-18T05:11:00Z | 2026-12-20T13:00:00.000-05:00 |
