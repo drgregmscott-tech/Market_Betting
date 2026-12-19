@@ -1,9 +1,9 @@
-# Pipeline Digest -- 2026-12-19T04:57:56Z
+# Pipeline Digest -- 2026-12-19T14:04:07Z
 
 ## Run summary
-- Ingestion: 45161 rows (PrizePicks OK, Underdog OK)
-- Estimation: 45161 rows estimated (from 45161 ingested props)
-- CLV logging: 18 newly flagged, 0 newly closed, 80 still open (112864 total ever logged)
+- Ingestion: 51668 rows (PrizePicks OK, Underdog OK)
+- Estimation: 51668 rows estimated (from 51668 ingested props)
+- CLV logging: 0 newly flagged, 0 newly closed, 79 still open (112864 total ever logged)
 
 ## Currently open flags
 Sizing is a manual step (sizing_engine.py, Session 2.6) -- this table is what to scan to pick a pair worth sizing.
@@ -61,7 +61,6 @@ Sizing is a manual step (sizing_engine.py, Session 2.6) -- this table is what to
 | prizepicks|18145972 | prizepicks | Nico Collins | Rec Yards | under | 0.054349887193952395 | 2026-12-16T03:50:15Z | 2026-12-20T13:00:00.000-05:00 |
 | prizepicks|18145352 | prizepicks | Jonathan Taylor | Rush Yards | under | 0.053991030528435124 | 2026-12-16T03:50:15Z | 2026-12-20T13:00:00.000-05:00 |
 | prizepicks|18240062 | prizepicks | Christian Watson | Rec Targets | under | 0.04923121151690435 | 2026-12-16T23:08:08Z | 2026-12-20T13:00:00.000-05:00 |
-| prizepicks|18240063 | prizepicks | Jonnu Smith | Rec Targets | under | 0.04919363360865203 | 2026-12-16T23:08:08Z | 2026-12-20T13:00:00.000-05:00 |
 | prizepicks|18263298 | prizepicks | Emeka Egbuka | Rec Targets | under | 0.04779729369945784 | 2026-12-18T05:11:00Z | 2026-12-20T13:00:00.000-05:00 |
 | prizepicks|18240076 | prizepicks | Tyler Warren | Rec Targets | under | 0.04745433932992138 | 2026-12-16T23:08:08Z | 2026-12-20T13:00:00.000-05:00 |
 | prizepicks|18263300 | prizepicks | Ted Hurst III | Rec Targets | under | 0.046685593538956405 | 2026-12-18T05:11:00Z | 2026-12-20T13:00:00.000-05:00 |
