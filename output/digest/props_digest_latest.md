@@ -1,11 +1,11 @@
-# Props Pipeline Digest -- 2026-12-19T19:57:42Z
+# Props Pipeline Digest -- 2026-12-19T23:16:04Z
 
 ## Run summary
-- DraftKings ingestion: 677 rows across 8 events (OK)
+- DraftKings ingestion: 618 rows across 8 events (OK)
 - FanDuel ingestion: 0 rows (OK)
-- BetMGM ingestion (via Rotowire): 1246 rows (OK)
-- Estimation: 1923 rows written (from 1923 ingested rows) -- status breakdown: {'estimated': 889, 'unsupported_market_first_scorer': 500, 'unsupported_stat_type': 432, 'no_player_match': 92, 'insufficient_history': 9, 'no_line_value': 1}
-- CLV logging: 1 newly flagged, 0 newly closed, 102 still open (2262 total ever logged)
+- BetMGM ingestion (via Rotowire): 1183 rows (OK)
+- Estimation: 1801 rows written (from 1801 ingested rows) -- status breakdown: {'estimated': 819, 'unsupported_market_first_scorer': 463, 'unsupported_stat_type': 416, 'no_player_match': 88, 'insufficient_history': 14, 'no_line_value': 1}
+- CLV logging: 3 newly flagged, 0 newly closed, 94 still open (2265 total ever logged)
 
 ## Currently open flags
 Sizing is a manual step (`sizing_engine.py props size`, Session 6.4) -- this table is what to scan to pick a flag worth sizing. `implied_prob_includes_field_vig` matters here more than for the other tracks: a row still reporting True carries a real, separate uncertainty (Session 6.4's `PROPS_FIELD_VIG_UNRESOLVED_MULTIPLIER` dampener) that a bigger raw edge number does not describe.
@@ -20,19 +20,17 @@ Sizing is a manual step (`sizing_engine.py props size`, Session 6.4) -- this tab
 | betmgm|recs|17919 | betmgm | Josh Williams | recs | over | 0.9989 | 0.5941 | 0.4048 | False | 2026-12-19T05:33:02Z |
 | draftkings|397677935|0QA397677935#2404815738_13L88808Q1-1141837290Q20 | draftkings | Spencer Rattler | Anytime TD Scorer | over | 0.5374 | 0.1333 | 0.404 | False | 2026-12-16T09:17:55Z |
 | betmgm|anytd|17782 | betmgm | Spencer Rattler | anytd | over | 0.5374 | 0.1333 | 0.404 | False | 2026-12-17T06:13:44Z |
+| draftkings|397709589|0QA397709589#2407639481_13L88808Q12077388378Q20 | draftkings | Brian Robinson Jr. | Anytime TD Scorer | over | 0.5001 | 0.1538 | 0.3462 | False | 2026-12-19T23:16:18Z |
 | betmgm|anytd|19445 | betmgm | Reggie Virgil | anytd | over | 0.4676 | 0.16 | 0.3076 | False | 2026-12-16T21:19:34Z |
 | draftkings|397677935|0QA397677935#2404815351_13L88808Q12127282699Q20 | draftkings | Ted Hurst | Anytime TD Scorer | over | 0.4925 | 0.2 | 0.2925 | False | 2026-12-16T21:19:34Z |
 | betmgm|anytd|19278 | betmgm | Max Klare | anytd | over | 0.3677 | 0.1 | 0.2677 | False | 2026-12-15T19:44:23Z |
 | draftkings|396593736|0QA396593736#2399687368_13L88808Q1-1461677560Q20 | draftkings | Foster Moreau | Anytime TD Scorer | over | 0.3212 | 0.0769 | 0.2443 | False | 2026-12-16T09:17:55Z |
 | draftkings|396593736|0QA396593736#2399687369_13L88808Q1401138925Q20 | draftkings | Kayshon Boutte | Anytime TD Scorer | over | 0.4084 | 0.1667 | 0.2418 | False | 2026-12-17T06:13:44Z |
-| draftkings|397703435|0QA397703435#2405003035_13L88808Q1-911882280Q20 | draftkings | DeVonta Smith | Anytime TD Scorer | over | 0.4921 | 0.2597 | 0.2324 | False | 2026-12-15T19:44:23Z |
 | betmgm|anytd|14464 | betmgm | Quez Watkins | anytd | over | 0.3198 | 0.0909 | 0.2289 | False | 2026-12-16T21:19:34Z |
-| draftkings|397703435|0QA397703435#2405003237_13L88808Q1-1216598181Q20 | draftkings | Cooper Kupp | Anytime TD Scorer | over | 0.4098 | 0.1905 | 0.2193 | False | 2026-12-15T19:44:23Z |
 | draftkings|397677935|0QA397677935#2404815665_13L88808Q11055160431Q20 | draftkings | Alvin Kamara | Anytime TD Scorer | over | 0.3229 | 0.1053 | 0.2177 | False | 2026-12-16T21:19:34Z |
 | draftkings|397634431|0QA397634431#2404566592_13L88808Q1-98347530Q20 | draftkings | Tyrone Tracy Jr. | Anytime TD Scorer | over | 0.401 | 0.2 | 0.201 | False | 2026-12-16T09:17:55Z |
-| draftkings|397609564|0QA397609564#2404402724_13L88808Q11974991558Q20 | draftkings | Colbie Young | Anytime TD Scorer | over | 0.2787 | 0.0952 | 0.1834 | False | 2026-12-16T09:17:55Z |
 | betmgm|anytd|17555 | betmgm | Tyrell Shavers | anytd | over | 0.2704 | 0.087 | 0.1834 | False | 2026-12-15T19:44:23Z |
-| draftkings|397703577|0QA397703577#2405002523_13L88808Q1491696445Q20 | draftkings | Jaxon Smith-Njigba | 2+ TDs | over | 0.3458 | 0.1667 | 0.1792 | False | 2026-12-15T19:44:23Z |
+| draftkings|397609564|0QA397609564#2404402724_13L88808Q11974991558Q20 | draftkings | Colbie Young | Anytime TD Scorer | over | 0.2787 | 0.0952 | 0.1834 | False | 2026-12-16T09:17:55Z |
 | draftkings|397609935|0QA397609935#2404401217_13L88808Q1-2084365438Q20 | draftkings | Chuba Hubbard | 2+ TDs | over | 0.5002 | 0.3226 | 0.1776 | False | 2026-12-16T09:17:55Z |
 | draftkings|397709589|0QA397709589#2405029041_13L88808Q1711352811Q20 | draftkings | John Bates | Anytime TD Scorer | over | 0.2059 | 0.0385 | 0.1674 | False | 2026-12-18T05:43:55Z |
 | draftkings|397677719|0QA397677719#2404815007_13L88808Q1-414028114Q20 | draftkings | Spencer Rattler | 2+ TDs | over | 0.1808 | 0.0141 | 0.1667 | False | 2026-12-16T21:19:34Z |
@@ -42,10 +40,10 @@ Sizing is a manual step (`sizing_engine.py props size`, Session 6.4) -- this tab
 | draftkings|397642302|0QA397642302#2405614206_13L88808Q1-63262818Q20 | draftkings | Tyrell Shavers | Anytime TD Scorer | over | 0.2704 | 0.1176 | 0.1527 | False | 2026-12-15T19:44:23Z |
 | draftkings|397609564|0QA397609564#2404401625_13L88808Q1-813345382Q20 | draftkings | Tommy Tremble | Anytime TD Scorer | over | 0.4186 | 0.2667 | 0.1519 | False | 2026-12-14T21:17:16Z |
 | draftkings|397677935|0QA397677935#2404825788_13L88808Q1-1484923211Q20 | draftkings | Jalen McMillan | Anytime TD Scorer | over | 0.3198 | 0.1739 | 0.1459 | False | 2026-12-16T21:19:34Z |
+| draftkings|397709852|0QA397709852#2407726433_13L88808Q1-2016866086Q20 | draftkings | Brian Robinson Jr. | 2+ TDs | over | 0.1535 | 0.0132 | 0.1403 | False | 2026-12-19T23:16:18Z |
 | betmgm|anytd|17763 | betmgm | Jalen McMillan | anytd | over | 0.3198 | 0.1818 | 0.138 | False | 2026-12-17T20:43:00Z |
 | draftkings|397677935|0QA397677935#2404815775_13L88808Q11213714519Q20 | draftkings | Noah Fant | Anytime TD Scorer | over | 0.253 | 0.1176 | 0.1353 | False | 2026-12-16T21:19:34Z |
 | betmgm|anytd|17916 | betmgm | Jawhar Jordan | anytd | over | 0.3677 | 0.2353 | 0.1324 | False | 2026-12-16T21:19:34Z |
-| draftkings|397703435|0QA397703435#2405003212_13L88808Q11707072676Q20 | draftkings | Emanuel Wilson | Anytime TD Scorer | over | 0.3039 | 0.1739 | 0.13 | False | 2026-12-15T19:44:23Z |
 | draftkings|396593736|0QA396593736#2399687381_13L88808Q11696076099Q20 | draftkings | J.K. Dobbins | Anytime TD Scorer | over | 0.3275 | 0.2 | 0.1275 | False | 2026-12-16T09:17:55Z |
 | draftkings|397609564|0QA397609564#2404401525_13L88808Q1747326893Q20 | draftkings | Jonathon Brooks | Anytime TD Scorer | over | 0.2704 | 0.1429 | 0.1275 | False | 2026-12-16T09:17:55Z |
 | draftkings|397677719|0QA397677719#2404813967_13L88808Q1358445554Q20 | draftkings | Ted Hurst | 2+ TDs | over | 0.1483 | 0.0217 | 0.1266 | False | 2026-12-16T21:19:34Z |
@@ -54,8 +52,6 @@ Sizing is a manual step (`sizing_engine.py props size`, Session 6.4) -- this tab
 | draftkings|397634431|0QA397634431#2406782895_13L88808Q1-1746358002Q20 | draftkings | Jameis Winston | Anytime TD Scorer | over | 0.3634 | 0.2439 | 0.1195 | False | 2026-12-16T09:17:55Z |
 | draftkings|397634431|0QA397634431#2404567043_13L88808Q1392422173Q20 | draftkings | Xavier Gipson | Anytime TD Scorer | over | 0.2084 | 0.0909 | 0.1175 | False | 2026-12-16T09:17:55Z |
 | draftkings|396593736|0QA396593736#2399687378_13L88808Q1-849064763Q20 | draftkings | Parker Washington | Anytime TD Scorer | over | 0.4084 | 0.2941 | 0.1143 | False | 2026-12-16T09:17:55Z |
-| draftkings|397703577|0QA397703577#2405001655_13L88808Q1126691603Q20 | draftkings | DeVonta Smith | 2+ TDs | over | 0.148 | 0.0345 | 0.1135 | False | 2026-12-15T19:44:23Z |
-| draftkings|397703435|0QA397703435#2405003051_13L88808Q11750821948Q20 | draftkings | Saquon Barkley | Anytime TD Scorer | over | 0.4635 | 0.3509 | 0.1126 | False | 2026-12-14T21:17:16Z |
 | draftkings|397677935|0QA397677935#2404815699_13L88808Q1138922171Q20 | draftkings | Devaughn Vele | Anytime TD Scorer | over | 0.3412 | 0.2326 | 0.1086 | False | 2026-12-14T21:17:16Z |
 | draftkings|397709589|0QA397709589#2405029114_13L88808Q11180641602Q20 | draftkings | Nick Muse | Anytime TD Scorer | over | 0.1575 | 0.0526 | 0.1049 | False | 2026-12-18T05:43:55Z |
 | draftkings|397607357|0QA397607357#2404393215_13L88808Q11579636272Q20 | draftkings | Malik Willis | Anytime TD Scorer | over | 0.2935 | 0.1905 | 0.1031 | False | 2026-12-16T09:17:55Z |
@@ -70,13 +66,10 @@ Sizing is a manual step (`sizing_engine.py props size`, Session 6.4) -- this tab
 | draftkings|396593735|0QA396593735#2399687344_13L88808Q1163343434Q20 | draftkings | Bhayshul Tuten | 2+ TDs | over | 0.1999 | 0.1176 | 0.0822 | False | 2026-12-16T09:17:55Z |
 | draftkings|396593735|0QA396593735#2399687336_13L88808Q1-1010510811Q20 | draftkings | Kayshon Boutte | 2+ TDs | over | 0.0979 | 0.0164 | 0.0815 | False | 2026-12-17T06:13:44Z |
 | draftkings|397642451|0QA397642451#2404609687_13L88808Q1503159412Q20 | draftkings | James Cook | 2+ TDs | over | 0.3422 | 0.2632 | 0.0791 | False | 2026-12-15T19:44:23Z |
-| draftkings|397703577|0QA397703577#2405002664_13L88808Q1-1758481335Q20 | draftkings | Cooper Kupp | 2+ TDs | over | 0.0986 | 0.0217 | 0.0769 | False | 2026-12-15T19:44:23Z |
 | draftkings|397634431|0QA397634431#2404566773_13L88808Q1-534343686Q20 | draftkings | Theo Johnson | Anytime TD Scorer | over | 0.1335 | 0.0625 | 0.071 | False | 2026-12-16T09:17:55Z |
-| draftkings|397642302|0QA397642302#2404608436_13L88808Q12079458734Q20 | draftkings | Khalil Shakir | Anytime TD Scorer | over | 0.3399 | 0.2703 | 0.0696 | False | 2026-12-15T19:44:23Z |
 | draftkings|397634490|0QA397634490#2404567207_13L88808Q1-264458659Q20 | draftkings | Tyrone Tracy Jr. | 2+ TDs | over | 0.094 | 0.0244 | 0.0696 | False | 2026-12-16T09:17:55Z |
+| draftkings|397642302|0QA397642302#2404608436_13L88808Q12079458734Q20 | draftkings | Khalil Shakir | Anytime TD Scorer | over | 0.3399 | 0.2703 | 0.0696 | False | 2026-12-15T19:44:23Z |
 | draftkings|396593736|0QA396593736#2405014455_13L88808Q1-886948434Q20 | draftkings | Jawhar Jordan | Anytime TD Scorer | over | 0.3677 | 0.2985 | 0.0692 | False | 2026-12-16T09:17:55Z |
-| draftkings|397703577|0QA397703577#2405001678_13L88808Q113349962Q20 | draftkings | Saquon Barkley | 2+ TDs | over | 0.1294 | 0.0625 | 0.0669 | False | 2026-12-15T19:44:23Z |
-| draftkings|397703435|0QA397703435#2405003177_13L88808Q1-1590192372Q20 | draftkings | Tank Bigsby | Anytime TD Scorer | over | 0.1479 | 0.0833 | 0.0645 | False | 2026-12-15T19:44:23Z |
 | draftkings|397642302|0QA397642302#2404609281_13L88808Q1655740791Q20 | draftkings | Kyle Monangai | Anytime TD Scorer | over | 0.564 | 0.5 | 0.064 | False | 2026-12-15T19:44:23Z |
 | draftkings|396593736|0QA396593736#2399687383_13L88808Q1-271780635Q20 | draftkings | Brian Thomas Jr. | Anytime TD Scorer | over | 0.1689 | 0.1053 | 0.0636 | False | 2026-12-16T09:17:55Z |
 | draftkings|397642302|0QA397642302#2404609439_13L88808Q1-848465730Q20 | draftkings | Rome Odunze | Anytime TD Scorer | over | 0.4946 | 0.4348 | 0.0598 | False | 2026-12-14T21:17:16Z |
@@ -99,8 +92,8 @@ Sizing is a manual step (`sizing_engine.py props size`, Session 6.4) -- this tab
 | draftkings|397677719|0QA397677719#2404814958_13L88808Q1-1344177905Q20 | draftkings | Devaughn Vele | 2+ TDs | over | 0.0663 | 0.0244 | 0.0419 | False | 2026-12-16T21:19:34Z |
 | draftkings|397642451|0QA397642451#2404612011_13L88808Q1-1008695778Q20 | draftkings | D'Andre Swift | 2+ TDs | over | 0.2075 | 0.1667 | 0.0408 | False | 2026-12-15T19:44:23Z |
 | draftkings|397609564|0QA397609564#2404402371_13L88808Q1106346443Q20 | draftkings | Tee Higgins | Anytime TD Scorer | over | 0.4744 | 0.4348 | 0.0396 | False | 2026-12-14T21:17:16Z |
-| draftkings|397703435|0QA397703435#2405003068_13L88808Q197731504Q20 | draftkings | Will Shipley | Anytime TD Scorer | over | 0.0911 | 0.0526 | 0.0385 | False | 2026-12-15T19:44:23Z |
 | draftkings|397677719|0QA397677719#2404825801_13L88808Q1-493311968Q20 | draftkings | Jalen McMillan | 2+ TDs | over | 0.0577 | 0.0196 | 0.0381 | False | 2026-12-16T21:19:34Z |
+| draftkings|397677935|0QA397677935#2404815637_13L88808Q1343842808Q20 | draftkings | Jordyn Tyson | Anytime TD Scorer | over | 0.2277 | 0.1905 | 0.0372 | False | 2026-12-19T23:16:18Z |
 | betmgm|anytd|19233 | betmgm | Jordyn Tyson | anytd | over | 0.2277 | 0.1905 | 0.0372 | False | 2026-12-19T05:33:02Z |
 | draftkings|396593735|0QA396593735#2399687348_13L88808Q1-1048311142Q20 | draftkings | J.K. Dobbins | 2+ TDs | over | 0.0607 | 0.0244 | 0.0363 | False | 2026-12-16T09:17:55Z |
 | draftkings|396593736|0QA396593736#2399687379_13L88808Q1-992648746Q20 | draftkings | Jakobi Meyers | Anytime TD Scorer | over | 0.252 | 0.2174 | 0.0346 | False | 2026-12-18T05:43:55Z |
@@ -109,7 +102,6 @@ Sizing is a manual step (`sizing_engine.py props size`, Session 6.4) -- this tab
 | draftkings|397607183|0QA397607183#2404387130_13L88808Q1-1356601652Q20 | draftkings | Christian Watson | 2+ TDs | over | 0.2001 | 0.1667 | 0.0334 | False | 2026-12-16T09:17:55Z |
 | draftkings|397677935|0QA397677935#2404815731_13L88808Q1873985604Q20 | draftkings | Juwan Johnson | Anytime TD Scorer | over | 0.1867 | 0.1538 | 0.0329 | False | 2026-12-16T21:19:34Z |
 | draftkings|397607183|0QA397607183#2404387239_13L88808Q1-95410103Q20 | draftkings | Jordan Love | 2+ TDs | over | 0.0439 | 0.011 | 0.0329 | False | 2026-12-16T09:17:55Z |
-| draftkings|397703577|0QA397703577#2405002576_13L88808Q1-1357951342Q20 | draftkings | Emanuel Wilson | 2+ TDs | over | 0.0517 | 0.0196 | 0.0321 | False | 2026-12-15T19:44:23Z |
 | draftkings|396593735|0QA396593735#2399687332_13L88808Q11497747421Q20 | draftkings | Xavier Hutchinson | 2+ TDs | over | 0.0534 | 0.0217 | 0.0317 | False | 2026-12-17T06:13:44Z |
 | draftkings|397607357|0QA397607357#2404386895_13L88808Q11222312202Q20 | draftkings | Jalen Tolbert | Anytime TD Scorer | over | 0.0974 | 0.0667 | 0.0308 | False | 2026-12-16T09:17:55Z |
 | draftkings|397642451|0QA397642451#2405614203_13L88808Q1-1569726179Q20 | draftkings | Tyrell Shavers | 2+ TDs | over | 0.0404 | 0.0099 | 0.0305 | False | 2026-12-15T19:44:23Z |
