@@ -1,9 +1,9 @@
-# Pipeline Digest -- 2026-12-20T04:48:31Z
+# Pipeline Digest -- 2026-12-20T14:23:58Z
 
 ## Run summary
-- Ingestion: 39728 rows (PrizePicks OK, Underdog OK)
-- Estimation: 39728 rows estimated (from 39728 ingested props)
-- CLV logging: 1 newly flagged, 0 newly closed, 65 still open (112865 total ever logged)
+- Ingestion: 41286 rows (PrizePicks OK, Underdog OK)
+- Estimation: 41286 rows estimated (from 41286 ingested props)
+- CLV logging: 0 newly flagged, 0 newly closed, 64 still open (112865 total ever logged)
 
 ## Currently open flags
 Sizing is a manual step (sizing_engine.py, Session 2.6) -- this table is what to scan to pick a pair worth sizing.
@@ -45,7 +45,6 @@ Sizing is a manual step (sizing_engine.py, Session 2.6) -- this table is what to
 | prizepicks|18307819 | prizepicks | KC Concepcion Jr. | Rec Targets | under | 0.06361431452039124 | 2026-12-19T05:05:55Z | 2026-12-20T13:00:00.000-05:00 |
 | prizepicks|18307833 | prizepicks | Max Klare | Rec Targets | under | 0.06135251564837252 | 2026-12-19T05:05:55Z | 2026-12-20T16:25:00.000-05:00 |
 | prizepicks|18263299 | prizepicks | Jalen McMillan | Rec Targets | under | 0.061091818701507594 | 2026-12-18T05:11:00Z | 2026-12-20T13:00:00.000-05:00 |
-| prizepicks|18145986 | prizepicks | Caleb Douglas | Rec Yards | under | 0.06036257399654088 | 2026-12-19T05:05:55Z | 2026-12-20T13:00:00.000-05:00 |
 | prizepicks|18240070 | prizepicks | Marvin Harrison Jr. | Rec Targets | under | 0.06027862107116022 | 2026-12-16T23:08:08Z | 2026-12-20T13:00:00.000-05:00 |
 | prizepicks|18240064 | prizepicks | Matthew Golden | Rec Targets | under | 0.05956219281848585 | 2026-12-16T23:08:08Z | 2026-12-20T13:00:00.000-05:00 |
 | prizepicks|18301807 | prizepicks | Shedeur Sanders | Pass TDs | under | 0.05951688185218518 | 2026-12-19T05:05:55Z | 2026-12-20T13:00:00.000-05:00 |
