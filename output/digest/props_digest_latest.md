@@ -1,11 +1,11 @@
-# Props Pipeline Digest -- 2026-12-21T05:59:41Z
+# Props Pipeline Digest -- 2026-12-21T18:02:55Z
 
 ## Run summary
-- DraftKings ingestion: 438 rows across 8 events (OK)
+- DraftKings ingestion: 439 rows across 8 events (OK)
 - FanDuel ingestion: 0 rows (OK)
-- BetMGM ingestion (via Rotowire): 90 rows (OK)
-- Estimation: 528 rows written (from 528 ingested rows) -- status breakdown: {'estimated': 288, 'unsupported_market_first_scorer': 152, 'no_player_match': 49, 'unsupported_stat_type': 33, 'insufficient_history': 6}
-- CLV logging: 48 newly flagged, 0 newly closed, 66 still open (2359 total ever logged)
+- BetMGM ingestion (via Rotowire): 78 rows (OK)
+- Estimation: 517 rows written (from 517 ingested rows) -- status breakdown: {'estimated': 285, 'unsupported_market_first_scorer': 150, 'no_player_match': 49, 'unsupported_stat_type': 27, 'insufficient_history': 6}
+- CLV logging: 2 newly flagged, 0 newly closed, 68 still open (2361 total ever logged)
 
 ## Currently open flags
 Sizing is a manual step (`sizing_engine.py props size`, Session 6.4) -- this table is what to scan to pick a flag worth sizing. `implied_prob_includes_field_vig` matters here more than for the other tracks: a row still reporting True carries a real, separate uncertainty (Session 6.4's `PROPS_FIELD_VIG_UNRESOLVED_MULTIPLIER` dampener) that a bigger raw edge number does not describe.
@@ -21,6 +21,7 @@ Sizing is a manual step (`sizing_engine.py props size`, Session 6.4) -- this tab
 | draftkings|399212785|0QA399212785#2412496871_13L88808Q1-1604380439Q20 | draftkings | Xavier Smith | Anytime TD Scorer | over | 0.2882 | 0.0769 | 0.2113 | False | 2026-12-21T05:59:53Z |
 | draftkings|397614271|0QA397614271#2404436105_13L88808Q1641834418Q20 | draftkings | Emmett Johnson | Anytime TD Scorer | over | 0.3755 | 0.1667 | 0.2088 | False | 2026-12-20T23:46:48Z |
 | draftkings|399215848|0QA399215848#2412509733_13L88808Q1-911882280Q20 | draftkings | DeVonta Smith | Anytime TD Scorer | over | 0.5173 | 0.3125 | 0.2048 | False | 2026-12-21T05:59:53Z |
+| draftkings|399212785|0QA399212785#2412495217_13L88808Q11896367839Q20 | draftkings | Jaxon Smith-Njigba | Anytime TD Scorer | over | 0.6945 | 0.5 | 0.1945 | False | 2026-12-21T18:03:07Z |
 | draftkings|399212766|0QA399212766#2412496510_13L88808Q1491696445Q20 | draftkings | Jaxon Smith-Njigba | 2+ TDs | over | 0.3322 | 0.1538 | 0.1784 | False | 2026-12-21T05:59:53Z |
 | draftkings|397614271|0QA397614271#2404436606_13L88808Q1-349638135Q20 | draftkings | Romeo Doubs | Anytime TD Scorer | over | 0.3075 | 0.1333 | 0.1742 | False | 2026-12-20T23:46:48Z |
 | draftkings|397614271|0QA397614271#2404436559_13L88808Q1-1828996474Q20 | draftkings | Rhamondre Stevenson | Anytime TD Scorer | over | 0.5265 | 0.3636 | 0.1629 | False | 2026-12-20T23:46:48Z |
@@ -69,6 +70,7 @@ Sizing is a manual step (`sizing_engine.py props size`, Session 6.4) -- this tab
 | draftkings|399217385|0QA399217385#2412518316_13L88808Q1905210328Q20 | draftkings | Matthew Golden | 2+ TDs | over | 0.1338 | 0.0833 | 0.0505 | False | 2026-12-21T05:59:53Z |
 | draftkings|399215950|0QA399215950#2412596425_13L88808Q11568418663Q20 | draftkings | Marlin Klein | 2+ TDs | over | 0.0576 | 0.0083 | 0.0493 | False | 2026-12-21T05:59:53Z |
 | draftkings|397614271|0QA397614271#2404436447_13L88808Q1-985183007Q20 | draftkings | Andrew Armstrong | Anytime TD Scorer | over | 0.0911 | 0.0435 | 0.0477 | False | 2026-12-20T23:46:48Z |
+| draftkings|399215848|0QA399215848#2412510406_13L88808Q1-1444150535Q20 | draftkings | Xavier Hutchinson | Anytime TD Scorer | over | 0.235 | 0.1905 | 0.0445 | False | 2026-12-21T18:03:07Z |
 | draftkings|399213965|0QA399213965#2412511169_13L88808Q11235745545Q20 | draftkings | Keleki Latu | Anytime TD Scorer | over | 0.0819 | 0.0385 | 0.0434 | False | 2026-12-21T05:59:53Z |
 | draftkings|399214336|0QA399214336#2412504238_13L88808Q1503159412Q20 | draftkings | James Cook | 2+ TDs | over | 0.2459 | 0.2041 | 0.0418 | False | 2026-12-21T05:59:53Z |
 | draftkings|399215950|0QA399215950#2412510620_13L88808Q1-1332651400Q20 | draftkings | Marvin Harrison Jr. | 2+ TDs | over | 0.0661 | 0.0244 | 0.0417 | False | 2026-12-21T05:59:53Z |
