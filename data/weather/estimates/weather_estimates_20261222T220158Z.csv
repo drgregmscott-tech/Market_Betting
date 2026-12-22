@@ -1,0 +1,577 @@
+series_ticker,market_ticker,city_label,station_id,target_date,strike_type,floor_strike,cap_strike,yes_bid,yes_ask,no_bid,no_ask,forecast_kind,forecast_value_f,lead_days,model_sigma_f,sigma_source,model_prob_yes,model_status,pulled_at
+KXHIGHTSFO,KXHIGHTSFO-26DEC23-T59,San Francisco High Temperature Daily,KSFO,2026-12-23,greater,59.0,,0.0,0.01,0.99,1.0,max,53.0,1,1.97,real_measured,0.0011,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSFO,KXHIGHTSFO-26DEC23-T52,San Francisco High Temperature Daily,KSFO,2026-12-23,less,,52.0,0.01,0.02,0.98,0.99,max,53.0,1,1.97,real_measured,0.3057,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSFO,KXHIGHTSFO-26DEC23-B58.5,San Francisco High Temperature Daily,KSFO,2026-12-23,between,58.0,59.0,0.0,0.01,0.99,1.0,max,53.0,1,1.97,real_measured,0.0044,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSFO,KXHIGHTSFO-26DEC23-B56.5,San Francisco High Temperature Daily,KSFO,2026-12-23,between,56.0,57.0,0.11,0.14,0.86,0.89,max,53.0,1,1.97,real_measured,0.0426,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSFO,KXHIGHTSFO-26DEC23-B54.5,San Francisco High Temperature Daily,KSFO,2026-12-23,between,54.0,55.0,0.57,0.61,0.39,0.43,max,53.0,1,1.97,real_measured,0.1509,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSFO,KXHIGHTSFO-26DEC23-B52.5,San Francisco High Temperature Daily,KSFO,2026-12-23,between,52.0,53.0,0.27,0.29,0.71,0.73,max,53.0,1,1.97,real_measured,0.1943,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSFO,KXHIGHTSFO-26DEC22-T60,San Francisco High Temperature Daily,KSFO,2026-12-22,greater,60.0,,0.0,0.01,0.99,1.0,max,53.0,0,1.96,real_measured,0.0002,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSFO,KXHIGHTSFO-26DEC22-T53,San Francisco High Temperature Daily,KSFO,2026-12-22,less,,53.0,0.0,0.01,0.99,1.0,max,53.0,0,1.96,real_measured,0.5,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSFO,KXHIGHTSFO-26DEC22-B59.5,San Francisco High Temperature Daily,KSFO,2026-12-22,between,59.0,60.0,0.0,0.01,0.99,1.0,max,53.0,0,1.96,real_measured,0.0009,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSFO,KXHIGHTSFO-26DEC22-B57.5,San Francisco High Temperature Daily,KSFO,2026-12-22,between,57.0,58.0,0.01,0.02,0.98,0.99,max,53.0,0,1.96,real_measured,0.0153,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSFO,KXHIGHTSFO-26DEC22-B55.5,San Francisco High Temperature Daily,KSFO,2026-12-22,between,55.0,56.0,0.52,0.64,0.36,0.48,max,53.0,0,1.96,real_measured,0.0909,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSFO,KXHIGHTSFO-26DEC22-B53.5,San Francisco High Temperature Daily,KSFO,2026-12-22,between,53.0,54.0,0.39,0.49,0.51,0.61,max,53.0,0,1.96,real_measured,0.1949,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHNY,KXHIGHNY-26DEC23-T65,Highest temperature in NYC,KNYC,2026-12-23,greater,65.0,,0.0,0.01,0.99,1.0,max,61.0,1,1.97,real_measured,0.021,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHNY,KXHIGHNY-26DEC23-T58,Highest temperature in NYC,KNYC,2026-12-23,less,,58.0,0.01,0.02,0.98,0.99,max,61.0,1,1.97,real_measured,0.0637,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHNY,KXHIGHNY-26DEC23-B64.5,Highest temperature in NYC,KNYC,2026-12-23,between,64.0,65.0,0.08,0.1,0.9,0.92,max,61.0,1,1.97,real_measured,0.0426,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHNY,KXHIGHNY-26DEC23-B62.5,Highest temperature in NYC,KNYC,2026-12-23,between,62.0,63.0,0.38,0.39,0.61,0.62,max,61.0,1,1.97,real_measured,0.1509,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHNY,KXHIGHNY-26DEC23-B60.5,Highest temperature in NYC,KNYC,2026-12-23,between,60.0,61.0,0.45,0.46,0.54,0.55,max,61.0,1,1.97,real_measured,0.1943,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHNY,KXHIGHNY-26DEC23-B58.5,Highest temperature in NYC,KNYC,2026-12-23,between,58.0,59.0,0.05,0.06,0.94,0.95,max,61.0,1,1.97,real_measured,0.091,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHNY,KXHIGHNY-26DEC22-T50,Highest temperature in NYC,KNYC,2026-12-22,greater,50.0,,0.0,0.01,0.99,1.0,max,47.0,0,1.96,real_measured,0.0631,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHNY,KXHIGHNY-26DEC22-T43,Highest temperature in NYC,KNYC,2026-12-22,less,,43.0,0.0,0.01,0.99,1.0,max,47.0,0,1.96,real_measured,0.0207,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHNY,KXHIGHNY-26DEC22-B49.5,Highest temperature in NYC,KNYC,2026-12-22,between,49.0,50.0,0.0,0.01,0.99,1.0,max,47.0,0,1.96,real_measured,0.0909,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHNY,KXHIGHNY-26DEC22-B47.5,Highest temperature in NYC,KNYC,2026-12-22,between,47.0,48.0,0.99,1.0,0.0,0.01,max,47.0,0,1.96,real_measured,0.1949,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHNY,KXHIGHNY-26DEC22-B45.5,Highest temperature in NYC,KNYC,2026-12-22,between,45.0,46.0,0.0,0.01,0.99,1.0,max,47.0,0,1.96,real_measured,0.1511,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHNY,KXHIGHNY-26DEC22-B43.5,Highest temperature in NYC,KNYC,2026-12-22,between,43.0,44.0,0.0,0.01,0.99,1.0,max,47.0,0,1.96,real_measured,0.0424,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTTTN,KXHIGHTTTN-26DEC23-T69,"Trenton, NJ Daily Max Temp",KTTN,2026-12-23,greater,69.0,,0.0,0.01,0.99,1.0,max,65.0,1,1.97,real_measured,0.021,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTTTN,KXHIGHTTTN-26DEC23-T62,"Trenton, NJ Daily Max Temp",KTTN,2026-12-23,less,,62.0,0.06,0.12,0.88,0.94,max,65.0,1,1.97,real_measured,0.0637,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTTTN,KXHIGHTTTN-26DEC23-B68.5,"Trenton, NJ Daily Max Temp",KTTN,2026-12-23,between,68.0,69.0,0.03,0.1,0.9,0.97,max,65.0,1,1.97,real_measured,0.0426,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTTTN,KXHIGHTTTN-26DEC23-B66.5,"Trenton, NJ Daily Max Temp",KTTN,2026-12-23,between,66.0,67.0,0.04,0.18,0.82,0.96,max,65.0,1,1.97,real_measured,0.1509,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTTTN,KXHIGHTTTN-26DEC23-B64.5,"Trenton, NJ Daily Max Temp",KTTN,2026-12-23,between,64.0,65.0,0.37,0.46,0.54,0.63,max,65.0,1,1.97,real_measured,0.1943,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTTTN,KXHIGHTTTN-26DEC23-B62.5,"Trenton, NJ Daily Max Temp",KTTN,2026-12-23,between,62.0,63.0,0.21,0.23,0.77,0.79,max,65.0,1,1.97,real_measured,0.091,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTTTN,KXHIGHTTTN-26DEC22-T52,"Trenton, NJ Daily Max Temp",KTTN,2026-12-22,greater,52.0,,0.0,0.01,0.99,1.0,max,48.0,0,1.96,real_measured,0.0207,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTTTN,KXHIGHTTTN-26DEC22-T45,"Trenton, NJ Daily Max Temp",KTTN,2026-12-22,less,,45.0,0.0,0.01,0.99,1.0,max,48.0,0,1.96,real_measured,0.0631,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTTTN,KXHIGHTTTN-26DEC22-B51.5,"Trenton, NJ Daily Max Temp",KTTN,2026-12-22,between,51.0,52.0,0.0,0.01,0.99,1.0,max,48.0,0,1.96,real_measured,0.0424,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTTTN,KXHIGHTTTN-26DEC22-B49.5,"Trenton, NJ Daily Max Temp",KTTN,2026-12-22,between,49.0,50.0,0.0,0.01,0.99,1.0,max,48.0,0,1.96,real_measured,0.1511,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTTTN,KXHIGHTTTN-26DEC22-B47.5,"Trenton, NJ Daily Max Temp",KTTN,2026-12-22,between,47.0,48.0,0.99,1.0,0.0,0.01,max,48.0,0,1.96,real_measured,0.1949,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTTTN,KXHIGHTTTN-26DEC22-B45.5,"Trenton, NJ Daily Max Temp",KTTN,2026-12-22,between,45.0,46.0,0.0,0.01,0.99,1.0,max,48.0,0,1.96,real_measured,0.0909,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTPHX,KXLOWTPHX-26DEC23-T39,Low Temperature Phoenix,KPHX,2026-12-23,greater,39.0,,0.5,0.57,0.43,0.5,min,37.0,1,1.97,real_measured,0.1547,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTPHX,KXLOWTPHX-26DEC23-T32,Low Temperature Phoenix,KPHX,2026-12-23,less,,32.0,0.0,0.01,0.99,1.0,min,37.0,1,1.97,real_measured,0.0055,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTPHX,KXLOWTPHX-26DEC23-B38.5,Low Temperature Phoenix,KPHX,2026-12-23,between,38.0,39.0,0.37,0.49,0.51,0.63,min,37.0,1,1.97,real_measured,0.1509,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTPHX,KXLOWTPHX-26DEC23-B36.5,Low Temperature Phoenix,KPHX,2026-12-23,between,36.0,37.0,0.05,0.07,0.93,0.95,min,37.0,1,1.97,real_measured,0.1943,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTPHX,KXLOWTPHX-26DEC23-B34.5,Low Temperature Phoenix,KPHX,2026-12-23,between,34.0,35.0,0.0,0.02,0.98,1.0,min,37.0,1,1.97,real_measured,0.091,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTPHX,KXLOWTPHX-26DEC23-B32.5,Low Temperature Phoenix,KPHX,2026-12-23,between,32.0,33.0,0.0,0.07,0.93,1.0,min,37.0,1,1.97,real_measured,0.0155,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTPHX,KXLOWTPHX-26DEC22-T46,Low Temperature Phoenix,KPHX,2026-12-22,greater,46.0,,0.83,0.84,0.16,0.17,min,44.0,0,1.96,real_measured,0.154,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTPHX,KXLOWTPHX-26DEC22-T39,Low Temperature Phoenix,KPHX,2026-12-22,less,,39.0,0.0,0.01,0.99,1.0,min,44.0,0,1.96,real_measured,0.0054,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTPHX,KXLOWTPHX-26DEC22-B45.5,Low Temperature Phoenix,KPHX,2026-12-22,between,45.0,46.0,0.11,0.14,0.86,0.89,min,44.0,0,1.96,real_measured,0.1511,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTPHX,KXLOWTPHX-26DEC22-B43.5,Low Temperature Phoenix,KPHX,2026-12-22,between,43.0,44.0,0.0,0.02,0.98,1.0,min,44.0,0,1.96,real_measured,0.1949,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTPHX,KXLOWTPHX-26DEC22-B41.5,Low Temperature Phoenix,KPHX,2026-12-22,between,41.0,42.0,0.0,0.02,0.98,1.0,min,44.0,0,1.96,real_measured,0.0909,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTPHX,KXLOWTPHX-26DEC22-B39.5,Low Temperature Phoenix,KPHX,2026-12-22,between,39.0,40.0,0.0,0.01,0.99,1.0,min,44.0,0,1.96,real_measured,0.0153,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTPHIL,KXLOWTPHIL-26DEC23-T39,Lowest temperature in Philadelphia,KPHL,2026-12-23,greater,39.0,,0.09,0.17,0.83,0.91,min,38.0,1,1.97,real_measured,0.3057,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTPHIL,KXLOWTPHIL-26DEC23-T32,Lowest temperature in Philadelphia,KPHL,2026-12-23,less,,32.0,0.0,0.01,0.99,1.0,min,38.0,1,1.97,real_measured,0.0011,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTPHIL,KXLOWTPHIL-26DEC23-B38.5,Lowest temperature in Philadelphia,KPHL,2026-12-23,between,38.0,39.0,0.36,0.44,0.56,0.64,min,38.0,1,1.97,real_measured,0.1943,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTPHIL,KXLOWTPHIL-26DEC23-B36.5,Lowest temperature in Philadelphia,KPHL,2026-12-23,between,36.0,37.0,0.27,0.4,0.6,0.73,min,38.0,1,1.97,real_measured,0.1509,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTPHIL,KXLOWTPHIL-26DEC23-B34.5,Lowest temperature in Philadelphia,KPHL,2026-12-23,between,34.0,35.0,0.03,0.06,0.94,0.97,min,38.0,1,1.97,real_measured,0.0426,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTPHIL,KXLOWTPHIL-26DEC23-B32.5,Lowest temperature in Philadelphia,KPHL,2026-12-23,between,32.0,33.0,0.0,0.01,0.99,1.0,min,38.0,1,1.97,real_measured,0.0044,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTPHIL,KXLOWTPHIL-26DEC22-T32,Lowest temperature in Philadelphia,KPHL,2026-12-22,greater,32.0,,0.99,1.0,0.0,0.01,min,,0,,,,no_forecast_data,2026-12-22T22:01:58.021399+00:00
+KXLOWTPHIL,KXLOWTPHIL-26DEC22-T25,Lowest temperature in Philadelphia,KPHL,2026-12-22,less,,25.0,0.0,0.01,0.99,1.0,min,,0,,,,no_forecast_data,2026-12-22T22:01:58.021399+00:00
+KXLOWTPHIL,KXLOWTPHIL-26DEC22-B31.5,Lowest temperature in Philadelphia,KPHL,2026-12-22,between,31.0,32.0,0.0,0.01,0.99,1.0,min,,0,,,,no_forecast_data,2026-12-22T22:01:58.021399+00:00
+KXLOWTPHIL,KXLOWTPHIL-26DEC22-B29.5,Lowest temperature in Philadelphia,KPHL,2026-12-22,between,29.0,30.0,0.0,0.01,0.99,1.0,min,,0,,,,no_forecast_data,2026-12-22T22:01:58.021399+00:00
+KXLOWTPHIL,KXLOWTPHIL-26DEC22-B27.5,Lowest temperature in Philadelphia,KPHL,2026-12-22,between,27.0,28.0,0.0,0.01,0.99,1.0,min,,0,,,,no_forecast_data,2026-12-22T22:01:58.021399+00:00
+KXLOWTPHIL,KXLOWTPHIL-26DEC22-B25.5,Lowest temperature in Philadelphia,KPHL,2026-12-22,between,25.0,26.0,0.0,0.01,0.99,1.0,min,,0,,,,no_forecast_data,2026-12-22T22:01:58.021399+00:00
+KXLOWTDEN,KXLOWTDEN-26DEC23-T8,Lowest temperature in Denver,KDEN,2026-12-23,less,,8.0,0.16,0.31,0.69,0.84,min,11.0,1,1.97,real_measured,0.0637,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTDEN,KXLOWTDEN-26DEC23-T15,Lowest temperature in Denver,KDEN,2026-12-23,greater,15.0,,0.01,0.05,0.95,0.99,min,11.0,1,1.97,real_measured,0.021,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTDEN,KXLOWTDEN-26DEC23-B8.5,Lowest temperature in Denver,KDEN,2026-12-23,between,8.0,9.0,0.21,0.25,0.75,0.79,min,11.0,1,1.97,real_measured,0.091,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTDEN,KXLOWTDEN-26DEC23-B14.5,Lowest temperature in Denver,KDEN,2026-12-23,between,14.0,15.0,0.03,0.1,0.9,0.97,min,11.0,1,1.97,real_measured,0.0426,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTDEN,KXLOWTDEN-26DEC23-B12.5,Lowest temperature in Denver,KDEN,2026-12-23,between,12.0,13.0,0.13,0.19,0.81,0.87,min,11.0,1,1.97,real_measured,0.1509,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTDEN,KXLOWTDEN-26DEC23-B10.5,Lowest temperature in Denver,KDEN,2026-12-23,between,10.0,11.0,0.23,0.33,0.67,0.77,min,11.0,1,1.97,real_measured,0.1943,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTDEN,KXLOWTDEN-26DEC22-T26,Lowest temperature in Denver,KDEN,2026-12-22,greater,26.0,,0.0,0.01,0.99,1.0,min,25.0,0,1.96,real_measured,0.3051,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTDEN,KXLOWTDEN-26DEC22-T19,Lowest temperature in Denver,KDEN,2026-12-22,less,,19.0,0.69,0.73,0.27,0.31,min,25.0,0,1.96,real_measured,0.0011,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTDEN,KXLOWTDEN-26DEC22-B25.5,Lowest temperature in Denver,KDEN,2026-12-22,between,25.0,26.0,0.0,0.01,0.99,1.0,min,25.0,0,1.96,real_measured,0.1949,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTDEN,KXLOWTDEN-26DEC22-B23.5,Lowest temperature in Denver,KDEN,2026-12-22,between,23.0,24.0,0.0,0.01,0.99,1.0,min,25.0,0,1.96,real_measured,0.1511,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTDEN,KXLOWTDEN-26DEC22-B21.5,Lowest temperature in Denver,KDEN,2026-12-22,between,21.0,22.0,0.11,0.13,0.87,0.89,min,25.0,0,1.96,real_measured,0.0424,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTDEN,KXLOWTDEN-26DEC22-B19.5,Lowest temperature in Denver,KDEN,2026-12-22,between,19.0,20.0,0.2,0.24,0.76,0.8,min,25.0,0,1.96,real_measured,0.0043,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHAUS,KXHIGHAUS-26DEC23-T66,Highest temperature in Austin,KAUS,2026-12-23,greater,66.0,,0.01,0.03,0.97,0.99,max,55.0,1,1.97,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHAUS,KXHIGHAUS-26DEC23-T59,Highest temperature in Austin,KAUS,2026-12-23,less,,59.0,0.0,0.01,0.99,1.0,max,55.0,1,1.97,real_measured,0.979,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHAUS,KXHIGHAUS-26DEC23-B65.5,Highest temperature in Austin,KAUS,2026-12-23,between,65.0,66.0,0.17,0.18,0.82,0.83,max,55.0,1,1.97,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHAUS,KXHIGHAUS-26DEC23-B63.5,Highest temperature in Austin,KAUS,2026-12-23,between,63.0,64.0,0.37,0.38,0.62,0.63,max,55.0,1,1.97,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHAUS,KXHIGHAUS-26DEC23-B61.5,Highest temperature in Austin,KAUS,2026-12-23,between,61.0,62.0,0.35,0.36,0.64,0.65,max,55.0,1,1.97,real_measured,0.001,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHAUS,KXHIGHAUS-26DEC23-B59.5,Highest temperature in Austin,KAUS,2026-12-23,between,59.0,60.0,0.06,0.08,0.92,0.94,max,55.0,1,1.97,real_measured,0.0155,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHAUS,KXHIGHAUS-26DEC22-T79,Highest temperature in Austin,KAUS,2026-12-22,greater,79.0,,0.0,0.01,0.99,1.0,max,74.0,0,1.96,real_measured,0.0054,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHAUS,KXHIGHAUS-26DEC22-T72,Highest temperature in Austin,KAUS,2026-12-22,less,,72.0,0.0,0.01,0.99,1.0,max,74.0,0,1.96,real_measured,0.154,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHAUS,KXHIGHAUS-26DEC22-B78.5,Highest temperature in Austin,KAUS,2026-12-22,between,78.0,79.0,0.0,0.01,0.99,1.0,max,74.0,0,1.96,real_measured,0.0153,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHAUS,KXHIGHAUS-26DEC22-B76.5,Highest temperature in Austin,KAUS,2026-12-22,between,76.0,77.0,0.01,0.02,0.98,0.99,max,74.0,0,1.96,real_measured,0.0909,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHAUS,KXHIGHAUS-26DEC22-B74.5,Highest temperature in Austin,KAUS,2026-12-22,between,74.0,75.0,0.71,0.79,0.21,0.29,max,74.0,0,1.96,real_measured,0.1949,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHAUS,KXHIGHAUS-26DEC22-B72.5,Highest temperature in Austin,KAUS,2026-12-22,between,72.0,73.0,0.19,0.27,0.73,0.81,max,74.0,0,1.96,real_measured,0.1511,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTSEA,KXLOWTSEA-26DEC23-T35,Low Temperature Seattle,KSEA,2026-12-23,greater,35.0,,0.41,0.55,0.45,0.59,min,32.0,1,1.97,real_measured,0.0637,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTSEA,KXLOWTSEA-26DEC23-T28,Low Temperature Seattle,KSEA,2026-12-23,less,,28.0,0.0,0.01,0.99,1.0,min,32.0,1,1.97,real_measured,0.021,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTSEA,KXLOWTSEA-26DEC23-B34.5,Low Temperature Seattle,KSEA,2026-12-23,between,34.0,35.0,0.36,0.39,0.61,0.64,min,32.0,1,1.97,real_measured,0.091,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTSEA,KXLOWTSEA-26DEC23-B32.5,Low Temperature Seattle,KSEA,2026-12-23,between,32.0,33.0,0.05,0.13,0.87,0.95,min,32.0,1,1.97,real_measured,0.1943,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTSEA,KXLOWTSEA-26DEC23-B30.5,Low Temperature Seattle,KSEA,2026-12-23,between,30.0,31.0,0.0,0.02,0.98,1.0,min,32.0,1,1.97,real_measured,0.1509,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTSEA,KXLOWTSEA-26DEC23-B28.5,Low Temperature Seattle,KSEA,2026-12-23,between,28.0,29.0,0.0,0.02,0.98,1.0,min,32.0,1,1.97,real_measured,0.0426,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTSEA,KXLOWTSEA-26DEC22-T29,Low Temperature Seattle,KSEA,2026-12-22,greater,29.0,,0.97,1.0,0.0,0.03,min,26.0,0,1.96,real_measured,0.0631,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTSEA,KXLOWTSEA-26DEC22-T22,Low Temperature Seattle,KSEA,2026-12-22,less,,22.0,0.0,0.01,0.99,1.0,min,26.0,0,1.96,real_measured,0.0207,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTSEA,KXLOWTSEA-26DEC22-B28.5,Low Temperature Seattle,KSEA,2026-12-22,between,28.0,29.0,0.02,0.08,0.92,0.98,min,26.0,0,1.96,real_measured,0.0909,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTSEA,KXLOWTSEA-26DEC22-B26.5,Low Temperature Seattle,KSEA,2026-12-22,between,26.0,27.0,0.0,0.01,0.99,1.0,min,26.0,0,1.96,real_measured,0.1949,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTSEA,KXLOWTSEA-26DEC22-B24.5,Low Temperature Seattle,KSEA,2026-12-22,between,24.0,25.0,0.0,0.01,0.99,1.0,min,26.0,0,1.96,real_measured,0.1511,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTSEA,KXLOWTSEA-26DEC22-B22.5,Low Temperature Seattle,KSEA,2026-12-22,between,22.0,23.0,0.0,0.01,0.99,1.0,min,26.0,0,1.96,real_measured,0.0424,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHPHIL,KXHIGHPHIL-26DEC23-T70,Highest temperature in Philadelphia,KPHL,2026-12-23,greater,70.0,,0.0,0.01,0.99,1.0,max,66.0,1,1.97,real_measured,0.021,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHPHIL,KXHIGHPHIL-26DEC23-T63,Highest temperature in Philadelphia,KPHL,2026-12-23,less,,63.0,0.0,0.01,0.99,1.0,max,66.0,1,1.97,real_measured,0.0637,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHPHIL,KXHIGHPHIL-26DEC23-B69.5,Highest temperature in Philadelphia,KPHL,2026-12-23,between,69.0,70.0,0.07,0.1,0.9,0.93,max,66.0,1,1.97,real_measured,0.0426,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHPHIL,KXHIGHPHIL-26DEC23-B67.5,Highest temperature in Philadelphia,KPHL,2026-12-23,between,67.0,68.0,0.42,0.47,0.53,0.58,max,66.0,1,1.97,real_measured,0.1509,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHPHIL,KXHIGHPHIL-26DEC23-B65.5,Highest temperature in Philadelphia,KPHL,2026-12-23,between,65.0,66.0,0.34,0.37,0.63,0.66,max,66.0,1,1.97,real_measured,0.1943,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHPHIL,KXHIGHPHIL-26DEC23-B63.5,Highest temperature in Philadelphia,KPHL,2026-12-23,between,63.0,64.0,0.02,0.04,0.96,0.98,max,66.0,1,1.97,real_measured,0.091,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHPHIL,KXHIGHPHIL-26DEC22-T54,Highest temperature in Philadelphia,KPHL,2026-12-22,greater,54.0,,0.0,0.01,0.99,1.0,max,50.0,0,1.96,real_measured,0.0207,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHPHIL,KXHIGHPHIL-26DEC22-T47,Highest temperature in Philadelphia,KPHL,2026-12-22,less,,47.0,0.0,0.01,0.99,1.0,max,50.0,0,1.96,real_measured,0.0631,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHPHIL,KXHIGHPHIL-26DEC22-B53.5,Highest temperature in Philadelphia,KPHL,2026-12-22,between,53.0,54.0,0.0,0.01,0.99,1.0,max,50.0,0,1.96,real_measured,0.0424,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHPHIL,KXHIGHPHIL-26DEC22-B51.5,Highest temperature in Philadelphia,KPHL,2026-12-22,between,51.0,52.0,0.99,1.0,0.0,0.01,max,50.0,0,1.96,real_measured,0.1511,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHPHIL,KXHIGHPHIL-26DEC22-B49.5,Highest temperature in Philadelphia,KPHL,2026-12-22,between,49.0,50.0,0.0,0.01,0.99,1.0,max,50.0,0,1.96,real_measured,0.1949,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHPHIL,KXHIGHPHIL-26DEC22-B47.5,Highest temperature in Philadelphia,KPHL,2026-12-22,between,47.0,48.0,0.0,0.01,0.99,1.0,max,50.0,0,1.96,real_measured,0.0909,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTOKC,KXLOWTOKC-26DEC23-T30,Low Temperature Oklahoma City,KOKC,2026-12-23,greater,30.0,,0.0,0.01,0.99,1.0,min,30.0,1,1.97,real_measured,0.5,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTOKC,KXLOWTOKC-26DEC23-T23,Low Temperature Oklahoma City,KOKC,2026-12-23,less,,23.0,0.04,0.11,0.89,0.96,min,30.0,1,1.97,real_measured,0.0002,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTOKC,KXLOWTOKC-26DEC23-B29.5,Low Temperature Oklahoma City,KOKC,2026-12-23,between,29.0,30.0,0.03,0.08,0.92,0.97,min,30.0,1,1.97,real_measured,0.1943,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTOKC,KXLOWTOKC-26DEC23-B27.5,Low Temperature Oklahoma City,KOKC,2026-12-23,between,27.0,28.0,0.14,0.32,0.68,0.86,min,30.0,1,1.97,real_measured,0.091,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTOKC,KXLOWTOKC-26DEC23-B25.5,Low Temperature Oklahoma City,KOKC,2026-12-23,between,25.0,26.0,0.28,0.46,0.54,0.72,min,30.0,1,1.97,real_measured,0.0155,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTOKC,KXLOWTOKC-26DEC23-B23.5,Low Temperature Oklahoma City,KOKC,2026-12-23,between,23.0,24.0,0.16,0.34,0.66,0.84,min,30.0,1,1.97,real_measured,0.001,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTOKC,KXLOWTOKC-26DEC22-T52,Low Temperature Oklahoma City,KOKC,2026-12-22,greater,52.0,,0.0,0.04,0.96,1.0,min,55.0,0,1.96,real_measured,0.9369,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTOKC,KXLOWTOKC-26DEC22-T45,Low Temperature Oklahoma City,KOKC,2026-12-22,less,,45.0,0.28,0.35,0.65,0.72,min,55.0,0,1.96,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTOKC,KXLOWTOKC-26DEC22-B51.5,Low Temperature Oklahoma City,KOKC,2026-12-22,between,51.0,52.0,0.02,0.03,0.97,0.98,min,55.0,0,1.96,real_measured,0.0424,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTOKC,KXLOWTOKC-26DEC22-B49.5,Low Temperature Oklahoma City,KOKC,2026-12-22,between,49.0,50.0,0.14,0.17,0.83,0.86,min,55.0,0,1.96,real_measured,0.0043,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTOKC,KXLOWTOKC-26DEC22-B47.5,Low Temperature Oklahoma City,KOKC,2026-12-22,between,47.0,48.0,0.18,0.19,0.81,0.82,min,55.0,0,1.96,real_measured,0.0002,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTOKC,KXLOWTOKC-26DEC22-B45.5,Low Temperature Oklahoma City,KOKC,2026-12-22,between,45.0,46.0,0.23,0.27,0.73,0.77,min,55.0,0,1.96,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTATL,KXHIGHTATL-26DEC23-T72,Atlanta Max Temperature,KATL,2026-12-23,greater,72.0,,0.0,0.01,0.99,1.0,max,67.0,1,1.97,real_measured,0.0055,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTATL,KXHIGHTATL-26DEC23-T65,Atlanta Max Temperature,KATL,2026-12-23,less,,65.0,0.32,0.33,0.67,0.68,max,67.0,1,1.97,real_measured,0.1547,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTATL,KXHIGHTATL-26DEC23-B71.5,Atlanta Max Temperature,KATL,2026-12-23,between,71.0,72.0,0.0,0.01,0.99,1.0,max,67.0,1,1.97,real_measured,0.0155,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTATL,KXHIGHTATL-26DEC23-B69.5,Atlanta Max Temperature,KATL,2026-12-23,between,69.0,70.0,0.02,0.03,0.97,0.98,max,67.0,1,1.97,real_measured,0.091,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTATL,KXHIGHTATL-26DEC23-B67.5,Atlanta Max Temperature,KATL,2026-12-23,between,67.0,68.0,0.24,0.25,0.75,0.76,max,67.0,1,1.97,real_measured,0.1943,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTATL,KXHIGHTATL-26DEC23-B65.5,Atlanta Max Temperature,KATL,2026-12-23,between,65.0,66.0,0.37,0.41,0.59,0.63,max,67.0,1,1.97,real_measured,0.1509,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTATL,KXHIGHTATL-26DEC22-T66,Atlanta Max Temperature,KATL,2026-12-22,greater,66.0,,0.0,0.01,0.99,1.0,max,62.0,0,1.96,real_measured,0.0207,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTATL,KXHIGHTATL-26DEC22-T59,Atlanta Max Temperature,KATL,2026-12-22,less,,59.0,0.0,0.01,0.99,1.0,max,62.0,0,1.96,real_measured,0.0631,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTATL,KXHIGHTATL-26DEC22-B65.5,Atlanta Max Temperature,KATL,2026-12-22,between,65.0,66.0,0.0,0.01,0.99,1.0,max,62.0,0,1.96,real_measured,0.0424,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTATL,KXHIGHTATL-26DEC22-B63.5,Atlanta Max Temperature,KATL,2026-12-22,between,63.0,64.0,0.0,0.01,0.99,1.0,max,62.0,0,1.96,real_measured,0.1511,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTATL,KXHIGHTATL-26DEC22-B61.5,Atlanta Max Temperature,KATL,2026-12-22,between,61.0,62.0,0.99,1.0,0.0,0.01,max,62.0,0,1.96,real_measured,0.1949,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTATL,KXHIGHTATL-26DEC22-B59.5,Atlanta Max Temperature,KATL,2026-12-22,between,59.0,60.0,0.0,0.01,0.99,1.0,max,62.0,0,1.96,real_measured,0.0909,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTHOU,KXHIGHTHOU-26DEC23-T75,Daily High Temperature Houston,KHOU,2026-12-23,greater,75.0,,0.0,0.01,0.99,1.0,max,62.0,1,1.97,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTHOU,KXHIGHTHOU-26DEC23-T68,Daily High Temperature Houston,KHOU,2026-12-23,less,,68.0,0.0,0.01,0.99,1.0,max,62.0,1,1.97,real_measured,0.9989,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTHOU,KXHIGHTHOU-26DEC23-B74.5,Daily High Temperature Houston,KHOU,2026-12-23,between,74.0,75.0,0.19,0.2,0.8,0.81,max,62.0,1,1.97,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTHOU,KXHIGHTHOU-26DEC23-B72.5,Daily High Temperature Houston,KHOU,2026-12-23,between,72.0,73.0,0.51,0.53,0.47,0.49,max,62.0,1,1.97,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTHOU,KXHIGHTHOU-26DEC23-B70.5,Daily High Temperature Houston,KHOU,2026-12-23,between,70.0,71.0,0.3,0.33,0.67,0.7,max,62.0,1,1.97,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTHOU,KXHIGHTHOU-26DEC23-B68.5,Daily High Temperature Houston,KHOU,2026-12-23,between,68.0,69.0,0.01,0.02,0.98,0.99,max,62.0,1,1.97,real_measured,0.001,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTHOU,KXHIGHTHOU-26DEC22-T78,Daily High Temperature Houston,KHOU,2026-12-22,greater,78.0,,0.0,0.01,0.99,1.0,max,77.0,0,1.96,real_measured,0.3051,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTHOU,KXHIGHTHOU-26DEC22-T71,Daily High Temperature Houston,KHOU,2026-12-22,less,,71.0,0.0,0.01,0.99,1.0,max,77.0,0,1.96,real_measured,0.0011,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTHOU,KXHIGHTHOU-26DEC22-B77.5,Daily High Temperature Houston,KHOU,2026-12-22,between,77.0,78.0,0.0,0.01,0.99,1.0,max,77.0,0,1.96,real_measured,0.1949,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTHOU,KXHIGHTHOU-26DEC22-B75.5,Daily High Temperature Houston,KHOU,2026-12-22,between,75.0,76.0,0.99,1.0,0.0,0.01,max,77.0,0,1.96,real_measured,0.1511,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTHOU,KXHIGHTHOU-26DEC22-B73.5,Daily High Temperature Houston,KHOU,2026-12-22,between,73.0,74.0,0.0,0.01,0.99,1.0,max,77.0,0,1.96,real_measured,0.0424,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTHOU,KXHIGHTHOU-26DEC22-B71.5,Daily High Temperature Houston,KHOU,2026-12-22,between,71.0,72.0,0.0,0.01,0.99,1.0,max,77.0,0,1.96,real_measured,0.0043,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTLAX,KXLOWTLAX-26DEC23-T45,Lowest Temperature in LA,KLAX,2026-12-23,greater,45.0,,0.07,0.2,0.8,0.93,min,42.0,1,1.97,real_measured,0.0637,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTLAX,KXLOWTLAX-26DEC23-T38,Lowest Temperature in LA,KLAX,2026-12-23,less,,38.0,0.0,0.01,0.99,1.0,min,42.0,1,1.97,real_measured,0.021,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTLAX,KXLOWTLAX-26DEC23-B44.5,Lowest Temperature in LA,KLAX,2026-12-23,between,44.0,45.0,0.28,0.34,0.66,0.72,min,42.0,1,1.97,real_measured,0.091,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTLAX,KXLOWTLAX-26DEC23-B42.5,Lowest Temperature in LA,KLAX,2026-12-23,between,42.0,43.0,0.34,0.4,0.6,0.66,min,42.0,1,1.97,real_measured,0.1943,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTLAX,KXLOWTLAX-26DEC23-B40.5,Lowest Temperature in LA,KLAX,2026-12-23,between,40.0,41.0,0.07,0.14,0.86,0.93,min,42.0,1,1.97,real_measured,0.1509,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTLAX,KXLOWTLAX-26DEC23-B38.5,Lowest Temperature in LA,KLAX,2026-12-23,between,38.0,39.0,0.02,0.07,0.93,0.98,min,42.0,1,1.97,real_measured,0.0426,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTLAX,KXLOWTLAX-26DEC22-T49,Lowest Temperature in LA,KLAX,2026-12-22,greater,49.0,,0.81,0.86,0.14,0.19,min,47.0,0,1.96,real_measured,0.154,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTLAX,KXLOWTLAX-26DEC22-T42,Lowest Temperature in LA,KLAX,2026-12-22,less,,42.0,0.0,0.01,0.99,1.0,min,47.0,0,1.96,real_measured,0.0054,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTLAX,KXLOWTLAX-26DEC22-B48.5,Lowest Temperature in LA,KLAX,2026-12-22,between,48.0,49.0,0.17,0.18,0.82,0.83,min,47.0,0,1.96,real_measured,0.1511,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTLAX,KXLOWTLAX-26DEC22-B46.5,Lowest Temperature in LA,KLAX,2026-12-22,between,46.0,47.0,0.01,0.02,0.98,0.99,min,47.0,0,1.96,real_measured,0.1949,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTLAX,KXLOWTLAX-26DEC22-B44.5,Lowest Temperature in LA,KLAX,2026-12-22,between,44.0,45.0,0.0,0.01,0.99,1.0,min,47.0,0,1.96,real_measured,0.0909,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTLAX,KXLOWTLAX-26DEC22-B42.5,Lowest Temperature in LA,KLAX,2026-12-22,between,42.0,43.0,0.0,0.01,0.99,1.0,min,47.0,0,1.96,real_measured,0.0153,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTNYC,KXLOWTNYC-26DEC23-T46,Lowest temperature in NYC,KNYC,2026-12-23,greater,46.0,,0.0,0.01,0.99,1.0,min,40.0,1,1.97,real_measured,0.0011,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTNYC,KXLOWTNYC-26DEC23-T39,Lowest temperature in NYC,KNYC,2026-12-23,less,,39.0,0.0,0.02,0.98,1.0,min,40.0,1,1.97,real_measured,0.3057,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTNYC,KXLOWTNYC-26DEC23-B45.5,Lowest temperature in NYC,KNYC,2026-12-23,between,45.0,46.0,0.03,0.04,0.96,0.97,min,40.0,1,1.97,real_measured,0.0044,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTNYC,KXLOWTNYC-26DEC23-B43.5,Lowest temperature in NYC,KNYC,2026-12-23,between,43.0,44.0,0.34,0.41,0.59,0.66,min,40.0,1,1.97,real_measured,0.0426,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTNYC,KXLOWTNYC-26DEC23-B41.5,Lowest temperature in NYC,KNYC,2026-12-23,between,41.0,42.0,0.38,0.42,0.58,0.62,min,40.0,1,1.97,real_measured,0.1509,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTNYC,KXLOWTNYC-26DEC23-B39.5,Lowest temperature in NYC,KNYC,2026-12-23,between,39.0,40.0,0.06,0.12,0.88,0.94,min,40.0,1,1.97,real_measured,0.1943,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTNYC,KXLOWTNYC-26DEC22-T37,Lowest temperature in NYC,KNYC,2026-12-22,greater,37.0,,0.0,0.01,0.99,1.0,min,35.0,0,1.96,real_measured,0.154,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTNYC,KXLOWTNYC-26DEC22-T30,Lowest temperature in NYC,KNYC,2026-12-22,less,,30.0,0.0,0.01,0.99,1.0,min,35.0,0,1.96,real_measured,0.0054,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTNYC,KXLOWTNYC-26DEC22-B36.5,Lowest temperature in NYC,KNYC,2026-12-22,between,36.0,37.0,0.98,0.99,0.01,0.02,min,35.0,0,1.96,real_measured,0.1511,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTNYC,KXLOWTNYC-26DEC22-B34.5,Lowest temperature in NYC,KNYC,2026-12-22,between,34.0,35.0,0.01,0.03,0.97,0.99,min,35.0,0,1.96,real_measured,0.1949,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTNYC,KXLOWTNYC-26DEC22-B32.5,Lowest temperature in NYC,KNYC,2026-12-22,between,32.0,33.0,0.0,0.02,0.98,1.0,min,35.0,0,1.96,real_measured,0.0909,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTNYC,KXLOWTNYC-26DEC22-B30.5,Lowest temperature in NYC,KNYC,2026-12-22,between,30.0,31.0,0.0,0.01,0.99,1.0,min,35.0,0,1.96,real_measured,0.0153,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTTTN,KXLOWTTTN-26DEC23-T36,Trenton Daily low temp ,KTTN,2026-12-23,greater,36.0,,0.03,0.06,0.94,0.97,min,34.0,1,1.97,real_measured,0.1547,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTTTN,KXLOWTTTN-26DEC23-T29,Trenton Daily low temp ,KTTN,2026-12-23,less,,29.0,0.0,0.02,0.98,1.0,min,34.0,1,1.97,real_measured,0.0055,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTTTN,KXLOWTTTN-26DEC23-B35.5,Trenton Daily low temp ,KTTN,2026-12-23,between,35.0,36.0,0.16,0.19,0.81,0.84,min,34.0,1,1.97,real_measured,0.1509,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTTTN,KXLOWTTTN-26DEC23-B33.5,Trenton Daily low temp ,KTTN,2026-12-23,between,33.0,34.0,0.37,0.42,0.58,0.63,min,34.0,1,1.97,real_measured,0.1943,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTTTN,KXLOWTTTN-26DEC23-B31.5,Trenton Daily low temp ,KTTN,2026-12-23,between,31.0,32.0,0.28,0.29,0.71,0.72,min,34.0,1,1.97,real_measured,0.091,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTTTN,KXLOWTTTN-26DEC23-B29.5,Trenton Daily low temp ,KTTN,2026-12-23,between,29.0,30.0,0.02,0.05,0.95,0.98,min,34.0,1,1.97,real_measured,0.0155,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTTTN,KXLOWTTTN-26DEC22-T27,Trenton Daily low temp ,KTTN,2026-12-22,greater,27.0,,0.0,0.01,0.99,1.0,min,,0,,,,no_forecast_data,2026-12-22T22:01:58.021399+00:00
+KXLOWTTTN,KXLOWTTTN-26DEC22-T20,Trenton Daily low temp ,KTTN,2026-12-22,less,,20.0,0.0,0.01,0.99,1.0,min,,0,,,,no_forecast_data,2026-12-22T22:01:58.021399+00:00
+KXLOWTTTN,KXLOWTTTN-26DEC22-B26.5,Trenton Daily low temp ,KTTN,2026-12-22,between,26.0,27.0,0.99,1.0,0.0,0.01,min,,0,,,,no_forecast_data,2026-12-22T22:01:58.021399+00:00
+KXLOWTTTN,KXLOWTTTN-26DEC22-B24.5,Trenton Daily low temp ,KTTN,2026-12-22,between,24.0,25.0,0.0,0.01,0.99,1.0,min,,0,,,,no_forecast_data,2026-12-22T22:01:58.021399+00:00
+KXLOWTTTN,KXLOWTTTN-26DEC22-B22.5,Trenton Daily low temp ,KTTN,2026-12-22,between,22.0,23.0,0.0,0.01,0.99,1.0,min,,0,,,,no_forecast_data,2026-12-22T22:01:58.021399+00:00
+KXLOWTTTN,KXLOWTTTN-26DEC22-B20.5,Trenton Daily low temp ,KTTN,2026-12-22,between,20.0,21.0,0.0,0.01,0.99,1.0,min,,0,,,,no_forecast_data,2026-12-22T22:01:58.021399+00:00
+KXLOWTSAN,KXLOWTSAN-26DEC23-T42,Low Temperature San Diego,KSAN,2026-12-23,greater,42.0,,0.02,0.09,0.91,0.98,min,41.0,1,1.97,real_measured,0.3057,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTSAN,KXLOWTSAN-26DEC23-T35,Low Temperature San Diego,KSAN,2026-12-23,less,,35.0,0.0,0.01,0.99,1.0,min,41.0,1,1.97,real_measured,0.0011,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTSAN,KXLOWTSAN-26DEC23-B41.5,Low Temperature San Diego,KSAN,2026-12-23,between,41.0,42.0,0.1,0.11,0.89,0.9,min,41.0,1,1.97,real_measured,0.1943,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTSAN,KXLOWTSAN-26DEC23-B39.5,Low Temperature San Diego,KSAN,2026-12-23,between,39.0,40.0,0.4,0.52,0.48,0.6,min,41.0,1,1.97,real_measured,0.1509,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTSAN,KXLOWTSAN-26DEC23-B37.5,Low Temperature San Diego,KSAN,2026-12-23,between,37.0,38.0,0.25,0.26,0.74,0.75,min,41.0,1,1.97,real_measured,0.0426,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTSAN,KXLOWTSAN-26DEC23-B35.5,Low Temperature San Diego,KSAN,2026-12-23,between,35.0,36.0,0.02,0.06,0.94,0.98,min,41.0,1,1.97,real_measured,0.0044,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTSAN,KXLOWTSAN-26DEC22-T44,Low Temperature San Diego,KSAN,2026-12-22,greater,44.0,,0.93,0.97,0.03,0.07,min,44.0,0,1.96,real_measured,0.5,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTSAN,KXLOWTSAN-26DEC22-T37,Low Temperature San Diego,KSAN,2026-12-22,less,,37.0,0.0,0.01,0.99,1.0,min,44.0,0,1.96,real_measured,0.0002,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTSAN,KXLOWTSAN-26DEC22-B43.5,Low Temperature San Diego,KSAN,2026-12-22,between,43.0,44.0,0.01,0.08,0.92,0.99,min,44.0,0,1.96,real_measured,0.1949,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTSAN,KXLOWTSAN-26DEC22-B41.5,Low Temperature San Diego,KSAN,2026-12-22,between,41.0,42.0,0.0,0.03,0.97,1.0,min,44.0,0,1.96,real_measured,0.0909,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTSAN,KXLOWTSAN-26DEC22-B39.5,Low Temperature San Diego,KSAN,2026-12-22,between,39.0,40.0,0.0,0.01,0.99,1.0,min,44.0,0,1.96,real_measured,0.0153,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTSAN,KXLOWTSAN-26DEC22-B37.5,Low Temperature San Diego,KSAN,2026-12-22,between,37.0,38.0,0.0,0.01,0.99,1.0,min,44.0,0,1.96,real_measured,0.0009,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTAUS,KXLOWTAUS-26DEC23-T41,Lowest temperature in Austin,KAUS,2026-12-23,greater,41.0,,0.02,0.08,0.92,0.98,min,46.0,1,1.97,real_measured,0.9945,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTAUS,KXLOWTAUS-26DEC23-T34,Lowest temperature in Austin,KAUS,2026-12-23,less,,34.0,0.05,0.1,0.9,0.95,min,46.0,1,1.97,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTAUS,KXLOWTAUS-26DEC23-B40.5,Lowest temperature in Austin,KAUS,2026-12-23,between,40.0,41.0,0.05,0.17,0.83,0.95,min,46.0,1,1.97,real_measured,0.0044,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTAUS,KXLOWTAUS-26DEC23-B38.5,Lowest temperature in Austin,KAUS,2026-12-23,between,38.0,39.0,0.16,0.28,0.72,0.84,min,46.0,1,1.97,real_measured,0.0002,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTAUS,KXLOWTAUS-26DEC23-B36.5,Lowest temperature in Austin,KAUS,2026-12-23,between,36.0,37.0,0.18,0.32,0.68,0.82,min,46.0,1,1.97,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTAUS,KXLOWTAUS-26DEC23-B34.5,Lowest temperature in Austin,KAUS,2026-12-23,between,34.0,35.0,0.14,0.22,0.78,0.86,min,46.0,1,1.97,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTAUS,KXLOWTAUS-26DEC22-T61,Lowest temperature in Austin,KAUS,2026-12-22,greater,61.0,,0.0,0.01,0.99,1.0,min,,0,,,,no_forecast_data,2026-12-22T22:01:58.021399+00:00
+KXLOWTAUS,KXLOWTAUS-26DEC22-T54,Lowest temperature in Austin,KAUS,2026-12-22,less,,54.0,0.0,0.02,0.98,1.0,min,,0,,,,no_forecast_data,2026-12-22T22:01:58.021399+00:00
+KXLOWTAUS,KXLOWTAUS-26DEC22-B60.5,Lowest temperature in Austin,KAUS,2026-12-22,between,60.0,61.0,0.0,0.01,0.99,1.0,min,,0,,,,no_forecast_data,2026-12-22T22:01:58.021399+00:00
+KXLOWTAUS,KXLOWTAUS-26DEC22-B58.5,Lowest temperature in Austin,KAUS,2026-12-22,between,58.0,59.0,0.0,0.01,0.99,1.0,min,,0,,,,no_forecast_data,2026-12-22T22:01:58.021399+00:00
+KXLOWTAUS,KXLOWTAUS-26DEC22-B56.5,Lowest temperature in Austin,KAUS,2026-12-22,between,56.0,57.0,0.96,0.99,0.01,0.04,min,,0,,,,no_forecast_data,2026-12-22T22:01:58.021399+00:00
+KXLOWTAUS,KXLOWTAUS-26DEC22-B54.5,Lowest temperature in Austin,KAUS,2026-12-22,between,54.0,55.0,0.0,0.03,0.97,1.0,min,,0,,,,no_forecast_data,2026-12-22T22:01:58.021399+00:00
+KXLOWTCHI,KXLOWTCHI-26DEC23-T37,Lowest Temperature Chicago,KMDW,2026-12-23,greater,37.0,,0.0,0.01,0.99,1.0,min,50.0,1,1.97,real_measured,1.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTCHI,KXLOWTCHI-26DEC23-T30,Lowest Temperature Chicago,KMDW,2026-12-23,less,,30.0,0.72,0.89,0.11,0.28,min,50.0,1,1.97,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTCHI,KXLOWTCHI-26DEC23-B36.5,Lowest Temperature Chicago,KMDW,2026-12-23,between,36.0,37.0,0.0,0.02,0.98,1.0,min,50.0,1,1.97,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTCHI,KXLOWTCHI-26DEC23-B34.5,Lowest Temperature Chicago,KMDW,2026-12-23,between,34.0,35.0,0.01,0.08,0.92,0.99,min,50.0,1,1.97,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTCHI,KXLOWTCHI-26DEC23-B32.5,Lowest Temperature Chicago,KMDW,2026-12-23,between,32.0,33.0,0.06,0.08,0.92,0.94,min,50.0,1,1.97,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTCHI,KXLOWTCHI-26DEC23-B30.5,Lowest Temperature Chicago,KMDW,2026-12-23,between,30.0,31.0,0.03,0.18,0.82,0.97,min,50.0,1,1.97,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTCHI,KXLOWTCHI-26DEC22-T41,Lowest Temperature Chicago,KMDW,2026-12-22,greater,41.0,,0.99,1.0,0.0,0.01,min,39.0,0,1.96,real_measured,0.154,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTCHI,KXLOWTCHI-26DEC22-T34,Lowest Temperature Chicago,KMDW,2026-12-22,less,,34.0,0.0,0.01,0.99,1.0,min,39.0,0,1.96,real_measured,0.0054,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTCHI,KXLOWTCHI-26DEC22-B40.5,Lowest Temperature Chicago,KMDW,2026-12-22,between,40.0,41.0,0.0,0.01,0.99,1.0,min,39.0,0,1.96,real_measured,0.1511,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTCHI,KXLOWTCHI-26DEC22-B38.5,Lowest Temperature Chicago,KMDW,2026-12-22,between,38.0,39.0,0.0,0.01,0.99,1.0,min,39.0,0,1.96,real_measured,0.1949,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTCHI,KXLOWTCHI-26DEC22-B36.5,Lowest Temperature Chicago,KMDW,2026-12-22,between,36.0,37.0,0.0,0.01,0.99,1.0,min,39.0,0,1.96,real_measured,0.0909,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTCHI,KXLOWTCHI-26DEC22-B34.5,Lowest Temperature Chicago,KMDW,2026-12-22,between,34.0,35.0,0.0,0.01,0.99,1.0,min,39.0,0,1.96,real_measured,0.0153,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTBOS,KXLOWTBOS-26DEC23-T36,Low Temperature Boston,KBOS,2026-12-23,greater,36.0,,0.12,0.16,0.84,0.88,min,36.0,1,1.97,real_measured,0.5,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTBOS,KXLOWTBOS-26DEC23-T29,Low Temperature Boston,KBOS,2026-12-23,less,,29.0,0.0,0.01,0.99,1.0,min,36.0,1,1.97,real_measured,0.0002,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTBOS,KXLOWTBOS-26DEC23-B35.5,Low Temperature Boston,KBOS,2026-12-23,between,35.0,36.0,0.39,0.47,0.53,0.61,min,36.0,1,1.97,real_measured,0.1943,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTBOS,KXLOWTBOS-26DEC23-B33.5,Low Temperature Boston,KBOS,2026-12-23,between,33.0,34.0,0.39,0.47,0.53,0.61,min,36.0,1,1.97,real_measured,0.091,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTBOS,KXLOWTBOS-26DEC23-B31.5,Low Temperature Boston,KBOS,2026-12-23,between,31.0,32.0,0.02,0.05,0.95,0.98,min,36.0,1,1.97,real_measured,0.0155,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTBOS,KXLOWTBOS-26DEC23-B29.5,Low Temperature Boston,KBOS,2026-12-23,between,29.0,30.0,0.0,0.01,0.99,1.0,min,36.0,1,1.97,real_measured,0.001,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTBOS,KXLOWTBOS-26DEC22-T34,Low Temperature Boston,KBOS,2026-12-22,greater,34.0,,0.6,0.63,0.37,0.4,min,,0,,,,no_forecast_data,2026-12-22T22:01:58.021399+00:00
+KXLOWTBOS,KXLOWTBOS-26DEC22-T27,Low Temperature Boston,KBOS,2026-12-22,less,,27.0,0.0,0.01,0.99,1.0,min,,0,,,,no_forecast_data,2026-12-22T22:01:58.021399+00:00
+KXLOWTBOS,KXLOWTBOS-26DEC22-B33.5,Low Temperature Boston,KBOS,2026-12-22,between,33.0,34.0,0.29,0.37,0.63,0.71,min,,0,,,,no_forecast_data,2026-12-22T22:01:58.021399+00:00
+KXLOWTBOS,KXLOWTBOS-26DEC22-B31.5,Low Temperature Boston,KBOS,2026-12-22,between,31.0,32.0,0.0,0.02,0.98,1.0,min,,0,,,,no_forecast_data,2026-12-22T22:01:58.021399+00:00
+KXLOWTBOS,KXLOWTBOS-26DEC22-B29.5,Low Temperature Boston,KBOS,2026-12-22,between,29.0,30.0,0.0,0.01,0.99,1.0,min,,0,,,,no_forecast_data,2026-12-22T22:01:58.021399+00:00
+KXLOWTBOS,KXLOWTBOS-26DEC22-B27.5,Low Temperature Boston,KBOS,2026-12-22,between,27.0,28.0,0.0,0.01,0.99,1.0,min,,0,,,,no_forecast_data,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSAN,KXHIGHTSAN-26DEC23-T68,High Temperature San Diego,KSAN,2026-12-23,greater,68.0,,0.0,0.01,0.99,1.0,max,64.0,1,1.97,real_measured,0.021,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSAN,KXHIGHTSAN-26DEC23-T61,High Temperature San Diego,KSAN,2026-12-23,less,,61.0,0.01,0.02,0.98,0.99,max,64.0,1,1.97,real_measured,0.0637,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSAN,KXHIGHTSAN-26DEC23-B67.5,High Temperature San Diego,KSAN,2026-12-23,between,67.0,68.0,0.0,0.01,0.99,1.0,max,64.0,1,1.97,real_measured,0.0426,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSAN,KXHIGHTSAN-26DEC23-B65.5,High Temperature San Diego,KSAN,2026-12-23,between,65.0,66.0,0.13,0.18,0.82,0.87,max,64.0,1,1.97,real_measured,0.1509,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSAN,KXHIGHTSAN-26DEC23-B63.5,High Temperature San Diego,KSAN,2026-12-23,between,63.0,64.0,0.68,0.74,0.26,0.32,max,64.0,1,1.97,real_measured,0.1943,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSAN,KXHIGHTSAN-26DEC23-B61.5,High Temperature San Diego,KSAN,2026-12-23,between,61.0,62.0,0.14,0.18,0.82,0.86,max,64.0,1,1.97,real_measured,0.091,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSAN,KXHIGHTSAN-26DEC22-T66,High Temperature San Diego,KSAN,2026-12-22,greater,66.0,,0.0,0.01,0.99,1.0,max,64.0,0,1.96,real_measured,0.154,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSAN,KXHIGHTSAN-26DEC22-T59,High Temperature San Diego,KSAN,2026-12-22,less,,59.0,0.0,0.01,0.99,1.0,max,64.0,0,1.96,real_measured,0.0054,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSAN,KXHIGHTSAN-26DEC22-B65.5,High Temperature San Diego,KSAN,2026-12-22,between,65.0,66.0,0.0,0.02,0.98,1.0,max,64.0,0,1.96,real_measured,0.1511,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSAN,KXHIGHTSAN-26DEC22-B63.5,High Temperature San Diego,KSAN,2026-12-22,between,63.0,64.0,0.01,0.02,0.98,0.99,max,64.0,0,1.96,real_measured,0.1949,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSAN,KXHIGHTSAN-26DEC22-B61.5,High Temperature San Diego,KSAN,2026-12-22,between,61.0,62.0,0.97,0.99,0.01,0.03,max,64.0,0,1.96,real_measured,0.0909,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSAN,KXHIGHTSAN-26DEC22-B59.5,High Temperature San Diego,KSAN,2026-12-22,between,59.0,60.0,0.0,0.01,0.99,1.0,max,64.0,0,1.96,real_measured,0.0153,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTLV,KXHIGHTLV-26DEC23-T53,Las Vegas Max Daily Temperature,KLAS,2026-12-23,greater,53.0,,0.0,0.01,0.99,1.0,max,48.0,1,1.97,real_measured,0.0055,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTLV,KXHIGHTLV-26DEC23-T46,Las Vegas Max Daily Temperature,KLAS,2026-12-23,less,,46.0,0.18,0.23,0.77,0.82,max,48.0,1,1.97,real_measured,0.1547,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTLV,KXHIGHTLV-26DEC23-B52.5,Las Vegas Max Daily Temperature,KLAS,2026-12-23,between,52.0,53.0,0.0,0.01,0.99,1.0,max,48.0,1,1.97,real_measured,0.0155,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTLV,KXHIGHTLV-26DEC23-B50.5,Las Vegas Max Daily Temperature,KLAS,2026-12-23,between,50.0,51.0,0.0,0.01,0.99,1.0,max,48.0,1,1.97,real_measured,0.091,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTLV,KXHIGHTLV-26DEC23-B48.5,Las Vegas Max Daily Temperature,KLAS,2026-12-23,between,48.0,49.0,0.04,0.05,0.95,0.96,max,48.0,1,1.97,real_measured,0.1943,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTLV,KXHIGHTLV-26DEC23-B46.5,Las Vegas Max Daily Temperature,KLAS,2026-12-23,between,46.0,47.0,0.69,0.75,0.25,0.31,max,48.0,1,1.97,real_measured,0.1509,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTLV,KXHIGHTLV-26DEC22-T55,Las Vegas Max Daily Temperature,KLAS,2026-12-22,greater,55.0,,0.0,0.01,0.99,1.0,max,51.0,0,1.96,real_measured,0.0207,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTLV,KXHIGHTLV-26DEC22-T48,Las Vegas Max Daily Temperature,KLAS,2026-12-22,less,,48.0,0.0,0.01,0.99,1.0,max,51.0,0,1.96,real_measured,0.0631,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTLV,KXHIGHTLV-26DEC22-B54.5,Las Vegas Max Daily Temperature,KLAS,2026-12-22,between,54.0,55.0,0.0,0.01,0.99,1.0,max,51.0,0,1.96,real_measured,0.0424,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTLV,KXHIGHTLV-26DEC22-B52.5,Las Vegas Max Daily Temperature,KLAS,2026-12-22,between,52.0,53.0,0.01,0.06,0.94,0.99,max,51.0,0,1.96,real_measured,0.1511,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTLV,KXHIGHTLV-26DEC22-B50.5,Las Vegas Max Daily Temperature,KLAS,2026-12-22,between,50.0,51.0,0.93,0.99,0.01,0.07,max,51.0,0,1.96,real_measured,0.1949,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTLV,KXHIGHTLV-26DEC22-B48.5,Las Vegas Max Daily Temperature,KLAS,2026-12-22,between,48.0,49.0,0.0,0.01,0.99,1.0,max,51.0,0,1.96,real_measured,0.0909,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTSFO,KXLOWTSFO-26DEC23-T46,Lowest Temperature San Francisco,KSFO,2026-12-23,greater,46.0,,0.0,0.02,0.98,1.0,min,40.0,1,1.97,real_measured,0.0011,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTSFO,KXLOWTSFO-26DEC23-T39,Lowest Temperature San Francisco,KSFO,2026-12-23,less,,39.0,0.15,0.21,0.79,0.85,min,40.0,1,1.97,real_measured,0.3057,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTSFO,KXLOWTSFO-26DEC23-B45.5,Lowest Temperature San Francisco,KSFO,2026-12-23,between,45.0,46.0,0.0,0.06,0.94,1.0,min,40.0,1,1.97,real_measured,0.0044,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTSFO,KXLOWTSFO-26DEC23-B43.5,Lowest Temperature San Francisco,KSFO,2026-12-23,between,43.0,44.0,0.01,0.03,0.97,0.99,min,40.0,1,1.97,real_measured,0.0426,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTSFO,KXLOWTSFO-26DEC23-B41.5,Lowest Temperature San Francisco,KSFO,2026-12-23,between,41.0,42.0,0.12,0.25,0.75,0.88,min,40.0,1,1.97,real_measured,0.1509,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTSFO,KXLOWTSFO-26DEC23-B39.5,Lowest Temperature San Francisco,KSFO,2026-12-23,between,39.0,40.0,0.57,0.6,0.4,0.43,min,40.0,1,1.97,real_measured,0.1943,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTSFO,KXLOWTSFO-26DEC22-T46,Lowest Temperature San Francisco,KSFO,2026-12-22,greater,46.0,,0.0,0.01,0.99,1.0,min,45.0,0,1.96,real_measured,0.3051,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTSFO,KXLOWTSFO-26DEC22-T39,Lowest Temperature San Francisco,KSFO,2026-12-22,less,,39.0,0.0,0.01,0.99,1.0,min,45.0,0,1.96,real_measured,0.0011,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTSFO,KXLOWTSFO-26DEC22-B45.5,Lowest Temperature San Francisco,KSFO,2026-12-22,between,45.0,46.0,0.0,0.01,0.99,1.0,min,45.0,0,1.96,real_measured,0.1949,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTSFO,KXLOWTSFO-26DEC22-B43.5,Lowest Temperature San Francisco,KSFO,2026-12-22,between,43.0,44.0,0.91,0.96,0.04,0.09,min,45.0,0,1.96,real_measured,0.1511,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTSFO,KXLOWTSFO-26DEC22-B41.5,Lowest Temperature San Francisco,KSFO,2026-12-22,between,41.0,42.0,0.05,0.08,0.92,0.95,min,45.0,0,1.96,real_measured,0.0424,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTSFO,KXLOWTSFO-26DEC22-B39.5,Lowest Temperature San Francisco,KSFO,2026-12-22,between,39.0,40.0,0.0,0.01,0.99,1.0,min,45.0,0,1.96,real_measured,0.0043,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTEWR,KXHIGHTEWR-26DEC23-T67,"Newark, NJ (EWR) Daily Max Temp",KEWR,2026-12-23,greater,67.0,,0.0,0.01,0.99,1.0,max,63.0,1,1.97,real_measured,0.021,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTEWR,KXHIGHTEWR-26DEC23-T60,"Newark, NJ (EWR) Daily Max Temp",KEWR,2026-12-23,less,,60.0,0.03,0.09,0.91,0.97,max,63.0,1,1.97,real_measured,0.0637,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTEWR,KXHIGHTEWR-26DEC23-B66.5,"Newark, NJ (EWR) Daily Max Temp",KEWR,2026-12-23,between,66.0,67.0,0.01,0.02,0.98,0.99,max,63.0,1,1.97,real_measured,0.0426,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTEWR,KXHIGHTEWR-26DEC23-B64.5,"Newark, NJ (EWR) Daily Max Temp",KEWR,2026-12-23,between,64.0,65.0,0.14,0.23,0.77,0.86,max,63.0,1,1.97,real_measured,0.1509,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTEWR,KXHIGHTEWR-26DEC23-B62.5,"Newark, NJ (EWR) Daily Max Temp",KEWR,2026-12-23,between,62.0,63.0,0.37,0.44,0.56,0.63,max,63.0,1,1.97,real_measured,0.1943,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTEWR,KXHIGHTEWR-26DEC23-B60.5,"Newark, NJ (EWR) Daily Max Temp",KEWR,2026-12-23,between,60.0,61.0,0.3,0.35,0.65,0.7,max,63.0,1,1.97,real_measured,0.091,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTEWR,KXHIGHTEWR-26DEC22-T51,"Newark, NJ (EWR) Daily Max Temp",KEWR,2026-12-22,greater,51.0,,0.0,0.01,0.99,1.0,max,48.0,0,1.96,real_measured,0.0631,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTEWR,KXHIGHTEWR-26DEC22-T44,"Newark, NJ (EWR) Daily Max Temp",KEWR,2026-12-22,less,,44.0,0.0,0.01,0.99,1.0,max,48.0,0,1.96,real_measured,0.0207,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTEWR,KXHIGHTEWR-26DEC22-B50.5,"Newark, NJ (EWR) Daily Max Temp",KEWR,2026-12-22,between,50.0,51.0,0.0,0.01,0.99,1.0,max,48.0,0,1.96,real_measured,0.0909,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTEWR,KXHIGHTEWR-26DEC22-B48.5,"Newark, NJ (EWR) Daily Max Temp",KEWR,2026-12-22,between,48.0,49.0,0.99,1.0,0.0,0.01,max,48.0,0,1.96,real_measured,0.1949,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTEWR,KXHIGHTEWR-26DEC22-B46.5,"Newark, NJ (EWR) Daily Max Temp",KEWR,2026-12-22,between,46.0,47.0,0.0,0.01,0.99,1.0,max,48.0,0,1.96,real_measured,0.1511,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTEWR,KXHIGHTEWR-26DEC22-B44.5,"Newark, NJ (EWR) Daily Max Temp",KEWR,2026-12-22,between,44.0,45.0,0.0,0.01,0.99,1.0,max,48.0,0,1.96,real_measured,0.0424,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSATX,KXHIGHTSATX-26DEC23-T67,San Antonio Daily Maximum Temperature,KSAT,2026-12-23,greater,67.0,,0.0,0.01,0.99,1.0,max,58.0,1,1.97,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSATX,KXHIGHTSATX-26DEC23-T60,San Antonio Daily Maximum Temperature,KSAT,2026-12-23,less,,60.0,0.01,0.02,0.98,0.99,max,58.0,1,1.97,real_measured,0.8453,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSATX,KXHIGHTSATX-26DEC23-B66.5,San Antonio Daily Maximum Temperature,KSAT,2026-12-23,between,66.0,67.0,0.01,0.02,0.98,0.99,max,58.0,1,1.97,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSATX,KXHIGHTSATX-26DEC23-B64.5,San Antonio Daily Maximum Temperature,KSAT,2026-12-23,between,64.0,65.0,0.23,0.28,0.72,0.77,max,58.0,1,1.97,real_measured,0.001,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSATX,KXHIGHTSATX-26DEC23-B62.5,San Antonio Daily Maximum Temperature,KSAT,2026-12-23,between,62.0,63.0,0.56,0.57,0.43,0.44,max,58.0,1,1.97,real_measured,0.0155,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSATX,KXHIGHTSATX-26DEC23-B60.5,San Antonio Daily Maximum Temperature,KSAT,2026-12-23,between,60.0,61.0,0.19,0.23,0.77,0.81,max,58.0,1,1.97,real_measured,0.091,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSATX,KXHIGHTSATX-26DEC22-T79,San Antonio Daily Maximum Temperature,KSAT,2026-12-22,greater,79.0,,0.0,0.01,0.99,1.0,max,72.0,0,1.96,real_measured,0.0002,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSATX,KXHIGHTSATX-26DEC22-T72,San Antonio Daily Maximum Temperature,KSAT,2026-12-22,less,,72.0,0.73,0.93,0.07,0.27,max,72.0,0,1.96,real_measured,0.5,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSATX,KXHIGHTSATX-26DEC22-B78.5,San Antonio Daily Maximum Temperature,KSAT,2026-12-22,between,78.0,79.0,0.0,0.01,0.99,1.0,max,72.0,0,1.96,real_measured,0.0009,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSATX,KXHIGHTSATX-26DEC22-B76.5,San Antonio Daily Maximum Temperature,KSAT,2026-12-22,between,76.0,77.0,0.0,0.01,0.99,1.0,max,72.0,0,1.96,real_measured,0.0153,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSATX,KXHIGHTSATX-26DEC22-B74.5,San Antonio Daily Maximum Temperature,KSAT,2026-12-22,between,74.0,75.0,0.0,0.01,0.99,1.0,max,72.0,0,1.96,real_measured,0.0909,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSATX,KXHIGHTSATX-26DEC22-B72.5,San Antonio Daily Maximum Temperature,KSAT,2026-12-22,between,72.0,73.0,0.07,0.28,0.72,0.93,max,72.0,0,1.96,real_measured,0.1949,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTATL,KXLOWTATL-26DEC23-T57,Low Temperature Atlanta,KATL,2026-12-23,greater,57.0,,0.0,0.01,0.99,1.0,min,55.0,1,1.97,real_measured,0.1547,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTATL,KXLOWTATL-26DEC23-T50,Low Temperature Atlanta,KATL,2026-12-23,less,,50.0,0.0,0.01,0.99,1.0,min,55.0,1,1.97,real_measured,0.0055,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTATL,KXLOWTATL-26DEC23-B56.5,Low Temperature Atlanta,KATL,2026-12-23,between,56.0,57.0,0.03,0.04,0.96,0.97,min,55.0,1,1.97,real_measured,0.1509,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTATL,KXLOWTATL-26DEC23-B54.5,Low Temperature Atlanta,KATL,2026-12-23,between,54.0,55.0,0.03,0.12,0.88,0.97,min,55.0,1,1.97,real_measured,0.1943,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTATL,KXLOWTATL-26DEC23-B52.5,Low Temperature Atlanta,KATL,2026-12-23,between,52.0,53.0,0.32,0.44,0.56,0.68,min,55.0,1,1.97,real_measured,0.091,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTATL,KXLOWTATL-26DEC23-B50.5,Low Temperature Atlanta,KATL,2026-12-23,between,50.0,51.0,0.59,0.61,0.39,0.41,min,55.0,1,1.97,real_measured,0.0155,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTATL,KXLOWTATL-26DEC22-T38,Low Temperature Atlanta,KATL,2026-12-22,greater,38.0,,0.0,0.01,0.99,1.0,min,36.0,0,1.96,real_measured,0.154,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTATL,KXLOWTATL-26DEC22-T31,Low Temperature Atlanta,KATL,2026-12-22,less,,31.0,0.0,0.01,0.99,1.0,min,36.0,0,1.96,real_measured,0.0054,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTATL,KXLOWTATL-26DEC22-B37.5,Low Temperature Atlanta,KATL,2026-12-22,between,37.0,38.0,0.0,0.01,0.99,1.0,min,36.0,0,1.96,real_measured,0.1511,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTATL,KXLOWTATL-26DEC22-B35.5,Low Temperature Atlanta,KATL,2026-12-22,between,35.0,36.0,0.99,1.0,0.0,0.01,min,36.0,0,1.96,real_measured,0.1949,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTATL,KXLOWTATL-26DEC22-B33.5,Low Temperature Atlanta,KATL,2026-12-22,between,33.0,34.0,0.0,0.01,0.99,1.0,min,36.0,0,1.96,real_measured,0.0909,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTATL,KXLOWTATL-26DEC22-B31.5,Low Temperature Atlanta,KATL,2026-12-22,between,31.0,32.0,0.0,0.01,0.99,1.0,min,36.0,0,1.96,real_measured,0.0153,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTBOS,KXHIGHTBOS-26DEC23-T58,Boston Maximum Daily Temperature,KBOS,2026-12-23,greater,58.0,,0.0,0.01,0.99,1.0,max,55.0,1,1.97,real_measured,0.0637,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTBOS,KXHIGHTBOS-26DEC23-T51,Boston Maximum Daily Temperature,KBOS,2026-12-23,less,,51.0,0.2,0.23,0.77,0.8,max,55.0,1,1.97,real_measured,0.021,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTBOS,KXHIGHTBOS-26DEC23-B57.5,Boston Maximum Daily Temperature,KBOS,2026-12-23,between,57.0,58.0,0.01,0.02,0.98,0.99,max,55.0,1,1.97,real_measured,0.091,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTBOS,KXHIGHTBOS-26DEC23-B55.5,Boston Maximum Daily Temperature,KBOS,2026-12-23,between,55.0,56.0,0.1,0.12,0.88,0.9,max,55.0,1,1.97,real_measured,0.1943,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTBOS,KXHIGHTBOS-26DEC23-B53.5,Boston Maximum Daily Temperature,KBOS,2026-12-23,between,53.0,54.0,0.36,0.37,0.63,0.64,max,55.0,1,1.97,real_measured,0.1509,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTBOS,KXHIGHTBOS-26DEC23-B51.5,Boston Maximum Daily Temperature,KBOS,2026-12-23,between,51.0,52.0,0.33,0.35,0.65,0.67,max,55.0,1,1.97,real_measured,0.0426,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTBOS,KXHIGHTBOS-26DEC22-T46,Boston Maximum Daily Temperature,KBOS,2026-12-22,greater,46.0,,0.0,0.01,0.99,1.0,max,43.0,0,1.96,real_measured,0.0631,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTBOS,KXHIGHTBOS-26DEC22-T39,Boston Maximum Daily Temperature,KBOS,2026-12-22,less,,39.0,0.0,0.01,0.99,1.0,max,43.0,0,1.96,real_measured,0.0207,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTBOS,KXHIGHTBOS-26DEC22-B45.5,Boston Maximum Daily Temperature,KBOS,2026-12-22,between,45.0,46.0,0.0,0.01,0.99,1.0,max,43.0,0,1.96,real_measured,0.0909,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTBOS,KXHIGHTBOS-26DEC22-B43.5,Boston Maximum Daily Temperature,KBOS,2026-12-22,between,43.0,44.0,0.99,1.0,0.0,0.01,max,43.0,0,1.96,real_measured,0.1949,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTBOS,KXHIGHTBOS-26DEC22-B41.5,Boston Maximum Daily Temperature,KBOS,2026-12-22,between,41.0,42.0,0.0,0.01,0.99,1.0,max,43.0,0,1.96,real_measured,0.1511,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTBOS,KXHIGHTBOS-26DEC22-B39.5,Boston Maximum Daily Temperature,KBOS,2026-12-22,between,39.0,40.0,0.0,0.01,0.99,1.0,max,43.0,0,1.96,real_measured,0.0424,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTMIA,KXLOWTMIA-26DEC23-T75,Lowest temperature in Miami,KMIA,2026-12-23,greater,75.0,,0.39,0.5,0.5,0.61,min,74.0,1,1.97,real_measured,0.3057,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTMIA,KXLOWTMIA-26DEC23-T68,Lowest temperature in Miami,KMIA,2026-12-23,less,,68.0,0.0,0.01,0.99,1.0,min,74.0,1,1.97,real_measured,0.0011,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTMIA,KXLOWTMIA-26DEC23-B74.5,Lowest temperature in Miami,KMIA,2026-12-23,between,74.0,75.0,0.45,0.53,0.47,0.55,min,74.0,1,1.97,real_measured,0.1943,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTMIA,KXLOWTMIA-26DEC23-B72.5,Lowest temperature in Miami,KMIA,2026-12-23,between,72.0,73.0,0.08,0.14,0.86,0.92,min,74.0,1,1.97,real_measured,0.1509,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTMIA,KXLOWTMIA-26DEC23-B70.5,Lowest temperature in Miami,KMIA,2026-12-23,between,70.0,71.0,0.0,0.01,0.99,1.0,min,74.0,1,1.97,real_measured,0.0426,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTMIA,KXLOWTMIA-26DEC23-B68.5,Lowest temperature in Miami,KMIA,2026-12-23,between,68.0,69.0,0.0,0.01,0.99,1.0,min,74.0,1,1.97,real_measured,0.0044,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTMIA,KXLOWTMIA-26DEC22-T72,Lowest temperature in Miami,KMIA,2026-12-22,greater,72.0,,0.0,0.01,0.99,1.0,min,,0,,,,no_forecast_data,2026-12-22T22:01:58.021399+00:00
+KXLOWTMIA,KXLOWTMIA-26DEC22-T65,Lowest temperature in Miami,KMIA,2026-12-22,less,,65.0,0.0,0.01,0.99,1.0,min,,0,,,,no_forecast_data,2026-12-22T22:01:58.021399+00:00
+KXLOWTMIA,KXLOWTMIA-26DEC22-B71.5,Lowest temperature in Miami,KMIA,2026-12-22,between,71.0,72.0,0.95,1.0,0.0,0.05,min,,0,,,,no_forecast_data,2026-12-22T22:01:58.021399+00:00
+KXLOWTMIA,KXLOWTMIA-26DEC22-B69.5,Lowest temperature in Miami,KMIA,2026-12-22,between,69.0,70.0,0.02,0.03,0.97,0.98,min,,0,,,,no_forecast_data,2026-12-22T22:01:58.021399+00:00
+KXLOWTMIA,KXLOWTMIA-26DEC22-B67.5,Lowest temperature in Miami,KMIA,2026-12-22,between,67.0,68.0,0.0,0.01,0.99,1.0,min,,0,,,,no_forecast_data,2026-12-22T22:01:58.021399+00:00
+KXLOWTMIA,KXLOWTMIA-26DEC22-B65.5,Lowest temperature in Miami,KMIA,2026-12-22,between,65.0,66.0,0.0,0.01,0.99,1.0,min,,0,,,,no_forecast_data,2026-12-22T22:01:58.021399+00:00
+KXHIGHTNOLA,KXHIGHTNOLA-26DEC23-T76,New Orleans Max temp Daily,KMSY,2026-12-23,greater,76.0,,0.23,0.24,0.76,0.77,max,74.0,1,1.97,real_measured,0.1547,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTNOLA,KXHIGHTNOLA-26DEC23-T69,New Orleans Max temp Daily,KMSY,2026-12-23,less,,69.0,0.01,0.02,0.98,0.99,max,74.0,1,1.97,real_measured,0.0055,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTNOLA,KXHIGHTNOLA-26DEC23-B75.5,New Orleans Max temp Daily,KMSY,2026-12-23,between,75.0,76.0,0.33,0.34,0.66,0.67,max,74.0,1,1.97,real_measured,0.1509,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTNOLA,KXHIGHTNOLA-26DEC23-B73.5,New Orleans Max temp Daily,KMSY,2026-12-23,between,73.0,74.0,0.3,0.36,0.64,0.7,max,74.0,1,1.97,real_measured,0.1943,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTNOLA,KXHIGHTNOLA-26DEC23-B71.5,New Orleans Max temp Daily,KMSY,2026-12-23,between,71.0,72.0,0.08,0.1,0.9,0.92,max,74.0,1,1.97,real_measured,0.091,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTNOLA,KXHIGHTNOLA-26DEC23-B69.5,New Orleans Max temp Daily,KMSY,2026-12-23,between,69.0,70.0,0.01,0.02,0.98,0.99,max,74.0,1,1.97,real_measured,0.0155,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTNOLA,KXHIGHTNOLA-26DEC22-T77,New Orleans Max temp Daily,KMSY,2026-12-22,greater,77.0,,0.0,0.01,0.99,1.0,max,73.0,0,1.96,real_measured,0.0207,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTNOLA,KXHIGHTNOLA-26DEC22-T70,New Orleans Max temp Daily,KMSY,2026-12-22,less,,70.0,0.0,0.01,0.99,1.0,max,73.0,0,1.96,real_measured,0.0631,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTNOLA,KXHIGHTNOLA-26DEC22-B76.5,New Orleans Max temp Daily,KMSY,2026-12-22,between,76.0,77.0,0.0,0.01,0.99,1.0,max,73.0,0,1.96,real_measured,0.0424,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTNOLA,KXHIGHTNOLA-26DEC22-B74.5,New Orleans Max temp Daily,KMSY,2026-12-22,between,74.0,75.0,0.0,0.02,0.98,1.0,max,73.0,0,1.96,real_measured,0.1511,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTNOLA,KXHIGHTNOLA-26DEC22-B72.5,New Orleans Max temp Daily,KMSY,2026-12-22,between,72.0,73.0,0.0,0.01,0.99,1.0,max,73.0,0,1.96,real_measured,0.1949,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTNOLA,KXHIGHTNOLA-26DEC22-B70.5,New Orleans Max temp Daily,KMSY,2026-12-22,between,70.0,71.0,0.97,0.99,0.01,0.03,max,73.0,0,1.96,real_measured,0.0909,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTDAL,KXLOWTDAL-26DEC23-T36,Lowest temperature Dallas,KDFW,2026-12-23,greater,36.0,,0.02,0.1,0.9,0.98,min,41.0,1,1.97,real_measured,0.9945,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTDAL,KXLOWTDAL-26DEC23-T29,Lowest temperature Dallas,KDFW,2026-12-23,less,,29.0,0.0,0.01,0.99,1.0,min,41.0,1,1.97,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTDAL,KXLOWTDAL-26DEC23-B35.5,Lowest temperature Dallas,KDFW,2026-12-23,between,35.0,36.0,0.2,0.36,0.64,0.8,min,41.0,1,1.97,real_measured,0.0044,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTDAL,KXLOWTDAL-26DEC23-B33.5,Lowest temperature Dallas,KDFW,2026-12-23,between,33.0,34.0,0.38,0.54,0.46,0.62,min,41.0,1,1.97,real_measured,0.0002,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTDAL,KXLOWTDAL-26DEC23-B31.5,Lowest temperature Dallas,KDFW,2026-12-23,between,31.0,32.0,0.13,0.27,0.73,0.87,min,41.0,1,1.97,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTDAL,KXLOWTDAL-26DEC23-B29.5,Lowest temperature Dallas,KDFW,2026-12-23,between,29.0,30.0,0.05,0.08,0.92,0.95,min,41.0,1,1.97,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTDAL,KXLOWTDAL-26DEC22-T60,Lowest temperature Dallas,KDFW,2026-12-22,greater,60.0,,0.39,0.43,0.57,0.61,min,63.0,0,1.96,real_measured,0.9369,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTDAL,KXLOWTDAL-26DEC22-T53,Lowest temperature Dallas,KDFW,2026-12-22,less,,53.0,0.0,0.01,0.99,1.0,min,63.0,0,1.96,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTDAL,KXLOWTDAL-26DEC22-B59.5,Lowest temperature Dallas,KDFW,2026-12-22,between,59.0,60.0,0.33,0.34,0.66,0.67,min,63.0,0,1.96,real_measured,0.0424,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTDAL,KXLOWTDAL-26DEC22-B57.5,Lowest temperature Dallas,KDFW,2026-12-22,between,57.0,58.0,0.25,0.27,0.73,0.75,min,63.0,0,1.96,real_measured,0.0043,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTDAL,KXLOWTDAL-26DEC22-B55.5,Lowest temperature Dallas,KDFW,2026-12-22,between,55.0,56.0,0.0,0.02,0.98,1.0,min,63.0,0,1.96,real_measured,0.0002,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTDAL,KXLOWTDAL-26DEC22-B53.5,Lowest temperature Dallas,KDFW,2026-12-22,between,53.0,54.0,0.0,0.01,0.99,1.0,min,63.0,0,1.96,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTPHX,KXHIGHTPHX-26DEC23-T61,Phoenix High Temperature Daily,KPHX,2026-12-23,greater,61.0,,0.0,0.01,0.99,1.0,max,56.0,1,1.97,real_measured,0.0055,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTPHX,KXHIGHTPHX-26DEC23-T54,Phoenix High Temperature Daily,KPHX,2026-12-23,less,,54.0,0.47,0.48,0.52,0.53,max,56.0,1,1.97,real_measured,0.1547,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTPHX,KXHIGHTPHX-26DEC23-B60.5,Phoenix High Temperature Daily,KPHX,2026-12-23,between,60.0,61.0,0.0,0.01,0.99,1.0,max,56.0,1,1.97,real_measured,0.0155,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTPHX,KXHIGHTPHX-26DEC23-B58.5,Phoenix High Temperature Daily,KPHX,2026-12-23,between,58.0,59.0,0.0,0.01,0.99,1.0,max,56.0,1,1.97,real_measured,0.091,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTPHX,KXHIGHTPHX-26DEC23-B56.5,Phoenix High Temperature Daily,KPHX,2026-12-23,between,56.0,57.0,0.04,0.05,0.95,0.96,max,56.0,1,1.97,real_measured,0.1943,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTPHX,KXHIGHTPHX-26DEC23-B54.5,Phoenix High Temperature Daily,KPHX,2026-12-23,between,54.0,55.0,0.51,0.53,0.47,0.49,max,56.0,1,1.97,real_measured,0.1509,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTPHX,KXHIGHTPHX-26DEC22-T67,Phoenix High Temperature Daily,KPHX,2026-12-22,greater,67.0,,0.0,0.01,0.99,1.0,max,62.0,0,1.96,real_measured,0.0054,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTPHX,KXHIGHTPHX-26DEC22-T60,Phoenix High Temperature Daily,KPHX,2026-12-22,less,,60.0,0.0,0.01,0.99,1.0,max,62.0,0,1.96,real_measured,0.154,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTPHX,KXHIGHTPHX-26DEC22-B66.5,Phoenix High Temperature Daily,KPHX,2026-12-22,between,66.0,67.0,0.0,0.01,0.99,1.0,max,62.0,0,1.96,real_measured,0.0153,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTPHX,KXHIGHTPHX-26DEC22-B64.5,Phoenix High Temperature Daily,KPHX,2026-12-22,between,64.0,65.0,0.0,0.02,0.98,1.0,max,62.0,0,1.96,real_measured,0.0909,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTPHX,KXHIGHTPHX-26DEC22-B62.5,Phoenix High Temperature Daily,KPHX,2026-12-22,between,62.0,63.0,0.97,0.99,0.01,0.03,max,62.0,0,1.96,real_measured,0.1949,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTPHX,KXHIGHTPHX-26DEC22-B60.5,Phoenix High Temperature Daily,KPHX,2026-12-22,between,60.0,61.0,0.0,0.01,0.99,1.0,max,62.0,0,1.96,real_measured,0.1511,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTMIN,KXHIGHTMIN-26DEC23-T38,Minneapolis Daily High Temperature,KMSP,2026-12-23,greater,38.0,,0.0,0.01,0.99,1.0,max,26.0,1,1.97,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTMIN,KXHIGHTMIN-26DEC23-T31,Minneapolis Daily High Temperature,KMSP,2026-12-23,less,,31.0,0.01,0.02,0.98,0.99,max,26.0,1,1.97,real_measured,0.9945,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTMIN,KXHIGHTMIN-26DEC23-B37.5,Minneapolis Daily High Temperature,KMSP,2026-12-23,between,37.0,38.0,0.0,0.01,0.99,1.0,max,26.0,1,1.97,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTMIN,KXHIGHTMIN-26DEC23-B35.5,Minneapolis Daily High Temperature,KMSP,2026-12-23,between,35.0,36.0,0.08,0.13,0.87,0.92,max,26.0,1,1.97,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTMIN,KXHIGHTMIN-26DEC23-B33.5,Minneapolis Daily High Temperature,KMSP,2026-12-23,between,33.0,34.0,0.59,0.61,0.39,0.41,max,26.0,1,1.97,real_measured,0.0002,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTMIN,KXHIGHTMIN-26DEC23-B31.5,Minneapolis Daily High Temperature,KMSP,2026-12-23,between,31.0,32.0,0.27,0.29,0.71,0.73,max,26.0,1,1.97,real_measured,0.0044,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTMIN,KXHIGHTMIN-26DEC22-T48,Minneapolis Daily High Temperature,KMSP,2026-12-22,greater,48.0,,0.0,0.01,0.99,1.0,max,42.0,0,1.96,real_measured,0.0011,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTMIN,KXHIGHTMIN-26DEC22-T41,Minneapolis Daily High Temperature,KMSP,2026-12-22,less,,41.0,0.0,0.01,0.99,1.0,max,42.0,0,1.96,real_measured,0.3051,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTMIN,KXHIGHTMIN-26DEC22-B47.5,Minneapolis Daily High Temperature,KMSP,2026-12-22,between,47.0,48.0,0.0,0.01,0.99,1.0,max,42.0,0,1.96,real_measured,0.0043,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTMIN,KXHIGHTMIN-26DEC22-B45.5,Minneapolis Daily High Temperature,KMSP,2026-12-22,between,45.0,46.0,0.0,0.01,0.99,1.0,max,42.0,0,1.96,real_measured,0.0424,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTMIN,KXHIGHTMIN-26DEC22-B43.5,Minneapolis Daily High Temperature,KMSP,2026-12-22,between,43.0,44.0,0.0,0.01,0.99,1.0,max,42.0,0,1.96,real_measured,0.1511,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTMIN,KXHIGHTMIN-26DEC22-B41.5,Minneapolis Daily High Temperature,KMSP,2026-12-22,between,41.0,42.0,0.97,1.0,0.0,0.03,max,42.0,0,1.96,real_measured,0.1949,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTSDF,KXLOWTSDF-26DEC23-T52,Lowest Temperature SDF,KSDF,2026-12-23,greater,52.0,,0.02,0.03,0.97,0.98,min,51.0,1,1.97,real_measured,0.3057,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTSDF,KXLOWTSDF-26DEC23-T45,Lowest Temperature SDF,KSDF,2026-12-23,less,,45.0,0.02,0.11,0.89,0.98,min,51.0,1,1.97,real_measured,0.0011,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTSDF,KXLOWTSDF-26DEC23-B51.5,Lowest Temperature SDF,KSDF,2026-12-23,between,51.0,52.0,0.04,0.11,0.89,0.96,min,51.0,1,1.97,real_measured,0.1943,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTSDF,KXLOWTSDF-26DEC23-B49.5,Lowest Temperature SDF,KSDF,2026-12-23,between,49.0,50.0,0.39,0.4,0.6,0.61,min,51.0,1,1.97,real_measured,0.1509,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTSDF,KXLOWTSDF-26DEC23-B47.5,Lowest Temperature SDF,KSDF,2026-12-23,between,47.0,48.0,0.37,0.49,0.51,0.63,min,51.0,1,1.97,real_measured,0.0426,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTSDF,KXLOWTSDF-26DEC23-B45.5,Lowest Temperature SDF,KSDF,2026-12-23,between,45.0,46.0,0.08,0.11,0.89,0.92,min,51.0,1,1.97,real_measured,0.0044,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTSDF,KXLOWTSDF-26DEC22-T42,Lowest Temperature SDF,KSDF,2026-12-22,greater,42.0,,0.0,0.01,0.99,1.0,min,41.0,0,1.96,real_measured,0.3051,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTSDF,KXLOWTSDF-26DEC22-T35,Lowest Temperature SDF,KSDF,2026-12-22,less,,35.0,0.0,0.01,0.99,1.0,min,41.0,0,1.96,real_measured,0.0011,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTSDF,KXLOWTSDF-26DEC22-B41.5,Lowest Temperature SDF,KSDF,2026-12-22,between,41.0,42.0,0.99,1.0,0.0,0.01,min,41.0,0,1.96,real_measured,0.1949,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTSDF,KXLOWTSDF-26DEC22-B39.5,Lowest Temperature SDF,KSDF,2026-12-22,between,39.0,40.0,0.0,0.01,0.99,1.0,min,41.0,0,1.96,real_measured,0.1511,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTSDF,KXLOWTSDF-26DEC22-B37.5,Lowest Temperature SDF,KSDF,2026-12-22,between,37.0,38.0,0.0,0.01,0.99,1.0,min,41.0,0,1.96,real_measured,0.0424,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTSDF,KXLOWTSDF-26DEC22-B35.5,Lowest Temperature SDF,KSDF,2026-12-22,between,35.0,36.0,0.0,0.01,0.99,1.0,min,41.0,0,1.96,real_measured,0.0043,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTDC,KXHIGHTDC-26DEC23-T70,Washington DC Daily Max Temp,KDCA,2026-12-23,greater,70.0,,0.0,0.01,0.99,1.0,max,66.0,1,1.97,real_measured,0.021,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTDC,KXHIGHTDC-26DEC23-T63,Washington DC Daily Max Temp,KDCA,2026-12-23,less,,63.0,0.05,0.09,0.91,0.95,max,66.0,1,1.97,real_measured,0.0637,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTDC,KXHIGHTDC-26DEC23-B69.5,Washington DC Daily Max Temp,KDCA,2026-12-23,between,69.0,70.0,0.06,0.11,0.89,0.94,max,66.0,1,1.97,real_measured,0.0426,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTDC,KXHIGHTDC-26DEC23-B67.5,Washington DC Daily Max Temp,KDCA,2026-12-23,between,67.0,68.0,0.26,0.29,0.71,0.74,max,66.0,1,1.97,real_measured,0.1509,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTDC,KXHIGHTDC-26DEC23-B65.5,Washington DC Daily Max Temp,KDCA,2026-12-23,between,65.0,66.0,0.33,0.41,0.59,0.67,max,66.0,1,1.97,real_measured,0.1943,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTDC,KXHIGHTDC-26DEC23-B63.5,Washington DC Daily Max Temp,KDCA,2026-12-23,between,63.0,64.0,0.21,0.28,0.72,0.79,max,66.0,1,1.97,real_measured,0.091,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTDC,KXHIGHTDC-26DEC22-T59,Washington DC Daily Max Temp,KDCA,2026-12-22,greater,59.0,,0.0,0.01,0.99,1.0,max,55.0,0,1.96,real_measured,0.0207,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTDC,KXHIGHTDC-26DEC22-T52,Washington DC Daily Max Temp,KDCA,2026-12-22,less,,52.0,0.0,0.01,0.99,1.0,max,55.0,0,1.96,real_measured,0.0631,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTDC,KXHIGHTDC-26DEC22-B58.5,Washington DC Daily Max Temp,KDCA,2026-12-22,between,58.0,59.0,0.0,0.01,0.99,1.0,max,55.0,0,1.96,real_measured,0.0424,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTDC,KXHIGHTDC-26DEC22-B56.5,Washington DC Daily Max Temp,KDCA,2026-12-22,between,56.0,57.0,0.0,0.01,0.99,1.0,max,55.0,0,1.96,real_measured,0.1511,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTDC,KXHIGHTDC-26DEC22-B54.5,Washington DC Daily Max Temp,KDCA,2026-12-22,between,54.0,55.0,0.99,1.0,0.0,0.01,max,55.0,0,1.96,real_measured,0.1949,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTDC,KXHIGHTDC-26DEC22-B52.5,Washington DC Daily Max Temp,KDCA,2026-12-22,between,52.0,53.0,0.0,0.01,0.99,1.0,max,55.0,0,1.96,real_measured,0.0909,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTLV,KXLOWTLV-26DEC23-T35,Las Vegas Daily Low Temperature,KLAS,2026-12-23,greater,35.0,,0.14,0.23,0.77,0.86,min,34.0,1,1.97,real_measured,0.3057,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTLV,KXLOWTLV-26DEC23-T28,Las Vegas Daily Low Temperature,KLAS,2026-12-23,less,,28.0,0.0,0.02,0.98,1.0,min,34.0,1,1.97,real_measured,0.0011,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTLV,KXLOWTLV-26DEC23-B34.5,Las Vegas Daily Low Temperature,KLAS,2026-12-23,between,34.0,35.0,0.47,0.55,0.45,0.53,min,34.0,1,1.97,real_measured,0.1943,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTLV,KXLOWTLV-26DEC23-B32.5,Las Vegas Daily Low Temperature,KLAS,2026-12-23,between,32.0,33.0,0.3,0.39,0.61,0.7,min,34.0,1,1.97,real_measured,0.1509,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTLV,KXLOWTLV-26DEC23-B30.5,Las Vegas Daily Low Temperature,KLAS,2026-12-23,between,30.0,31.0,0.03,0.1,0.9,0.97,min,34.0,1,1.97,real_measured,0.0426,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTLV,KXLOWTLV-26DEC23-B28.5,Las Vegas Daily Low Temperature,KLAS,2026-12-23,between,28.0,29.0,0.0,0.02,0.98,1.0,min,34.0,1,1.97,real_measured,0.0044,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTLV,KXLOWTLV-26DEC22-T40,Las Vegas Daily Low Temperature,KLAS,2026-12-22,greater,40.0,,0.06,0.12,0.88,0.94,min,40.0,0,1.96,real_measured,0.5,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTLV,KXLOWTLV-26DEC22-T33,Las Vegas Daily Low Temperature,KLAS,2026-12-22,less,,33.0,0.0,0.01,0.99,1.0,min,40.0,0,1.96,real_measured,0.0002,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTLV,KXLOWTLV-26DEC22-B39.5,Las Vegas Daily Low Temperature,KLAS,2026-12-22,between,39.0,40.0,0.41,0.49,0.51,0.59,min,40.0,0,1.96,real_measured,0.1949,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTLV,KXLOWTLV-26DEC22-B37.5,Las Vegas Daily Low Temperature,KLAS,2026-12-22,between,37.0,38.0,0.31,0.4,0.6,0.69,min,40.0,0,1.96,real_measured,0.0909,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTLV,KXLOWTLV-26DEC22-B35.5,Las Vegas Daily Low Temperature,KLAS,2026-12-22,between,35.0,36.0,0.03,0.08,0.92,0.97,min,40.0,0,1.96,real_measured,0.0153,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTLV,KXLOWTLV-26DEC22-B33.5,Las Vegas Daily Low Temperature,KLAS,2026-12-22,between,33.0,34.0,0.0,0.02,0.98,1.0,min,40.0,0,1.96,real_measured,0.0009,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTHOU,KXLOWTHOU-26DEC23-T44,Low Temperature Houston,KHOU,2026-12-23,greater,44.0,,0.11,0.25,0.75,0.89,min,58.0,1,1.97,real_measured,1.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTHOU,KXLOWTHOU-26DEC23-T37,Low Temperature Houston,KHOU,2026-12-23,less,,37.0,0.0,0.02,0.98,1.0,min,58.0,1,1.97,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTHOU,KXLOWTHOU-26DEC23-B43.5,Low Temperature Houston,KHOU,2026-12-23,between,43.0,44.0,0.3,0.41,0.59,0.7,min,58.0,1,1.97,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTHOU,KXLOWTHOU-26DEC23-B41.5,Low Temperature Houston,KHOU,2026-12-23,between,41.0,42.0,0.29,0.49,0.51,0.71,min,58.0,1,1.97,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTHOU,KXLOWTHOU-26DEC23-B39.5,Low Temperature Houston,KHOU,2026-12-23,between,39.0,40.0,0.03,0.11,0.89,0.97,min,58.0,1,1.97,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTHOU,KXLOWTHOU-26DEC23-B37.5,Low Temperature Houston,KHOU,2026-12-23,between,37.0,38.0,0.0,0.02,0.98,1.0,min,58.0,1,1.97,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTHOU,KXLOWTHOU-26DEC22-T64,Low Temperature Houston,KHOU,2026-12-22,greater,64.0,,0.0,0.01,0.99,1.0,min,62.0,0,1.96,real_measured,0.154,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTHOU,KXLOWTHOU-26DEC22-T57,Low Temperature Houston,KHOU,2026-12-22,less,,57.0,0.0,0.01,0.99,1.0,min,62.0,0,1.96,real_measured,0.0054,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTHOU,KXLOWTHOU-26DEC22-B63.5,Low Temperature Houston,KHOU,2026-12-22,between,63.0,64.0,0.97,1.0,0.0,0.03,min,62.0,0,1.96,real_measured,0.1511,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTHOU,KXLOWTHOU-26DEC22-B61.5,Low Temperature Houston,KHOU,2026-12-22,between,61.0,62.0,0.01,0.05,0.95,0.99,min,62.0,0,1.96,real_measured,0.1949,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTHOU,KXLOWTHOU-26DEC22-B59.5,Low Temperature Houston,KHOU,2026-12-22,between,59.0,60.0,0.0,0.01,0.99,1.0,min,62.0,0,1.96,real_measured,0.0909,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTHOU,KXLOWTHOU-26DEC22-B57.5,Low Temperature Houston,KHOU,2026-12-22,between,57.0,58.0,0.0,0.01,0.99,1.0,min,62.0,0,1.96,real_measured,0.0153,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTOKC,KXHIGHTOKC-26DEC23-T55,Oklahoma City Maximum High Temperature,KOKC,2026-12-23,greater,55.0,,0.0,0.01,0.99,1.0,max,37.0,1,1.97,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTOKC,KXHIGHTOKC-26DEC23-T48,Oklahoma City Maximum High Temperature,KOKC,2026-12-23,less,,48.0,0.65,0.66,0.34,0.35,max,37.0,1,1.97,real_measured,1.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTOKC,KXHIGHTOKC-26DEC23-B54.5,Oklahoma City Maximum High Temperature,KOKC,2026-12-23,between,54.0,55.0,0.0,0.01,0.99,1.0,max,37.0,1,1.97,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTOKC,KXHIGHTOKC-26DEC23-B52.5,Oklahoma City Maximum High Temperature,KOKC,2026-12-23,between,52.0,53.0,0.01,0.02,0.98,0.99,max,37.0,1,1.97,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTOKC,KXHIGHTOKC-26DEC23-B50.5,Oklahoma City Maximum High Temperature,KOKC,2026-12-23,between,50.0,51.0,0.05,0.09,0.91,0.95,max,37.0,1,1.97,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTOKC,KXHIGHTOKC-26DEC23-B48.5,Oklahoma City Maximum High Temperature,KOKC,2026-12-23,between,48.0,49.0,0.23,0.24,0.76,0.77,max,37.0,1,1.97,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTOKC,KXHIGHTOKC-26DEC22-T71,Oklahoma City Maximum High Temperature,KOKC,2026-12-22,greater,71.0,,0.0,0.01,0.99,1.0,max,66.0,0,1.96,real_measured,0.0054,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTOKC,KXHIGHTOKC-26DEC22-T64,Oklahoma City Maximum High Temperature,KOKC,2026-12-22,less,,64.0,0.0,0.01,0.99,1.0,max,66.0,0,1.96,real_measured,0.154,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTOKC,KXHIGHTOKC-26DEC22-B70.5,Oklahoma City Maximum High Temperature,KOKC,2026-12-22,between,70.0,71.0,0.0,0.01,0.99,1.0,max,66.0,0,1.96,real_measured,0.0153,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTOKC,KXHIGHTOKC-26DEC22-B68.5,Oklahoma City Maximum High Temperature,KOKC,2026-12-22,between,68.0,69.0,0.0,0.01,0.99,1.0,max,66.0,0,1.96,real_measured,0.0909,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTOKC,KXHIGHTOKC-26DEC22-B66.5,Oklahoma City Maximum High Temperature,KOKC,2026-12-22,between,66.0,67.0,0.0,0.01,0.99,1.0,max,66.0,0,1.96,real_measured,0.1949,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTOKC,KXHIGHTOKC-26DEC22-B64.5,Oklahoma City Maximum High Temperature,KOKC,2026-12-22,between,64.0,65.0,0.95,1.0,0.0,0.05,max,66.0,0,1.96,real_measured,0.1511,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTNOLA,KXLOWTNOLA-26DEC23-T50,NOLA Low Temperature,KMSY,2026-12-23,greater,50.0,,0.3,0.64,0.36,0.7,min,66.0,1,1.97,real_measured,1.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTNOLA,KXLOWTNOLA-26DEC23-T43,NOLA Low Temperature,KMSY,2026-12-23,less,,43.0,0.0,0.01,0.99,1.0,min,66.0,1,1.97,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTNOLA,KXLOWTNOLA-26DEC23-B49.5,NOLA Low Temperature,KMSY,2026-12-23,between,49.0,50.0,0.19,0.23,0.77,0.81,min,66.0,1,1.97,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTNOLA,KXLOWTNOLA-26DEC23-B47.5,NOLA Low Temperature,KMSY,2026-12-23,between,47.0,48.0,0.18,0.22,0.78,0.82,min,66.0,1,1.97,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTNOLA,KXLOWTNOLA-26DEC23-B45.5,NOLA Low Temperature,KMSY,2026-12-23,between,45.0,46.0,0.07,0.13,0.87,0.93,min,66.0,1,1.97,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTNOLA,KXLOWTNOLA-26DEC23-B43.5,NOLA Low Temperature,KMSY,2026-12-23,between,43.0,44.0,0.0,0.03,0.97,1.0,min,66.0,1,1.97,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTNOLA,KXLOWTNOLA-26DEC22-T59,NOLA Low Temperature,KMSY,2026-12-22,greater,59.0,,0.0,0.01,0.99,1.0,min,59.0,0,1.96,real_measured,0.5,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTNOLA,KXLOWTNOLA-26DEC22-T52,NOLA Low Temperature,KMSY,2026-12-22,less,,52.0,0.0,0.01,0.99,1.0,min,59.0,0,1.96,real_measured,0.0002,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTNOLA,KXLOWTNOLA-26DEC22-B58.5,NOLA Low Temperature,KMSY,2026-12-22,between,58.0,59.0,0.99,1.0,0.0,0.01,min,59.0,0,1.96,real_measured,0.1949,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTNOLA,KXLOWTNOLA-26DEC22-B56.5,NOLA Low Temperature,KMSY,2026-12-22,between,56.0,57.0,0.0,0.01,0.99,1.0,min,59.0,0,1.96,real_measured,0.0909,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTNOLA,KXLOWTNOLA-26DEC22-B54.5,NOLA Low Temperature,KMSY,2026-12-22,between,54.0,55.0,0.0,0.01,0.99,1.0,min,59.0,0,1.96,real_measured,0.0153,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTNOLA,KXLOWTNOLA-26DEC22-B52.5,NOLA Low Temperature,KMSY,2026-12-22,between,52.0,53.0,0.0,0.01,0.99,1.0,min,59.0,0,1.96,real_measured,0.0009,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTSATX,KXLOWTSATX-26DEC23-T43,Lowest Temperature SATX,KSAT,2026-12-23,greater,43.0,,0.02,0.05,0.95,0.98,min,49.0,1,1.97,real_measured,0.9989,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTSATX,KXLOWTSATX-26DEC23-T36,Lowest Temperature SATX,KSAT,2026-12-23,less,,36.0,0.0,0.03,0.97,1.0,min,49.0,1,1.97,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTSATX,KXLOWTSATX-26DEC23-B42.5,Lowest Temperature SATX,KSAT,2026-12-23,between,42.0,43.0,0.21,0.26,0.74,0.79,min,49.0,1,1.97,real_measured,0.001,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTSATX,KXLOWTSATX-26DEC23-B40.5,Lowest Temperature SATX,KSAT,2026-12-23,between,40.0,41.0,0.42,0.46,0.54,0.58,min,49.0,1,1.97,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTSATX,KXLOWTSATX-26DEC23-B38.5,Lowest Temperature SATX,KSAT,2026-12-23,between,38.0,39.0,0.23,0.27,0.73,0.77,min,49.0,1,1.97,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTSATX,KXLOWTSATX-26DEC23-B36.5,Lowest Temperature SATX,KSAT,2026-12-23,between,36.0,37.0,0.02,0.04,0.96,0.98,min,49.0,1,1.97,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTSATX,KXLOWTSATX-26DEC22-T59,Lowest Temperature SATX,KSAT,2026-12-22,greater,59.0,,0.0,0.01,0.99,1.0,min,,0,,,,no_forecast_data,2026-12-22T22:01:58.021399+00:00
+KXLOWTSATX,KXLOWTSATX-26DEC22-T52,Lowest Temperature SATX,KSAT,2026-12-22,less,,52.0,0.0,0.02,0.98,1.0,min,,0,,,,no_forecast_data,2026-12-22T22:01:58.021399+00:00
+KXLOWTSATX,KXLOWTSATX-26DEC22-B58.5,Lowest Temperature SATX,KSAT,2026-12-22,between,58.0,59.0,0.75,0.8,0.2,0.25,min,,0,,,,no_forecast_data,2026-12-22T22:01:58.021399+00:00
+KXLOWTSATX,KXLOWTSATX-26DEC22-B56.5,Lowest Temperature SATX,KSAT,2026-12-22,between,56.0,57.0,0.15,0.23,0.77,0.85,min,,0,,,,no_forecast_data,2026-12-22T22:01:58.021399+00:00
+KXLOWTSATX,KXLOWTSATX-26DEC22-B54.5,Lowest Temperature SATX,KSAT,2026-12-22,between,54.0,55.0,0.0,0.05,0.95,1.0,min,,0,,,,no_forecast_data,2026-12-22T22:01:58.021399+00:00
+KXLOWTSATX,KXLOWTSATX-26DEC22-B52.5,Lowest Temperature SATX,KSAT,2026-12-22,between,52.0,53.0,0.0,0.02,0.98,1.0,min,,0,,,,no_forecast_data,2026-12-22T22:01:58.021399+00:00
+KXLOWTEWR,KXLOWTEWR-26DEC23-T41,"Newark, NJ (EWR) Daily Low Temp",KEWR,2026-12-23,greater,41.0,,0.02,0.1,0.9,0.98,min,38.0,1,1.97,real_measured,0.0637,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTEWR,KXLOWTEWR-26DEC23-T34,"Newark, NJ (EWR) Daily Low Temp",KEWR,2026-12-23,less,,34.0,0.01,0.11,0.89,0.99,min,38.0,1,1.97,real_measured,0.021,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTEWR,KXLOWTEWR-26DEC23-B40.5,"Newark, NJ (EWR) Daily Low Temp",KEWR,2026-12-23,between,40.0,41.0,0.08,0.14,0.86,0.92,min,38.0,1,1.97,real_measured,0.091,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTEWR,KXLOWTEWR-26DEC23-B38.5,"Newark, NJ (EWR) Daily Low Temp",KEWR,2026-12-23,between,38.0,39.0,0.32,0.36,0.64,0.68,min,38.0,1,1.97,real_measured,0.1943,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTEWR,KXLOWTEWR-26DEC23-B36.5,"Newark, NJ (EWR) Daily Low Temp",KEWR,2026-12-23,between,36.0,37.0,0.32,0.4,0.6,0.68,min,38.0,1,1.97,real_measured,0.1509,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTEWR,KXLOWTEWR-26DEC23-B34.5,"Newark, NJ (EWR) Daily Low Temp",KEWR,2026-12-23,between,34.0,35.0,0.09,0.14,0.86,0.91,min,38.0,1,1.97,real_measured,0.0426,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTEWR,KXLOWTEWR-26DEC22-T32,"Newark, NJ (EWR) Daily Low Temp",KEWR,2026-12-22,greater,32.0,,0.99,1.0,0.0,0.01,min,33.0,0,1.96,real_measured,0.6949,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTEWR,KXLOWTEWR-26DEC22-T25,"Newark, NJ (EWR) Daily Low Temp",KEWR,2026-12-22,less,,25.0,0.0,0.01,0.99,1.0,min,33.0,0,1.96,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTEWR,KXLOWTEWR-26DEC22-B31.5,"Newark, NJ (EWR) Daily Low Temp",KEWR,2026-12-22,between,31.0,32.0,0.0,0.01,0.99,1.0,min,33.0,0,1.96,real_measured,0.1511,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTEWR,KXLOWTEWR-26DEC22-B29.5,"Newark, NJ (EWR) Daily Low Temp",KEWR,2026-12-22,between,29.0,30.0,0.0,0.01,0.99,1.0,min,33.0,0,1.96,real_measured,0.0424,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTEWR,KXLOWTEWR-26DEC22-B27.5,"Newark, NJ (EWR) Daily Low Temp",KEWR,2026-12-22,between,27.0,28.0,0.0,0.01,0.99,1.0,min,33.0,0,1.96,real_measured,0.0043,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTEWR,KXLOWTEWR-26DEC22-B25.5,"Newark, NJ (EWR) Daily Low Temp",KEWR,2026-12-22,between,25.0,26.0,0.0,0.01,0.99,1.0,min,33.0,0,1.96,real_measured,0.0002,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHDEN,KXHIGHDEN-26DEC23-T29,Highest temperature in Denver,KDEN,2026-12-23,greater,29.0,,0.0,0.01,0.99,1.0,max,24.0,1,1.97,real_measured,0.0055,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHDEN,KXHIGHDEN-26DEC23-T22,Highest temperature in Denver,KDEN,2026-12-23,less,,22.0,0.18,0.19,0.81,0.82,max,24.0,1,1.97,real_measured,0.1547,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHDEN,KXHIGHDEN-26DEC23-B28.5,Highest temperature in Denver,KDEN,2026-12-23,between,28.0,29.0,0.0,0.01,0.99,1.0,max,24.0,1,1.97,real_measured,0.0155,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHDEN,KXHIGHDEN-26DEC23-B26.5,Highest temperature in Denver,KDEN,2026-12-23,between,26.0,27.0,0.04,0.05,0.95,0.96,max,24.0,1,1.97,real_measured,0.091,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHDEN,KXHIGHDEN-26DEC23-B24.5,Highest temperature in Denver,KDEN,2026-12-23,between,24.0,25.0,0.32,0.34,0.66,0.68,max,24.0,1,1.97,real_measured,0.1943,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHDEN,KXHIGHDEN-26DEC23-B22.5,Highest temperature in Denver,KDEN,2026-12-23,between,22.0,23.0,0.43,0.44,0.56,0.57,max,24.0,1,1.97,real_measured,0.1509,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHDEN,KXHIGHDEN-26DEC22-T39,Highest temperature in Denver,KDEN,2026-12-22,greater,39.0,,0.0,0.01,0.99,1.0,max,31.0,0,1.96,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHDEN,KXHIGHDEN-26DEC22-T32,Highest temperature in Denver,KDEN,2026-12-22,less,,32.0,0.97,0.99,0.01,0.03,max,31.0,0,1.96,real_measured,0.6949,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHDEN,KXHIGHDEN-26DEC22-B38.5,Highest temperature in Denver,KDEN,2026-12-22,between,38.0,39.0,0.0,0.01,0.99,1.0,max,31.0,0,1.96,real_measured,0.0002,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHDEN,KXHIGHDEN-26DEC22-B36.5,Highest temperature in Denver,KDEN,2026-12-22,between,36.0,37.0,0.0,0.01,0.99,1.0,max,31.0,0,1.96,real_measured,0.0043,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHDEN,KXHIGHDEN-26DEC22-B34.5,Highest temperature in Denver,KDEN,2026-12-22,between,34.0,35.0,0.0,0.01,0.99,1.0,max,31.0,0,1.96,real_measured,0.0424,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHDEN,KXHIGHDEN-26DEC22-B32.5,Highest temperature in Denver,KDEN,2026-12-22,between,32.0,33.0,0.0,0.01,0.99,1.0,max,31.0,0,1.96,real_measured,0.1511,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHMIA,KXHIGHMIA-26DEC23-T86,Highest temperature in Miami,KMIA,2026-12-23,greater,86.0,,0.0,0.01,0.99,1.0,max,83.0,1,1.97,real_measured,0.0637,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHMIA,KXHIGHMIA-26DEC23-T79,Highest temperature in Miami,KMIA,2026-12-23,less,,79.0,0.0,0.01,0.99,1.0,max,83.0,1,1.97,real_measured,0.021,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHMIA,KXHIGHMIA-26DEC23-B85.5,Highest temperature in Miami,KMIA,2026-12-23,between,85.0,86.0,0.01,0.02,0.98,0.99,max,83.0,1,1.97,real_measured,0.091,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHMIA,KXHIGHMIA-26DEC23-B83.5,Highest temperature in Miami,KMIA,2026-12-23,between,83.0,84.0,0.7,0.72,0.28,0.3,max,83.0,1,1.97,real_measured,0.1943,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHMIA,KXHIGHMIA-26DEC23-B81.5,Highest temperature in Miami,KMIA,2026-12-23,between,81.0,82.0,0.2,0.23,0.77,0.8,max,83.0,1,1.97,real_measured,0.1509,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHMIA,KXHIGHMIA-26DEC23-B79.5,Highest temperature in Miami,KMIA,2026-12-23,between,79.0,80.0,0.01,0.02,0.98,0.99,max,83.0,1,1.97,real_measured,0.0426,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHMIA,KXHIGHMIA-26DEC22-T83,Highest temperature in Miami,KMIA,2026-12-22,greater,83.0,,0.0,0.01,0.99,1.0,max,79.0,0,1.96,real_measured,0.0207,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHMIA,KXHIGHMIA-26DEC22-T76,Highest temperature in Miami,KMIA,2026-12-22,less,,76.0,0.0,0.01,0.99,1.0,max,79.0,0,1.96,real_measured,0.0631,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHMIA,KXHIGHMIA-26DEC22-B82.5,Highest temperature in Miami,KMIA,2026-12-22,between,82.0,83.0,0.0,0.01,0.99,1.0,max,79.0,0,1.96,real_measured,0.0424,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHMIA,KXHIGHMIA-26DEC22-B80.5,Highest temperature in Miami,KMIA,2026-12-22,between,80.0,81.0,0.99,1.0,0.0,0.01,max,79.0,0,1.96,real_measured,0.1511,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHMIA,KXHIGHMIA-26DEC22-B78.5,Highest temperature in Miami,KMIA,2026-12-22,between,78.0,79.0,0.0,0.01,0.99,1.0,max,79.0,0,1.96,real_measured,0.1949,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHMIA,KXHIGHMIA-26DEC22-B76.5,Highest temperature in Miami,KMIA,2026-12-22,between,76.0,77.0,0.0,0.01,0.99,1.0,max,79.0,0,1.96,real_measured,0.0909,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHLAX,KXHIGHLAX-26DEC23-T69,Highest temperature in Los Angeles,KLAX,2026-12-23,greater,69.0,,0.0,0.01,0.99,1.0,max,63.0,1,1.97,real_measured,0.0011,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHLAX,KXHIGHLAX-26DEC23-T62,Highest temperature in Los Angeles,KLAX,2026-12-23,less,,62.0,0.03,0.04,0.96,0.97,max,63.0,1,1.97,real_measured,0.3057,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHLAX,KXHIGHLAX-26DEC23-B68.5,Highest temperature in Los Angeles,KLAX,2026-12-23,between,68.0,69.0,0.0,0.01,0.99,1.0,max,63.0,1,1.97,real_measured,0.0044,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHLAX,KXHIGHLAX-26DEC23-B66.5,Highest temperature in Los Angeles,KLAX,2026-12-23,between,66.0,67.0,0.02,0.03,0.97,0.98,max,63.0,1,1.97,real_measured,0.0426,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHLAX,KXHIGHLAX-26DEC23-B64.5,Highest temperature in Los Angeles,KLAX,2026-12-23,between,64.0,65.0,0.31,0.32,0.68,0.69,max,63.0,1,1.97,real_measured,0.1509,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHLAX,KXHIGHLAX-26DEC23-B62.5,Highest temperature in Los Angeles,KLAX,2026-12-23,between,62.0,63.0,0.62,0.64,0.36,0.38,max,63.0,1,1.97,real_measured,0.1943,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHLAX,KXHIGHLAX-26DEC22-T68,Highest temperature in Los Angeles,KLAX,2026-12-22,greater,68.0,,0.0,0.01,0.99,1.0,max,61.0,0,1.96,real_measured,0.0002,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHLAX,KXHIGHLAX-26DEC22-T61,Highest temperature in Los Angeles,KLAX,2026-12-22,less,,61.0,0.0,0.01,0.99,1.0,max,61.0,0,1.96,real_measured,0.5,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHLAX,KXHIGHLAX-26DEC22-B67.5,Highest temperature in Los Angeles,KLAX,2026-12-22,between,67.0,68.0,0.0,0.01,0.99,1.0,max,61.0,0,1.96,real_measured,0.0009,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHLAX,KXHIGHLAX-26DEC22-B65.5,Highest temperature in Los Angeles,KLAX,2026-12-22,between,65.0,66.0,0.0,0.01,0.99,1.0,max,61.0,0,1.96,real_measured,0.0153,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHLAX,KXHIGHLAX-26DEC22-B63.5,Highest temperature in Los Angeles,KLAX,2026-12-22,between,63.0,64.0,0.01,0.02,0.98,0.99,max,61.0,0,1.96,real_measured,0.0909,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHLAX,KXHIGHLAX-26DEC22-B61.5,Highest temperature in Los Angeles,KLAX,2026-12-22,between,61.0,62.0,0.98,0.99,0.01,0.02,max,61.0,0,1.96,real_measured,0.1949,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTDC,KXLOWTDC-26DEC23-T44,Lowest Temperature DC ,KDCA,2026-12-23,greater,44.0,,0.02,0.05,0.95,0.98,min,42.0,1,1.97,real_measured,0.1547,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTDC,KXLOWTDC-26DEC23-T37,Lowest Temperature DC ,KDCA,2026-12-23,less,,37.0,0.0,0.01,0.99,1.0,min,42.0,1,1.97,real_measured,0.0055,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTDC,KXLOWTDC-26DEC23-B43.5,Lowest Temperature DC ,KDCA,2026-12-23,between,43.0,44.0,0.27,0.32,0.68,0.73,min,42.0,1,1.97,real_measured,0.1509,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTDC,KXLOWTDC-26DEC23-B41.5,Lowest Temperature DC ,KDCA,2026-12-23,between,41.0,42.0,0.38,0.46,0.54,0.62,min,42.0,1,1.97,real_measured,0.1943,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTDC,KXLOWTDC-26DEC23-B39.5,Lowest Temperature DC ,KDCA,2026-12-23,between,39.0,40.0,0.17,0.22,0.78,0.83,min,42.0,1,1.97,real_measured,0.091,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTDC,KXLOWTDC-26DEC23-B37.5,Lowest Temperature DC ,KDCA,2026-12-23,between,37.0,38.0,0.0,0.02,0.98,1.0,min,42.0,1,1.97,real_measured,0.0155,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTDC,KXLOWTDC-26DEC22-T35,Lowest Temperature DC ,KDCA,2026-12-22,greater,35.0,,0.0,0.01,0.99,1.0,min,,0,,,,no_forecast_data,2026-12-22T22:01:58.021399+00:00
+KXLOWTDC,KXLOWTDC-26DEC22-T28,Lowest Temperature DC ,KDCA,2026-12-22,less,,28.0,0.0,0.01,0.99,1.0,min,,0,,,,no_forecast_data,2026-12-22T22:01:58.021399+00:00
+KXLOWTDC,KXLOWTDC-26DEC22-B34.5,Lowest Temperature DC ,KDCA,2026-12-22,between,34.0,35.0,0.99,1.0,0.0,0.01,min,,0,,,,no_forecast_data,2026-12-22T22:01:58.021399+00:00
+KXLOWTDC,KXLOWTDC-26DEC22-B32.5,Lowest Temperature DC ,KDCA,2026-12-22,between,32.0,33.0,0.0,0.01,0.99,1.0,min,,0,,,,no_forecast_data,2026-12-22T22:01:58.021399+00:00
+KXLOWTDC,KXLOWTDC-26DEC22-B30.5,Lowest Temperature DC ,KDCA,2026-12-22,between,30.0,31.0,0.0,0.01,0.99,1.0,min,,0,,,,no_forecast_data,2026-12-22T22:01:58.021399+00:00
+KXLOWTDC,KXLOWTDC-26DEC22-B28.5,Lowest Temperature DC ,KDCA,2026-12-22,between,28.0,29.0,0.0,0.01,0.99,1.0,min,,0,,,,no_forecast_data,2026-12-22T22:01:58.021399+00:00
+KXLOWTMIN,KXLOWTMIN-26DEC23-T17,Low temperature Minneapolis,KMSP,2026-12-23,greater,17.0,,0.27,0.36,0.64,0.73,min,24.0,1,1.97,real_measured,0.9998,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTMIN,KXLOWTMIN-26DEC23-T10,Low temperature Minneapolis,KMSP,2026-12-23,less,,10.0,0.0,0.01,0.99,1.0,min,24.0,1,1.97,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTMIN,KXLOWTMIN-26DEC23-B16.5,Low temperature Minneapolis,KMSP,2026-12-23,between,16.0,17.0,0.38,0.5,0.5,0.62,min,24.0,1,1.97,real_measured,0.0002,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTMIN,KXLOWTMIN-26DEC23-B14.5,Low temperature Minneapolis,KMSP,2026-12-23,between,14.0,15.0,0.12,0.24,0.76,0.88,min,24.0,1,1.97,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTMIN,KXLOWTMIN-26DEC23-B12.5,Low temperature Minneapolis,KMSP,2026-12-23,between,12.0,13.0,0.01,0.02,0.98,0.99,min,24.0,1,1.97,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTMIN,KXLOWTMIN-26DEC23-B10.5,Low temperature Minneapolis,KMSP,2026-12-23,between,10.0,11.0,0.0,0.01,0.99,1.0,min,24.0,1,1.97,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTMIN,KXLOWTMIN-26DEC22-T35,Low temperature Minneapolis,KMSP,2026-12-22,greater,35.0,,0.0,0.03,0.97,1.0,min,36.0,0,1.96,real_measured,0.6949,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTMIN,KXLOWTMIN-26DEC22-T28,Low temperature Minneapolis,KMSP,2026-12-22,less,,28.0,0.0,0.01,0.99,1.0,min,36.0,0,1.96,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTMIN,KXLOWTMIN-26DEC22-B34.5,Low temperature Minneapolis,KMSP,2026-12-22,between,34.0,35.0,0.18,0.19,0.81,0.82,min,36.0,0,1.96,real_measured,0.1511,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTMIN,KXLOWTMIN-26DEC22-B32.5,Low temperature Minneapolis,KMSP,2026-12-22,between,32.0,33.0,0.64,0.65,0.35,0.36,min,36.0,0,1.96,real_measured,0.0424,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTMIN,KXLOWTMIN-26DEC22-B30.5,Low temperature Minneapolis,KMSP,2026-12-22,between,30.0,31.0,0.08,0.14,0.86,0.92,min,36.0,0,1.96,real_measured,0.0043,estimated,2026-12-22T22:01:58.021399+00:00
+KXLOWTMIN,KXLOWTMIN-26DEC22-B28.5,Low temperature Minneapolis,KMSP,2026-12-22,between,28.0,29.0,0.01,0.02,0.98,0.99,min,36.0,0,1.96,real_measured,0.0002,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTDAL,KXHIGHTDAL-26DEC23-T65,Dallas Maximum Temperature,KDFW,2026-12-23,greater,65.0,,0.0,0.01,0.99,1.0,max,45.0,1,1.97,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTDAL,KXHIGHTDAL-26DEC23-T58,Dallas Maximum Temperature,KDFW,2026-12-23,less,,58.0,0.07,0.09,0.91,0.93,max,45.0,1,1.97,real_measured,1.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTDAL,KXHIGHTDAL-26DEC23-B64.5,Dallas Maximum Temperature,KDFW,2026-12-23,between,64.0,65.0,0.09,0.1,0.9,0.91,max,45.0,1,1.97,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTDAL,KXHIGHTDAL-26DEC23-B62.5,Dallas Maximum Temperature,KDFW,2026-12-23,between,62.0,63.0,0.24,0.25,0.75,0.76,max,45.0,1,1.97,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTDAL,KXHIGHTDAL-26DEC23-B60.5,Dallas Maximum Temperature,KDFW,2026-12-23,between,60.0,61.0,0.4,0.42,0.58,0.6,max,45.0,1,1.97,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTDAL,KXHIGHTDAL-26DEC23-B58.5,Dallas Maximum Temperature,KDFW,2026-12-23,between,58.0,59.0,0.09,0.1,0.9,0.91,max,45.0,1,1.97,real_measured,0.0,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTDAL,KXHIGHTDAL-26DEC22-T75,Dallas Maximum Temperature,KDFW,2026-12-22,greater,75.0,,0.0,0.01,0.99,1.0,max,73.0,0,1.96,real_measured,0.154,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTDAL,KXHIGHTDAL-26DEC22-T68,Dallas Maximum Temperature,KDFW,2026-12-22,less,,68.0,0.0,0.01,0.99,1.0,max,73.0,0,1.96,real_measured,0.0054,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTDAL,KXHIGHTDAL-26DEC22-B74.5,Dallas Maximum Temperature,KDFW,2026-12-22,between,74.0,75.0,0.0,0.06,0.94,1.0,max,73.0,0,1.96,real_measured,0.1511,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTDAL,KXHIGHTDAL-26DEC22-B72.5,Dallas Maximum Temperature,KDFW,2026-12-22,between,72.0,73.0,0.95,0.98,0.02,0.05,max,73.0,0,1.96,real_measured,0.1949,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTDAL,KXHIGHTDAL-26DEC22-B70.5,Dallas Maximum Temperature,KDFW,2026-12-22,between,70.0,71.0,0.0,0.01,0.99,1.0,max,73.0,0,1.96,real_measured,0.0909,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTDAL,KXHIGHTDAL-26DEC22-B68.5,Dallas Maximum Temperature,KDFW,2026-12-22,between,68.0,69.0,0.0,0.01,0.99,1.0,max,73.0,0,1.96,real_measured,0.0153,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHCHI,KXHIGHCHI-26DEC23-T63,Highest temperature in Chicago,KMDW,2026-12-23,greater,63.0,,0.0,0.01,0.99,1.0,max,58.0,1,1.97,real_measured,0.0055,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHCHI,KXHIGHCHI-26DEC23-T56,Highest temperature in Chicago,KMDW,2026-12-23,less,,56.0,0.03,0.04,0.96,0.97,max,58.0,1,1.97,real_measured,0.1547,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHCHI,KXHIGHCHI-26DEC23-B62.5,Highest temperature in Chicago,KMDW,2026-12-23,between,62.0,63.0,0.01,0.02,0.98,0.99,max,58.0,1,1.97,real_measured,0.0155,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHCHI,KXHIGHCHI-26DEC23-B60.5,Highest temperature in Chicago,KMDW,2026-12-23,between,60.0,61.0,0.11,0.13,0.87,0.89,max,58.0,1,1.97,real_measured,0.091,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHCHI,KXHIGHCHI-26DEC23-B58.5,Highest temperature in Chicago,KMDW,2026-12-23,between,58.0,59.0,0.43,0.46,0.54,0.57,max,58.0,1,1.97,real_measured,0.1943,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHCHI,KXHIGHCHI-26DEC23-B56.5,Highest temperature in Chicago,KMDW,2026-12-23,between,56.0,57.0,0.41,0.42,0.58,0.59,max,58.0,1,1.97,real_measured,0.1509,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHCHI,KXHIGHCHI-26DEC22-T60,Highest temperature in Chicago,KMDW,2026-12-22,greater,60.0,,0.0,0.01,0.99,1.0,max,57.0,0,1.96,real_measured,0.0631,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHCHI,KXHIGHCHI-26DEC22-T53,Highest temperature in Chicago,KMDW,2026-12-22,less,,53.0,0.0,0.01,0.99,1.0,max,57.0,0,1.96,real_measured,0.0207,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHCHI,KXHIGHCHI-26DEC22-B59.5,Highest temperature in Chicago,KMDW,2026-12-22,between,59.0,60.0,0.02,0.03,0.97,0.98,max,57.0,0,1.96,real_measured,0.0909,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHCHI,KXHIGHCHI-26DEC22-B57.5,Highest temperature in Chicago,KMDW,2026-12-22,between,57.0,58.0,0.95,0.97,0.03,0.05,max,57.0,0,1.96,real_measured,0.1949,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHCHI,KXHIGHCHI-26DEC22-B55.5,Highest temperature in Chicago,KMDW,2026-12-22,between,55.0,56.0,0.0,0.01,0.99,1.0,max,57.0,0,1.96,real_measured,0.1511,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHCHI,KXHIGHCHI-26DEC22-B53.5,Highest temperature in Chicago,KMDW,2026-12-22,between,53.0,54.0,0.0,0.01,0.99,1.0,max,57.0,0,1.96,real_measured,0.0424,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSEA,KXHIGHTSEA-26DEC23-T47,Seattle Maximum Temperature Daily,KSEA,2026-12-23,greater,47.0,,0.02,0.03,0.97,0.98,max,42.0,1,1.97,real_measured,0.0055,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSEA,KXHIGHTSEA-26DEC23-T40,Seattle Maximum Temperature Daily,KSEA,2026-12-23,less,,40.0,0.0,0.01,0.99,1.0,max,42.0,1,1.97,real_measured,0.1547,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSEA,KXHIGHTSEA-26DEC23-B46.5,Seattle Maximum Temperature Daily,KSEA,2026-12-23,between,46.0,47.0,0.2,0.24,0.76,0.8,max,42.0,1,1.97,real_measured,0.0155,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSEA,KXHIGHTSEA-26DEC23-B44.5,Seattle Maximum Temperature Daily,KSEA,2026-12-23,between,44.0,45.0,0.47,0.5,0.5,0.53,max,42.0,1,1.97,real_measured,0.091,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSEA,KXHIGHTSEA-26DEC23-B42.5,Seattle Maximum Temperature Daily,KSEA,2026-12-23,between,42.0,43.0,0.22,0.26,0.74,0.78,max,42.0,1,1.97,real_measured,0.1943,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSEA,KXHIGHTSEA-26DEC23-B40.5,Seattle Maximum Temperature Daily,KSEA,2026-12-23,between,40.0,41.0,0.03,0.04,0.96,0.97,max,42.0,1,1.97,real_measured,0.1509,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSEA,KXHIGHTSEA-26DEC22-T40,Seattle Maximum Temperature Daily,KSEA,2026-12-22,greater,40.0,,0.0,0.01,0.99,1.0,max,36.0,0,1.96,real_measured,0.0207,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSEA,KXHIGHTSEA-26DEC22-T33,Seattle Maximum Temperature Daily,KSEA,2026-12-22,less,,33.0,0.0,0.01,0.99,1.0,max,36.0,0,1.96,real_measured,0.0631,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSEA,KXHIGHTSEA-26DEC22-B39.5,Seattle Maximum Temperature Daily,KSEA,2026-12-22,between,39.0,40.0,0.05,0.08,0.92,0.95,max,36.0,0,1.96,real_measured,0.0424,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSEA,KXHIGHTSEA-26DEC22-B37.5,Seattle Maximum Temperature Daily,KSEA,2026-12-22,between,37.0,38.0,0.92,0.93,0.07,0.08,max,36.0,0,1.96,real_measured,0.1511,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSEA,KXHIGHTSEA-26DEC22-B35.5,Seattle Maximum Temperature Daily,KSEA,2026-12-22,between,35.0,36.0,0.0,0.01,0.99,1.0,max,36.0,0,1.96,real_measured,0.1949,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSEA,KXHIGHTSEA-26DEC22-B33.5,Seattle Maximum Temperature Daily,KSEA,2026-12-22,between,33.0,34.0,0.0,0.01,0.99,1.0,max,36.0,0,1.96,real_measured,0.0909,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSDF,KXHIGHTSDF-26DEC23-T70,HIGHEST Temperature Louisville,KSDF,2026-12-23,greater,70.0,,0.0,0.01,0.99,1.0,max,66.0,1,1.97,real_measured,0.021,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSDF,KXHIGHTSDF-26DEC23-T63,HIGHEST Temperature Louisville,KSDF,2026-12-23,less,,63.0,0.14,0.23,0.77,0.86,max,66.0,1,1.97,real_measured,0.0637,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSDF,KXHIGHTSDF-26DEC23-B69.5,HIGHEST Temperature Louisville,KSDF,2026-12-23,between,69.0,70.0,0.02,0.03,0.97,0.98,max,66.0,1,1.97,real_measured,0.0426,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSDF,KXHIGHTSDF-26DEC23-B67.5,HIGHEST Temperature Louisville,KSDF,2026-12-23,between,67.0,68.0,0.09,0.22,0.78,0.91,max,66.0,1,1.97,real_measured,0.1509,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSDF,KXHIGHTSDF-26DEC23-B65.5,HIGHEST Temperature Louisville,KSDF,2026-12-23,between,65.0,66.0,0.3,0.41,0.59,0.7,max,66.0,1,1.97,real_measured,0.1943,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSDF,KXHIGHTSDF-26DEC23-B63.5,HIGHEST Temperature Louisville,KSDF,2026-12-23,between,63.0,64.0,0.3,0.37,0.63,0.7,max,66.0,1,1.97,real_measured,0.091,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSDF,KXHIGHTSDF-26DEC22-T67,HIGHEST Temperature Louisville,KSDF,2026-12-22,greater,67.0,,0.0,0.01,0.99,1.0,max,63.0,0,1.96,real_measured,0.0207,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSDF,KXHIGHTSDF-26DEC22-T60,HIGHEST Temperature Louisville,KSDF,2026-12-22,less,,60.0,0.0,0.01,0.99,1.0,max,63.0,0,1.96,real_measured,0.0631,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSDF,KXHIGHTSDF-26DEC22-B66.5,HIGHEST Temperature Louisville,KSDF,2026-12-22,between,66.0,67.0,0.0,0.01,0.99,1.0,max,63.0,0,1.96,real_measured,0.0424,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSDF,KXHIGHTSDF-26DEC22-B64.5,HIGHEST Temperature Louisville,KSDF,2026-12-22,between,64.0,65.0,0.99,1.0,0.0,0.01,max,63.0,0,1.96,real_measured,0.1511,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSDF,KXHIGHTSDF-26DEC22-B62.5,HIGHEST Temperature Louisville,KSDF,2026-12-22,between,62.0,63.0,0.0,0.01,0.99,1.0,max,63.0,0,1.96,real_measured,0.1949,estimated,2026-12-22T22:01:58.021399+00:00
+KXHIGHTSDF,KXHIGHTSDF-26DEC22-B60.5,HIGHEST Temperature Louisville,KSDF,2026-12-22,between,60.0,61.0,0.0,0.01,0.99,1.0,max,63.0,0,1.96,real_measured,0.0909,estimated,2026-12-22T22:01:58.021399+00:00
