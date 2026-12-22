@@ -1,11 +1,11 @@
-# Props Pipeline Digest -- 2026-12-22T11:52:22Z
+# Props Pipeline Digest -- 2026-12-22T19:31:42Z
 
 ## Run summary
-- DraftKings ingestion: 688 rows across 8 events (OK)
+- DraftKings ingestion: 694 rows across 8 events (OK)
 - FanDuel ingestion: 0 rows (OK)
-- BetMGM ingestion (via Rotowire): 215 rows (OK)
-- Estimation: 903 rows written (from 903 ingested rows) -- status breakdown: {'estimated': 497, 'unsupported_market_first_scorer': 271, 'no_player_match': 85, 'unsupported_stat_type': 43, 'insufficient_history': 7}
-- CLV logging: 23 newly flagged, 0 newly closed, 77 still open (2388 total ever logged)
+- BetMGM ingestion (via Rotowire): 531 rows (OK)
+- Estimation: 1225 rows written (from 1225 ingested rows) -- status breakdown: {'estimated': 626, 'unsupported_market_first_scorer': 366, 'unsupported_stat_type': 131, 'no_player_match': 93, 'insufficient_history': 8, 'no_line_value': 1}
+- CLV logging: 2 newly flagged, 0 newly closed, 79 still open (2390 total ever logged)
 
 ## Currently open flags
 Sizing is a manual step (`sizing_engine.py props size`, Session 6.4) -- this table is what to scan to pick a flag worth sizing. `implied_prob_includes_field_vig` matters here more than for the other tracks: a row still reporting True carries a real, separate uncertainty (Session 6.4's `PROPS_FIELD_VIG_UNRESOLVED_MULTIPLIER` dampener) that a bigger raw edge number does not describe.
@@ -88,4 +88,6 @@ Sizing is a manual step (`sizing_engine.py props size`, Session 6.4) -- this tab
 | draftkings|399215848|0QA399215848#2412528869_13L88808Q1-886948434Q20 | draftkings | Jawhar Jordan | Anytime TD Scorer | over | 0.253 | 0.2128 | 0.0402 | False | 2026-12-21T05:59:53Z |
 | draftkings|399212766|0QA399212766#2412497284_13L88808Q1-1231088963Q20 | draftkings | Xavier Smith | 2+ TDs | over | 0.0462 | 0.0066 | 0.0396 | False | 2026-12-21T05:59:53Z |
 | draftkings|399217715|0QA399217715#2412519041_13L88808Q1266242460Q20 | draftkings | Zavion Thomas | Anytime TD Scorer | over | 0.1535 | 0.1176 | 0.0359 | False | 2026-12-21T05:59:53Z |
+| draftkings|399217715|0QA399217715#2412536395_13L88808Q1-135035926Q20 | draftkings | MarShawn Lloyd | Anytime TD Scorer | over | 0.1393 | 0.1053 | 0.034 | False | 2026-12-22T19:31:57Z |
+| draftkings|399337041|0QA399337041#2413203199_13L88808Q1-115201972Q20 | draftkings | Van Jefferson | Anytime TD Scorer | over | 0.116 | 0.0833 | 0.0327 | False | 2026-12-22T19:31:57Z |
 | draftkings|399206054|0QA399206054#2412459592_13L88808Q1158576549Q20 | draftkings | Joe Burrow | 2+ TDs | over | 0.0521 | 0.0217 | 0.0303 | False | 2026-12-22T11:52:36Z |
