@@ -1,10 +1,10 @@
-# Props Pipeline Digest -- 2026-12-23T00:38:41Z
+# Props Pipeline Digest -- 2026-12-23T11:43:48Z
 
 ## Run summary
-- DraftKings ingestion: 690 rows across 8 events (OK)
+- DraftKings ingestion: 696 rows across 8 events (OK)
 - FanDuel ingestion: 0 rows (OK)
-- BetMGM ingestion (via Rotowire): 758 rows (OK)
-- Estimation: 1448 rows written (from 1448 ingested rows) -- status breakdown: {'estimated': 729, 'unsupported_market_first_scorer': 400, 'unsupported_stat_type': 208, 'no_player_match': 102, 'insufficient_history': 8, 'no_line_value': 1}
+- BetMGM ingestion (via Rotowire): 907 rows (OK)
+- Estimation: 1603 rows written (from 1603 ingested rows) -- status breakdown: {'estimated': 806, 'unsupported_market_first_scorer': 470, 'unsupported_stat_type': 214, 'no_player_match': 102, 'insufficient_history': 10, 'no_line_value': 1}
 - CLV logging: 0 newly flagged, 0 newly closed, 78 still open (2390 total ever logged)
 
 ## Currently open flags
