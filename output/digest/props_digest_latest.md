@@ -1,11 +1,11 @@
-# Props Pipeline Digest -- 2026-12-23T11:43:48Z
+# Props Pipeline Digest -- 2026-12-23T19:12:38Z
 
 ## Run summary
-- DraftKings ingestion: 696 rows across 8 events (OK)
+- DraftKings ingestion: 693 rows across 8 events (OK)
 - FanDuel ingestion: 0 rows (OK)
-- BetMGM ingestion (via Rotowire): 907 rows (OK)
-- Estimation: 1603 rows written (from 1603 ingested rows) -- status breakdown: {'estimated': 806, 'unsupported_market_first_scorer': 470, 'unsupported_stat_type': 214, 'no_player_match': 102, 'insufficient_history': 10, 'no_line_value': 1}
-- CLV logging: 0 newly flagged, 0 newly closed, 78 still open (2390 total ever logged)
+- BetMGM ingestion (via Rotowire): 1139 rows (OK)
+- Estimation: 1832 rows written (from 1832 ingested rows) -- status breakdown: {'estimated': 877, 'unsupported_market_first_scorer': 522, 'unsupported_stat_type': 323, 'no_player_match': 100, 'insufficient_history': 9, 'no_line_value': 1}
+- CLV logging: 0 newly flagged, 0 newly closed, 77 still open (2390 total ever logged)
 
 ## Currently open flags
 Sizing is a manual step (`sizing_engine.py props size`, Session 6.4) -- this table is what to scan to pick a flag worth sizing. `implied_prob_includes_field_vig` matters here more than for the other tracks: a row still reporting True carries a real, separate uncertainty (Session 6.4's `PROPS_FIELD_VIG_UNRESOLVED_MULTIPLIER` dampener) that a bigger raw edge number does not describe.
@@ -44,7 +44,6 @@ Sizing is a manual step (`sizing_engine.py props size`, Session 6.4) -- this tab
 | draftkings|399213965|0QA399213965#2412504252_13L88808Q12079458734Q20 | draftkings | Khalil Shakir | Anytime TD Scorer | over | 0.4189 | 0.303 | 0.1159 | False | 2026-12-21T05:59:53Z |
 | draftkings|399206004|0QA399206004#2412459410_13L88808Q1219777051Q20 | draftkings | Joe Burrow | Anytime TD Scorer | over | 0.3048 | 0.1905 | 0.1143 | False | 2026-12-22T11:52:36Z |
 | draftkings|399212766|0QA399212766#2412496801_13L88808Q1-1758481335Q20 | draftkings | Cooper Kupp | 2+ TDs | over | 0.1266 | 0.0196 | 0.107 | False | 2026-12-21T05:59:53Z |
-| draftkings|399215848|0QA399215848#2412580195_13L88808Q11627968604Q20 | draftkings | Darius Cooper | Anytime TD Scorer | over | 0.2719 | 0.1667 | 0.1052 | False | 2026-12-21T05:59:53Z |
 | draftkings|399206004|0QA399206004#2412459447_13L88808Q11974991558Q20 | draftkings | Colbie Young | Anytime TD Scorer | over | 0.2156 | 0.1111 | 0.1045 | False | 2026-12-22T11:52:36Z |
 | draftkings|399337041|0QA399337041#2413203192_13L88808Q1-908966819Q20 | draftkings | Antonio Williams | Anytime TD Scorer | over | 0.3023 | 0.2 | 0.1023 | False | 2026-12-22T11:52:36Z |
 | draftkings|399213965|0QA399213965#2412503904_13L88808Q1-1283460656Q20 | draftkings | Troy Franklin | Anytime TD Scorer | over | 0.1922 | 0.0909 | 0.1013 | False | 2026-12-21T05:59:53Z |
