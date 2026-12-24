@@ -1,9 +1,9 @@
-# Pipeline Digest -- 2026-12-24T00:13:43Z
+# Pipeline Digest -- 2026-12-24T11:23:43Z
 
 ## Run summary
-- Ingestion: 52746 rows (PrizePicks OK, Underdog OK)
-- Estimation: 52746 rows estimated (from 52746 ingested props)
-- CLV logging: 47 newly flagged, 0 newly closed, 57 still open (112938 total ever logged)
+- Ingestion: 34922 rows (PrizePicks OK, Underdog OK)
+- Estimation: 34922 rows estimated (from 34922 ingested props)
+- CLV logging: 6 newly flagged, 0 newly closed, 61 still open (112944 total ever logged)
 
 ## Currently open flags
 Sizing is a manual step (sizing_engine.py, Session 2.6) -- this table is what to scan to pick a pair worth sizing.
@@ -14,6 +14,7 @@ Sizing is a manual step (sizing_engine.py, Session 2.6) -- this table is what to
 | prizepicks|18388162 | prizepicks | Brock Purdy | Pass Yards | under | 0.279688769629871 | 2026-12-22T11:27:52Z | 2026-12-27T16:25:00.000-05:00 |
 | prizepicks|18471675 | prizepicks | Tank Bigsby | Rec Targets | under | 0.25200897784084064 | 2026-12-24T00:22:20Z | 2026-12-24T20:15:00.000-05:00 |
 | prizepicks|18388164 | prizepicks | Dak Prescott | Pass Yards | under | 0.24545513418421694 | 2026-12-22T11:27:52Z | 2026-12-27T20:20:00.000-05:00 |
+| prizepicks|18421420 | prizepicks | Geno Smith | INT | under | 0.21724534010295027 | 2026-12-24T11:30:28Z | 2026-12-27T13:00:00.000-05:00 |
 | prizepicks|18388166 | prizepicks | Jared Goff | Pass Yards | under | 0.2154696385647451 | 2026-12-22T11:27:52Z | 2026-12-28T20:15:00.000-05:00 |
 | prizepicks|18423439 | prizepicks | Jonathan Taylor | Rec Targets | under | 0.20803616345737297 | 2026-12-24T00:22:20Z | 2026-12-26T16:30:00.000-05:00 |
 | prizepicks|18467645 | prizepicks | Tank Bigsby | Recs | under | 0.2002537432928796 | 2026-12-24T00:22:20Z | 2026-12-24T20:15:00.000-05:00 |
@@ -21,6 +22,7 @@ Sizing is a manual step (sizing_engine.py, Session 2.6) -- this table is what to
 | prizepicks|18466976 | prizepicks | Anthony Richardson Sr. | Pass+Rush+Rec TDs | under | 0.1985395047287023 | 2026-12-24T00:22:20Z | 2026-12-26T16:30:00.000-05:00 |
 | prizepicks|18388154 | prizepicks | Kirk Cousins | Pass Yards | under | 0.19609399077275502 | 2026-12-22T11:27:52Z | 2026-12-26T20:00:00.000-05:00 |
 | prizepicks|18471671 | prizepicks | Konata Mumpfield | Rec Targets | under | 0.1485397048055791 | 2026-12-24T00:22:20Z | 2026-12-25T20:15:00.000-05:00 |
+| prizepicks|18438458 | prizepicks | Spencer Rattler | Pass TDs | under | 0.1425317477521032 | 2026-12-24T11:30:28Z | 2026-12-27T13:00:00.000-05:00 |
 | prizepicks|18423260 | prizepicks | Rome Odunze | Rec Targets | under | 0.1410902573143481 | 2026-12-24T00:22:20Z | 2026-12-25T13:00:00.000-05:00 |
 | prizepicks|18388550 | prizepicks | Ladd McConkey | Rec Yards | under | 0.1350897236254316 | 2026-12-22T11:27:52Z | 2026-12-27T13:00:00.000-05:00 |
 | prizepicks|18423448 | prizepicks | Jordan Addison | Rec Targets | under | 0.12628648520216068 | 2026-12-24T00:22:20Z | 2026-12-26T20:00:00.000-05:00 |
@@ -35,6 +37,7 @@ Sizing is a manual step (sizing_engine.py, Session 2.6) -- this table is what to
 | prizepicks|18423265 | prizepicks | Khalil Shakir | Rec Targets | under | 0.09342539395676852 | 2026-12-24T00:22:20Z | 2026-12-25T16:30:00.000-05:00 |
 | prizepicks|18471273 | prizepicks | Jared Goff | Pass TDs | under | 0.0857349621297826 | 2026-12-24T00:22:20Z | 2026-12-28T20:15:00.000-05:00 |
 | prizepicks|18419741 | prizepicks | Travis Kelce | Recs | under | 0.07317818211556626 | 2026-12-24T00:22:20Z | 2026-12-27T16:25:00.000-05:00 |
+| prizepicks|18392288 | prizepicks | Jonathan Taylor | Recs | under | 0.0725641084330595 | 2026-12-24T11:30:28Z | 2026-12-26T16:30:00.000-05:00 |
 | prizepicks|18471269 | prizepicks | Shedeur Sanders | Pass TDs | under | 0.0721863729598381 | 2026-12-24T00:22:20Z | 2026-12-27T13:00:00.000-05:00 |
 | prizepicks|18423890 | prizepicks | Noah Gray | Rec Targets | under | 0.0714812042231836 | 2026-12-24T00:22:20Z | 2026-12-27T16:25:00.000-05:00 |
 | prizepicks|18471271 | prizepicks | Malik Willis | Pass TDs | under | 0.06797451067835802 | 2026-12-24T00:22:20Z | 2026-12-27T13:00:00.000-05:00 |
@@ -46,10 +49,12 @@ Sizing is a manual step (sizing_engine.py, Session 2.6) -- this table is what to
 | prizepicks|18402215 | prizepicks | Harrison Wallace III | Recs | under | 0.05730749451907191 | 2026-12-24T00:22:20Z | 2026-12-27T13:00:00.000-05:00 |
 | prizepicks|18422660 | prizepicks | Marvin Harrison Jr. | Rec Targets | under | 0.055972370584022935 | 2026-12-24T00:22:20Z | 2026-12-24T20:15:00.000-05:00 |
 | prizepicks|18471669 | prizepicks | Max Klare | Rec Targets | under | 0.05491169118230943 | 2026-12-24T00:22:20Z | 2026-12-25T20:15:00.000-05:00 |
+| prizepicks|18393783 | prizepicks | Bryce Young | INT | under | 0.05458815611500101 | 2026-12-24T11:30:28Z | 2026-12-27T13:00:00.000-05:00 |
 | prizepicks|18471267 | prizepicks | Anthony Richardson Sr. | Pass TDs | under | 0.054481952774833475 | 2026-12-24T00:22:20Z | 2026-12-26T16:30:00.000-05:00 |
 | prizepicks|18423283 | prizepicks | Jack Endries | Rec Targets | under | 0.05373295526382771 | 2026-12-24T00:22:20Z | 2026-12-26T16:30:00.000-05:00 |
+| prizepicks|18386447 | prizepicks | Colby Parkinson | Recs | under | 0.052627543100927654 | 2026-12-24T11:30:28Z | 2026-12-25T20:15:00.000-05:00 |
 | prizepicks|18423450 | prizepicks | T.J. Hockenson | Rec Targets | under | 0.052455155539522624 | 2026-12-24T00:22:20Z | 2026-12-26T20:00:00.000-05:00 |
-| prizepicks|18388417 | prizepicks | Christian McCaffrey | Rush Yards | under | 0.051343740786006786 | 2026-12-22T11:27:52Z | 2026-12-27T16:25:00.000-05:00 |
+| prizepicks|18389752 | prizepicks | Chris Bell | Recs | under | 0.04921341944580371 | 2026-12-24T11:30:28Z | 2026-12-27T13:00:00.000-05:00 |
 | prizepicks|18423905 | prizepicks | Jahmyr Gibbs | Rec Targets | under | 0.048656297121448144 | 2026-12-24T00:22:20Z | 2026-12-28T20:15:00.000-05:00 |
 | prizepicks|18423442 | prizepicks | Antonio Williams | Rec Targets | under | 0.047926088911377396 | 2026-12-24T00:22:20Z | 2026-12-26T20:00:00.000-05:00 |
 | prizepicks|18465624 | prizepicks | Bernd Leno | Goalie Saves | under | 0.047577399967945966 | 2026-12-24T00:22:20Z | 2026-12-26T10:00:00.000-05:00 |
@@ -66,4 +71,3 @@ Sizing is a manual step (sizing_engine.py, Session 2.6) -- this table is what to
 | prizepicks|18388545 | prizepicks | T.J. Hockenson | Rec Yards | under | 0.03263343286904119 | 2026-12-22T11:27:52Z | 2026-12-26T20:00:00.000-05:00 |
 | prizepicks|18471272 | prizepicks | Tommy DeVito | Pass TDs | under | 0.030963566128152764 | 2026-12-24T00:22:20Z | 2026-12-27T13:00:00.000-05:00 |
 | prizepicks|18423443 | prizepicks | Chig Okonkwo | Rec Targets | under | 0.030364717029640942 | 2026-12-24T00:22:20Z | 2026-12-26T20:00:00.000-05:00 |
-| prizepicks|18422665 | prizepicks | Christian Watson | Rec Targets | under | 0.0300478452991797 | 2026-12-24T00:22:20Z | 2026-12-25T13:00:00.000-05:00 |
