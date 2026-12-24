@@ -1,33 +1,69 @@
-# Pipeline Digest -- 2026-12-22T19:12:50Z
+# Pipeline Digest -- 2026-12-24T00:13:43Z
 
 ## Run summary
-- Ingestion: 39395 rows (PrizePicks OK, Underdog OK)
-- Estimation: 39395 rows estimated (from 39395 ingested props)
-- CLV logging: 0 newly flagged, 0 newly closed, 21 still open (112891 total ever logged)
+- Ingestion: 52746 rows (PrizePicks OK, Underdog OK)
+- Estimation: 52746 rows estimated (from 52746 ingested props)
+- CLV logging: 47 newly flagged, 0 newly closed, 57 still open (112938 total ever logged)
 
 ## Currently open flags
 Sizing is a manual step (sizing_engine.py, Session 2.6) -- this table is what to scan to pick a pair worth sizing.
 
 | flag_id | platform | player_name | stat_type | flagged_side | first_flagged_edge | first_flagged_at | game_start_time |
 |---|---|---|---|---|---|---|---|
-| prizepicks|18388157 | prizepicks | Justin Herbert | Pass Yards | under | 0.35094246505677495 | 2026-12-22T11:27:52Z | 2026-12-27T13:00:00.000-05:00 |
-| prizepicks|18388161 | prizepicks | Fernando Mendoza | Pass Yards | under | 0.35094246505677495 | 2026-12-22T11:27:52Z | 2026-12-27T16:05:00.000-05:00 |
-| prizepicks|18388158 | prizepicks | Malik Willis | Pass Yards | under | 0.3225663688794176 | 2026-12-22T11:27:52Z | 2026-12-27T13:00:00.000-05:00 |
+| prizepicks|18423449 | prizepicks | Justin Jefferson | Rec Targets | under | 0.35094246505677495 | 2026-12-24T00:22:20Z | 2026-12-26T20:00:00.000-05:00 |
 | prizepicks|18388162 | prizepicks | Brock Purdy | Pass Yards | under | 0.279688769629871 | 2026-12-22T11:27:52Z | 2026-12-27T16:25:00.000-05:00 |
+| prizepicks|18471675 | prizepicks | Tank Bigsby | Rec Targets | under | 0.25200897784084064 | 2026-12-24T00:22:20Z | 2026-12-24T20:15:00.000-05:00 |
 | prizepicks|18388164 | prizepicks | Dak Prescott | Pass Yards | under | 0.24545513418421694 | 2026-12-22T11:27:52Z | 2026-12-27T20:20:00.000-05:00 |
 | prizepicks|18388166 | prizepicks | Jared Goff | Pass Yards | under | 0.2154696385647451 | 2026-12-22T11:27:52Z | 2026-12-28T20:15:00.000-05:00 |
-| prizepicks|18388151 | prizepicks | Joe Burrow | Pass Yards | under | 0.2060236962738098 | 2026-12-22T11:27:52Z | 2026-12-26T16:30:00.000-05:00 |
+| prizepicks|18423439 | prizepicks | Jonathan Taylor | Rec Targets | under | 0.20803616345737297 | 2026-12-24T00:22:20Z | 2026-12-26T16:30:00.000-05:00 |
+| prizepicks|18467645 | prizepicks | Tank Bigsby | Recs | under | 0.2002537432928796 | 2026-12-24T00:22:20Z | 2026-12-24T20:15:00.000-05:00 |
 | prizepicks|18388156 | prizepicks | Geno Smith | Pass Yards | under | 0.19900656764255154 | 2026-12-22T11:27:52Z | 2026-12-27T13:00:00.000-05:00 |
+| prizepicks|18466976 | prizepicks | Anthony Richardson Sr. | Pass+Rush+Rec TDs | under | 0.1985395047287023 | 2026-12-24T00:22:20Z | 2026-12-26T16:30:00.000-05:00 |
 | prizepicks|18388154 | prizepicks | Kirk Cousins | Pass Yards | under | 0.19609399077275502 | 2026-12-22T11:27:52Z | 2026-12-26T20:00:00.000-05:00 |
-| prizepicks|18388409 | prizepicks | Sean Tucker | Rush Yards | under | 0.1955763715090405 | 2026-12-22T11:27:52Z | 2026-12-27T13:00:00.000-05:00 |
+| prizepicks|18471671 | prizepicks | Konata Mumpfield | Rec Targets | under | 0.1485397048055791 | 2026-12-24T00:22:20Z | 2026-12-25T20:15:00.000-05:00 |
+| prizepicks|18423260 | prizepicks | Rome Odunze | Rec Targets | under | 0.1410902573143481 | 2026-12-24T00:22:20Z | 2026-12-25T13:00:00.000-05:00 |
 | prizepicks|18388550 | prizepicks | Ladd McConkey | Rec Yards | under | 0.1350897236254316 | 2026-12-22T11:27:52Z | 2026-12-27T13:00:00.000-05:00 |
+| prizepicks|18423448 | prizepicks | Jordan Addison | Rec Targets | under | 0.12628648520216068 | 2026-12-24T00:22:20Z | 2026-12-26T20:00:00.000-05:00 |
+| prizepicks|18445307 | prizepicks | Ladd McConkey | Recs | under | 0.12489101698896676 | 2026-12-24T00:22:20Z | 2026-12-27T13:00:00.000-05:00 |
+| prizepicks|18422666 | prizepicks | Jonnu Smith | Rec Targets | under | 0.12230637330868777 | 2026-12-24T00:22:20Z | 2026-12-25T13:00:00.000-05:00 |
 | prizepicks|18388554 | prizepicks | Trey McBride | Rec Yards | under | 0.1164467614395257 | 2026-12-22T11:27:52Z | 2026-12-27T13:00:00.000-05:00 |
-| prizepicks|18388412 | prizepicks | Omarion Hampton | Rush Yards | under | 0.10452289949166182 | 2026-12-22T11:27:52Z | 2026-12-27T13:00:00.000-05:00 |
-| prizepicks|18388557 | prizepicks | Brock Bowers | Rec Yards | under | 0.07353372675819592 | 2026-12-22T11:27:52Z | 2026-12-27T16:05:00.000-05:00 |
-| prizepicks|18386406 | prizepicks | Alex Taylor | Recs | under | 0.056013269474556315 | 2026-12-22T11:27:52Z | 2026-12-22T17:00:00.000-05:00 |
+| prizepicks|18423895 | prizepicks | Mike Evans | Rec Targets | under | 0.11566165352682589 | 2026-12-24T00:22:20Z | 2026-12-27T16:25:00.000-05:00 |
+| prizepicks|18419546 | prizepicks | George Kittle | Recs | under | 0.1069565384201756 | 2026-12-24T00:22:20Z | 2026-12-27T16:25:00.000-05:00 |
+| prizepicks|18447315 | prizepicks | London Humphreys | Recs | over | 0.10666526240833096 | 2026-12-24T00:22:20Z | 2027-01-01T16:00:00.000-05:00 |
+| prizepicks|18423437 | prizepicks | Anthony Gould | Rec Targets | under | 0.103187871021312 | 2026-12-24T00:22:20Z | 2026-12-26T16:30:00.000-05:00 |
+| prizepicks|18423873 | prizepicks | Zay Flowers | Rec Targets | under | 0.09971964006844436 | 2026-12-24T00:22:20Z | 2026-12-27T13:00:00.000-05:00 |
+| prizepicks|18423265 | prizepicks | Khalil Shakir | Rec Targets | under | 0.09342539395676852 | 2026-12-24T00:22:20Z | 2026-12-25T16:30:00.000-05:00 |
+| prizepicks|18471273 | prizepicks | Jared Goff | Pass TDs | under | 0.0857349621297826 | 2026-12-24T00:22:20Z | 2026-12-28T20:15:00.000-05:00 |
+| prizepicks|18419741 | prizepicks | Travis Kelce | Recs | under | 0.07317818211556626 | 2026-12-24T00:22:20Z | 2026-12-27T16:25:00.000-05:00 |
+| prizepicks|18471269 | prizepicks | Shedeur Sanders | Pass TDs | under | 0.0721863729598381 | 2026-12-24T00:22:20Z | 2026-12-27T13:00:00.000-05:00 |
+| prizepicks|18423890 | prizepicks | Noah Gray | Rec Targets | under | 0.0714812042231836 | 2026-12-24T00:22:20Z | 2026-12-27T16:25:00.000-05:00 |
+| prizepicks|18471271 | prizepicks | Malik Willis | Pass TDs | under | 0.06797451067835802 | 2026-12-24T00:22:20Z | 2026-12-27T13:00:00.000-05:00 |
+| prizepicks|18423892 | prizepicks | Travis Kelce | Rec Targets | under | 0.0660350359317523 | 2026-12-24T00:22:20Z | 2026-12-27T16:25:00.000-05:00 |
+| prizepicks|18423263 | prizepicks | DJ Moore | Rec Targets | under | 0.06538309919496554 | 2026-12-24T00:22:20Z | 2026-12-25T16:30:00.000-05:00 |
+| prizepicks|18358679 | prizepicks | Rome Odunze | Recs | under | 0.06239836750024186 | 2026-12-24T00:22:20Z | 2026-12-25T13:00:00.000-05:00 |
+| prizepicks|18471666 | prizepicks | Colby Parkinson | Rec Targets | under | 0.058502195092362985 | 2026-12-24T00:22:20Z | 2026-12-25T20:15:00.000-05:00 |
+| prizepicks|18423440 | prizepicks | Laquon Treadwell | Rec Targets | under | 0.058501654251719604 | 2026-12-24T00:22:20Z | 2026-12-26T16:30:00.000-05:00 |
+| prizepicks|18402215 | prizepicks | Harrison Wallace III | Recs | under | 0.05730749451907191 | 2026-12-24T00:22:20Z | 2026-12-27T13:00:00.000-05:00 |
+| prizepicks|18422660 | prizepicks | Marvin Harrison Jr. | Rec Targets | under | 0.055972370584022935 | 2026-12-24T00:22:20Z | 2026-12-24T20:15:00.000-05:00 |
+| prizepicks|18471669 | prizepicks | Max Klare | Rec Targets | under | 0.05491169118230943 | 2026-12-24T00:22:20Z | 2026-12-25T20:15:00.000-05:00 |
+| prizepicks|18471267 | prizepicks | Anthony Richardson Sr. | Pass TDs | under | 0.054481952774833475 | 2026-12-24T00:22:20Z | 2026-12-26T16:30:00.000-05:00 |
+| prizepicks|18423283 | prizepicks | Jack Endries | Rec Targets | under | 0.05373295526382771 | 2026-12-24T00:22:20Z | 2026-12-26T16:30:00.000-05:00 |
+| prizepicks|18423450 | prizepicks | T.J. Hockenson | Rec Targets | under | 0.052455155539522624 | 2026-12-24T00:22:20Z | 2026-12-26T20:00:00.000-05:00 |
 | prizepicks|18388417 | prizepicks | Christian McCaffrey | Rush Yards | under | 0.051343740786006786 | 2026-12-22T11:27:52Z | 2026-12-27T16:25:00.000-05:00 |
-| prizepicks|18388555 | prizepicks | Harrison Wallace III | Rec Yards | under | 0.04398091483112232 | 2026-12-22T11:27:52Z | 2026-12-27T13:00:00.000-05:00 |
-| prizepicks|18407588 | prizepicks | Kam Davis | Rush Atts | under | 0.04348406616120115 | 2026-12-22T11:27:52Z | 2026-12-23T21:00:00.000-05:00 |
-| prizepicks|18388415 | prizepicks | Tony Pollard | Rush Yards | under | 0.0425921841008704 | 2026-12-22T11:27:52Z | 2026-12-27T16:05:00.000-05:00 |
+| prizepicks|18423905 | prizepicks | Jahmyr Gibbs | Rec Targets | under | 0.048656297121448144 | 2026-12-24T00:22:20Z | 2026-12-28T20:15:00.000-05:00 |
+| prizepicks|18423442 | prizepicks | Antonio Williams | Rec Targets | under | 0.047926088911377396 | 2026-12-24T00:22:20Z | 2026-12-26T20:00:00.000-05:00 |
+| prizepicks|18465624 | prizepicks | Bernd Leno | Goalie Saves | under | 0.047577399967945966 | 2026-12-24T00:22:20Z | 2026-12-26T10:00:00.000-05:00 |
+| prizepicks|18422668 | prizepicks | Josh Jacobs | Rec Targets | under | 0.04717055284095839 | 2026-12-24T00:22:20Z | 2026-12-25T13:00:00.000-05:00 |
+| prizepicks|18378559 | prizepicks | Christian Watson | Recs | under | 0.047041857996508285 | 2026-12-24T00:22:20Z | 2026-12-25T13:00:00.000-05:00 |
+| prizepicks|18423879 | prizepicks | KC Concepcion Jr. | Rec Targets | under | 0.043379653017815545 | 2026-12-24T00:22:20Z | 2026-12-27T13:00:00.000-05:00 |
+| prizepicks|18423876 | prizepicks | Tetairoa McMillan | Rec Targets | under | 0.040978527319537994 | 2026-12-24T00:22:20Z | 2026-12-27T13:00:00.000-05:00 |
 | prizepicks|18388539 | prizepicks | Ja'Marr Chase | Rec Yards | under | 0.04044024795137757 | 2026-12-22T11:27:52Z | 2026-12-26T16:30:00.000-05:00 |
+| prizepicks|18422667 | prizepicks | Matthew Golden | Rec Targets | under | 0.0376150908655537 | 2026-12-24T00:22:20Z | 2026-12-25T13:00:00.000-05:00 |
+| prizepicks|18423259 | prizepicks | Luther Burden III | Rec Targets | under | 0.03722100685473728 | 2026-12-24T00:22:20Z | 2026-12-25T13:00:00.000-05:00 |
+| prizepicks|18423445 | prizepicks | Stefon Diggs | Rec Targets | under | 0.0358514314318773 | 2026-12-24T00:22:20Z | 2026-12-26T20:00:00.000-05:00 |
+| prizepicks|18421481 | prizepicks | Garrett Wilson | Recs | under | 0.03524820212188895 | 2026-12-24T00:22:20Z | 2026-12-27T13:00:00.000-05:00 |
+| prizepicks|18461481 | prizepicks | Makai Lemon | Rec Targets | under | 0.03380742038631557 | 2026-12-24T00:22:20Z | 2026-12-24T20:15:00.000-05:00 |
 | prizepicks|18388545 | prizepicks | T.J. Hockenson | Rec Yards | under | 0.03263343286904119 | 2026-12-22T11:27:52Z | 2026-12-26T20:00:00.000-05:00 |
+| prizepicks|18471272 | prizepicks | Tommy DeVito | Pass TDs | under | 0.030963566128152764 | 2026-12-24T00:22:20Z | 2026-12-27T13:00:00.000-05:00 |
+| prizepicks|18423443 | prizepicks | Chig Okonkwo | Rec Targets | under | 0.030364717029640942 | 2026-12-24T00:22:20Z | 2026-12-26T20:00:00.000-05:00 |
+| prizepicks|18422665 | prizepicks | Christian Watson | Rec Targets | under | 0.0300478452991797 | 2026-12-24T00:22:20Z | 2026-12-25T13:00:00.000-05:00 |
