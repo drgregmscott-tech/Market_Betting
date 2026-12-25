@@ -1,18 +1,17 @@
-# Props Pipeline Digest -- 2026-12-24T11:48:03Z
+# Props Pipeline Digest -- 2026-12-25T00:27:38Z
 
 ## Run summary
-- DraftKings ingestion: 690 rows across 8 events (OK)
+- DraftKings ingestion: 689 rows across 8 events (OK)
 - FanDuel ingestion: 0 rows (OK)
-- BetMGM ingestion (via Rotowire): 1205 rows (OK)
-- Estimation: 1895 rows written (from 1895 ingested rows) -- status breakdown: {'estimated': 900, 'unsupported_market_first_scorer': 520, 'unsupported_stat_type': 368, 'no_player_match': 97, 'insufficient_history': 9, 'no_line_value': 1}
-- CLV logging: 18 newly flagged, 0 newly closed, 87 still open (2408 total ever logged)
+- BetMGM ingestion (via Rotowire): 1218 rows (OK)
+- Estimation: 1907 rows written (from 1907 ingested rows) -- status breakdown: {'estimated': 884, 'unsupported_market_first_scorer': 514, 'unsupported_stat_type': 391, 'no_player_match': 108, 'insufficient_history': 9, 'no_line_value': 1}
+- CLV logging: 1 newly flagged, 0 newly closed, 85 still open (2409 total ever logged)
 
 ## Currently open flags
 Sizing is a manual step (`sizing_engine.py props size`, Session 6.4) -- this table is what to scan to pick a flag worth sizing. `implied_prob_includes_field_vig` matters here more than for the other tracks: a row still reporting True carries a real, separate uncertainty (Session 6.4's `PROPS_FIELD_VIG_UNRESOLVED_MULTIPLIER` dampener) that a bigger raw edge number does not describe.
 
 | flag_id | platform | player_name | stat_type | flagged_side | first_flagged_model_prob | first_flagged_market_price | first_flagged_edge | implied_prob_includes_field_vig | first_flagged_at |
 |---|---|---|---|---|---|---|---|---|---|
-| betmgm|recs|17916 | betmgm | Jawhar Jordan | recs | over | 1.0 | 0.3528 | 0.6472 | False | 2026-12-24T11:48:17Z |
 | betmgm|recs|19278 | betmgm | Max Klare | recs | over | 1.0 | 0.3887 | 0.6113 | False | 2026-12-24T11:48:17Z |
 | draftkings|399215848|0QA399215848#2412528872_13L88808Q1401138925Q20 | draftkings | Kayshon Boutte | Anytime TD Scorer | over | 0.4084 | 0.0588 | 0.3496 | False | 2026-12-21T05:59:53Z |
 | betmgm|recs|16705 | betmgm | Tank Bigsby | recs | over | 0.9506 | 0.6203 | 0.3303 | False | 2026-12-24T11:48:17Z |
@@ -85,12 +84,11 @@ Sizing is a manual step (`sizing_engine.py props size`, Session 6.4) -- this tab
 | draftkings|399206004|0QA399206004#2412459480_13L88808Q1-409986828Q20 | draftkings | Drew Sample | Anytime TD Scorer | over | 0.1402 | 0.0952 | 0.045 | False | 2026-12-22T11:52:36Z |
 | draftkings|399215848|0QA399215848#2412510406_13L88808Q1-1444150535Q20 | draftkings | Xavier Hutchinson | Anytime TD Scorer | over | 0.235 | 0.1905 | 0.0445 | False | 2026-12-21T18:03:07Z |
 | draftkings|399496200|0QA399496200#2414131550_13L88808Q1938922925Q20 | draftkings | Omar Cooper Jr. | Anytime TD Scorer | over | 0.2341 | 0.1905 | 0.0436 | False | 2026-12-24T11:48:17Z |
-| draftkings|399213965|0QA399213965#2412511169_13L88808Q11235745545Q20 | draftkings | Keleki Latu | Anytime TD Scorer | over | 0.0819 | 0.0385 | 0.0434 | False | 2026-12-21T05:59:53Z |
 | draftkings|399429860|0QA399429860#2413731242_13L88808Q11402568200Q20 | draftkings | Pat Freiermuth | Anytime TD Scorer | over | 0.2953 | 0.2532 | 0.0421 | False | 2026-12-22T11:52:36Z |
 | draftkings|399214336|0QA399214336#2412504238_13L88808Q1503159412Q20 | draftkings | James Cook | 2+ TDs | over | 0.2459 | 0.2041 | 0.0418 | False | 2026-12-21T05:59:53Z |
 | draftkings|399215950|0QA399215950#2412510620_13L88808Q1-1332651400Q20 | draftkings | Marvin Harrison Jr. | 2+ TDs | over | 0.0661 | 0.0244 | 0.0417 | False | 2026-12-21T05:59:53Z |
-| draftkings|399215848|0QA399215848#2412528869_13L88808Q1-886948434Q20 | draftkings | Jawhar Jordan | Anytime TD Scorer | over | 0.253 | 0.2128 | 0.0402 | False | 2026-12-21T05:59:53Z |
 | draftkings|399212766|0QA399212766#2412497284_13L88808Q1-1231088963Q20 | draftkings | Xavier Smith | 2+ TDs | over | 0.0462 | 0.0066 | 0.0396 | False | 2026-12-21T05:59:53Z |
+| draftkings|399337041|0QA399337041#2413203190_13L88808Q1468752164Q20 | draftkings | Austin Ekeler | Anytime TD Scorer | over | 0.1567 | 0.1176 | 0.0391 | False | 2026-12-25T00:27:52Z |
 | draftkings|399496749|0QA399496749#2414133365_13L88808Q11740203848Q20 | draftkings | Hunter Henry | 2+ TDs | over | 0.0664 | 0.0278 | 0.0386 | False | 2026-12-24T11:48:17Z |
 | draftkings|399496200|0QA399496200#2414132396_13L88808Q1-349638135Q20 | draftkings | Romeo Doubs | Anytime TD Scorer | over | 0.2028 | 0.1667 | 0.0361 | False | 2026-12-24T11:48:17Z |
 | draftkings|399217715|0QA399217715#2412519041_13L88808Q1266242460Q20 | draftkings | Zavion Thomas | Anytime TD Scorer | over | 0.1535 | 0.1176 | 0.0359 | False | 2026-12-21T05:59:53Z |
