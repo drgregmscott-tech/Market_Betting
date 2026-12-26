@@ -1,17 +1,18 @@
-# Props Pipeline Digest -- 2026-12-26T06:22:40Z
+# Props Pipeline Digest -- 2026-12-26T15:03:31Z
 
 ## Run summary
 - DraftKings ingestion: 687 rows across 8 events (OK)
 - FanDuel ingestion: 0 rows (OK)
-- BetMGM ingestion (via Rotowire): 854 rows (OK)
-- Estimation: 1541 rows written (from 1541 ingested rows) -- status breakdown: {'estimated': 727, 'unsupported_market_first_scorer': 427, 'unsupported_stat_type': 273, 'no_player_match': 107, 'insufficient_history': 6, 'no_line_value': 1}
-- CLV logging: 15 newly flagged, 0 newly closed, 58 still open (2433 total ever logged)
+- BetMGM ingestion (via Rotowire): 921 rows (OK)
+- Estimation: 1608 rows written (from 1608 ingested rows) -- status breakdown: {'estimated': 750, 'unsupported_market_first_scorer': 438, 'unsupported_stat_type': 304, 'no_player_match': 109, 'insufficient_history': 6, 'no_line_value': 1}
+- CLV logging: 1 newly flagged, 0 newly closed, 59 still open (2434 total ever logged)
 
 ## Currently open flags
 Sizing is a manual step (`sizing_engine.py props size`, Session 6.4) -- this table is what to scan to pick a flag worth sizing. `implied_prob_includes_field_vig` matters here more than for the other tracks: a row still reporting True carries a real, separate uncertainty (Session 6.4's `PROPS_FIELD_VIG_UNRESOLVED_MULTIPLIER` dampener) that a bigger raw edge number does not describe.
 
 | flag_id | platform | player_name | stat_type | flagged_side | first_flagged_model_prob | first_flagged_market_price | first_flagged_edge | implied_prob_includes_field_vig | first_flagged_at |
 |---|---|---|---|---|---|---|---|---|---|
+| betmgm|recs|20040 | betmgm | Jaden Bradley | recs | over | 1.0 | 0.3528 | 0.6472 | False | 2026-12-26T15:03:45Z |
 | betmgm|recs|19310 | betmgm | Elijah Sarratt | recs | over | 0.9821 | 0.3887 | 0.5934 | False | 2026-12-26T06:22:55Z |
 | draftkings|399424008|0QA399424008#2413687385_13L88808Q1-554609962Q20 | draftkings | Reggie Virgil | Anytime TD Scorer | over | 0.5157 | 0.1739 | 0.3418 | False | 2026-12-26T06:22:55Z |
 | draftkings|399339348|0QA399339348#2413211619_13L88808Q1-286456608Q20 | draftkings | Raheim Sanders | Anytime TD Scorer | over | 0.4466 | 0.1176 | 0.3289 | False | 2026-12-25T11:42:38Z |
