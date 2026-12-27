@@ -1,11 +1,11 @@
-# Props Pipeline Digest -- 2026-12-27T06:07:07Z
+# Props Pipeline Digest -- 2026-12-27T15:32:04Z
 
 ## Run summary
-- DraftKings ingestion: 710 rows across 8 events (OK)
+- DraftKings ingestion: 714 rows across 8 events (OK)
 - FanDuel ingestion: 0 rows (OK)
-- BetMGM ingestion (via Rotowire): 818 rows (OK)
-- Estimation: 1528 rows written (from 1528 ingested rows) -- status breakdown: {'estimated': 715, 'unsupported_market_first_scorer': 412, 'unsupported_stat_type': 278, 'no_player_match': 110, 'insufficient_history': 13}
-- CLV logging: 16 newly flagged, 0 newly closed, 60 still open (2451 total ever logged)
+- BetMGM ingestion (via Rotowire): 845 rows (OK)
+- Estimation: 1559 rows written (from 1559 ingested rows) -- status breakdown: {'estimated': 727, 'unsupported_market_first_scorer': 414, 'unsupported_stat_type': 289, 'no_player_match': 114, 'insufficient_history': 15}
+- CLV logging: 3 newly flagged, 0 newly closed, 63 still open (2454 total ever logged)
 
 ## Currently open flags
 Sizing is a manual step (`sizing_engine.py props size`, Session 6.4) -- this table is what to scan to pick a flag worth sizing. `implied_prob_includes_field_vig` matters here more than for the other tracks: a row still reporting True carries a real, separate uncertainty (Session 6.4's `PROPS_FIELD_VIG_UNRESOLVED_MULTIPLIER` dampener) that a bigger raw edge number does not describe.
@@ -13,8 +13,10 @@ Sizing is a manual step (`sizing_engine.py props size`, Session 6.4) -- this tab
 | flag_id | platform | player_name | stat_type | flagged_side | first_flagged_model_prob | first_flagged_market_price | first_flagged_edge | implied_prob_includes_field_vig | first_flagged_at |
 |---|---|---|---|---|---|---|---|---|---|
 | betmgm|recs|19310 | betmgm | Elijah Sarratt | recs | over | 0.9821 | 0.3887 | 0.5934 | False | 2026-12-26T06:22:55Z |
+| betmgm|recs|15376 | betmgm | Chris Blair | recs | over | 1.0 | 0.4653 | 0.5347 | False | 2026-12-27T15:32:19Z |
 | draftkings|399424008|0QA399424008#2413687385_13L88808Q1-554609962Q20 | draftkings | Reggie Virgil | Anytime TD Scorer | over | 0.5157 | 0.1739 | 0.3418 | False | 2026-12-26T06:22:55Z |
 | draftkings|399339348|0QA399339348#2413211619_13L88808Q1-286456608Q20 | draftkings | Raheim Sanders | Anytime TD Scorer | over | 0.4466 | 0.1176 | 0.3289 | False | 2026-12-25T11:42:38Z |
+| betmgm|recs|16728 | betmgm | Sean Tucker | recs | over | 0.9393 | 0.6456 | 0.2936 | False | 2026-12-27T15:32:19Z |
 | draftkings|399482645|0QA399482645#2414072057_13L88808Q11061966518Q20 | draftkings | Kyle Juszczyk | Anytime TD Scorer | over | 0.3935 | 0.1 | 0.2935 | False | 2026-12-27T06:07:23Z |
 | draftkings|399430037|0QA399430037#2413732178_13L88808Q1-2084365438Q20 | draftkings | Chuba Hubbard | 2+ TDs | over | 0.4954 | 0.25 | 0.2454 | False | 2026-12-22T11:52:36Z |
 | draftkings|399482645|0QA399482645#2414071839_13L88808Q1-2099105975Q20 | draftkings | George Kittle | Anytime TD Scorer | over | 0.6066 | 0.4082 | 0.1984 | False | 2026-12-27T06:07:23Z |
@@ -72,3 +74,4 @@ Sizing is a manual step (`sizing_engine.py props size`, Session 6.4) -- this tab
 | draftkings|399496200|0QA399496200#2414132396_13L88808Q1-349638135Q20 | draftkings | Romeo Doubs | Anytime TD Scorer | over | 0.2028 | 0.1667 | 0.0361 | False | 2026-12-24T11:48:17Z |
 | draftkings|399211127|0QA399211127#2412489616_13L88808Q1-1664922884Q20 | draftkings | Baker Mayfield | Anytime TD Scorer | over | 0.1738 | 0.1429 | 0.0309 | False | 2026-12-26T06:22:55Z |
 | draftkings|399496749|0QA399496749#2414132472_13L88808Q1260682907Q20 | draftkings | Adonai Mitchell | 2+ TDs | over | 0.055 | 0.0244 | 0.0306 | False | 2026-12-24T11:48:17Z |
+| draftkings|399482915|0QA399482915#2414071673_13L88808Q1-1442390665Q20 | draftkings | Christian McCaffrey | 2+ TDs | over | 0.2577 | 0.2273 | 0.0304 | False | 2026-12-27T15:32:19Z |
