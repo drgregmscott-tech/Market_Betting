@@ -1,18 +1,18 @@
-# Props Pipeline Digest -- 2026-12-31T06:57:02Z
+# Props Pipeline Digest -- 2026-12-31T16:36:10Z
 
 ## Run summary
-- DraftKings ingestion: 681 rows across 8 events (OK)
+- DraftKings ingestion: 683 rows across 8 events (OK)
 - FanDuel ingestion: 0 rows (OK)
-- BetMGM ingestion (via Rotowire): 1130 rows (OK)
-- Estimation: 1811 rows written (from 1811 ingested rows) -- status breakdown: {'estimated': 863, 'unsupported_market_first_scorer': 537, 'unsupported_stat_type': 309, 'no_player_match': 86, 'insufficient_history': 15, 'no_line_value': 1}
-- CLV logging: 5 newly flagged, 0 newly closed, 83 still open (2548 total ever logged)
+- BetMGM ingestion (via Rotowire): 1174 rows (OK)
+- Estimation: 1857 rows written (from 1857 ingested rows) -- status breakdown: {'estimated': 879, 'unsupported_market_first_scorer': 535, 'unsupported_stat_type': 340, 'no_player_match': 87, 'insufficient_history': 15, 'no_line_value': 1}
+- CLV logging: 1 newly flagged, 0 newly closed, 83 still open (2549 total ever logged)
 
 ## Currently open flags
 Sizing is a manual step (`sizing_engine.py props size`, Session 6.4) -- this table is what to scan to pick a flag worth sizing. `implied_prob_includes_field_vig` matters here more than for the other tracks: a row still reporting True carries a real, separate uncertainty (Session 6.4's `PROPS_FIELD_VIG_UNRESOLVED_MULTIPLIER` dampener) that a bigger raw edge number does not describe.
 
 | flag_id | platform | player_name | stat_type | flagged_side | first_flagged_model_prob | first_flagged_market_price | first_flagged_edge | implied_prob_includes_field_vig | first_flagged_at |
 |---|---|---|---|---|---|---|---|---|---|
-| betmgm|recs|19349 | betmgm | Tanner Koziol | recs | over | 1.0 | 0.5347 | 0.4653 | False | 2026-12-31T06:57:16Z |
+| betmgm|recs|17788 | betmgm | Audric Estime | recs | over | 1.0 | 0.4653 | 0.5347 | False | 2026-12-31T16:36:25Z |
 | draftkings|400383144|0QA400383144#2418605257_13L88808Q11137102484Q20 | draftkings | Chris Rodriguez Jr. | Anytime TD Scorer | over | 0.3495 | 0.1111 | 0.2384 | False | 2026-12-29T03:07:29Z |
 | draftkings|400455684|0QA400455684#2418992800_13L88808Q1-286456608Q20 | draftkings | Raheim Sanders | Anytime TD Scorer | over | 0.3781 | 0.1538 | 0.2243 | False | 2026-12-30T06:57:09Z |
 | draftkings|400363674|0QA400363674#2418489141_13L88808Q1202378433Q20 | draftkings | Elijah Sarratt | Anytime TD Scorer | over | 0.3198 | 0.1 | 0.2198 | False | 2026-12-28T07:04:52Z |
