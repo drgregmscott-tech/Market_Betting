@@ -1,11 +1,11 @@
-# Props Pipeline Digest -- 2027-01-01T22:23:42Z
+# Props Pipeline Digest -- 2027-01-02T06:54:14Z
 
 ## Run summary
-- DraftKings ingestion: 665 rows across 8 events (OK)
+- DraftKings ingestion: 670 rows across 8 events (OK)
 - FanDuel ingestion: 0 rows (OK)
-- BetMGM ingestion (via Rotowire): 1136 rows (OK)
-- Estimation: 1801 rows written (from 1801 ingested rows) -- status breakdown: {'estimated': 848, 'unsupported_market_first_scorer': 493, 'unsupported_stat_type': 368, 'no_player_match': 82, 'insufficient_history': 9, 'no_line_value': 1}
-- CLV logging: 3 newly flagged, 0 newly closed, 71 still open (2558 total ever logged)
+- BetMGM ingestion (via Rotowire): 1193 rows (OK)
+- Estimation: 1863 rows written (from 1863 ingested rows) -- status breakdown: {'estimated': 861, 'unsupported_market_first_scorer': 501, 'unsupported_stat_type': 404, 'no_player_match': 85, 'insufficient_history': 11, 'no_line_value': 1}
+- CLV logging: 2 newly flagged, 0 newly closed, 73 still open (2560 total ever logged)
 
 ## Currently open flags
 Sizing is a manual step (`sizing_engine.py props size`, Session 6.4) -- this table is what to scan to pick a flag worth sizing. `implied_prob_includes_field_vig` matters here more than for the other tracks: a row still reporting True carries a real, separate uncertainty (Session 6.4's `PROPS_FIELD_VIG_UNRESOLVED_MULTIPLIER` dampener) that a bigger raw edge number does not describe.
@@ -68,6 +68,7 @@ Sizing is a manual step (`sizing_engine.py props size`, Session 6.4) -- this tab
 | draftkings|400457455|0QA400457455#2419000511_13L88808Q1372601323Q20 | draftkings | Tommy Tremble | 2+ TDs | over | 0.0979 | 0.0435 | 0.0544 | False | 2026-12-28T19:19:01Z |
 | draftkings|400444671|0QA400444671#2418940808_13L88808Q12045592832Q20 | draftkings | Kaytron Allen | Anytime TD Scorer | over | 0.1948 | 0.1429 | 0.0519 | False | 2026-12-30T06:57:09Z |
 | draftkings|400457365|0QA400457365#2419000235_13L88808Q1747326893Q20 | draftkings | Jonathon Brooks | Anytime TD Scorer | over | 0.1675 | 0.1176 | 0.0499 | False | 2026-12-28T19:19:01Z |
+| draftkings|400455684|0QA400455684#2418993041_13L88808Q1-1720506042Q20 | draftkings | Jonathan Taylor | Anytime TD Scorer | over | 0.5484 | 0.5 | 0.0484 | False | 2027-01-02T06:54:28Z |
 | draftkings|400444570|0QA400444570#2418940271_13L88808Q1-1360222472Q20 | draftkings | Khalil Shakir | 2+ TDs | over | 0.1308 | 0.0833 | 0.0474 | False | 2026-12-30T06:57:09Z |
 | draftkings|400441148|0QA400441148#2418919137_13L88808Q180415155Q20 | draftkings | Garrett Wilson | 2+ TDs | over | 0.0838 | 0.0385 | 0.0453 | False | 2026-12-29T22:20:14Z |
 | draftkings|400383186|0QA400383186#2418605198_13L88808Q18505281Q20 | draftkings | Antonio Williams | 2+ TDs | over | 0.0883 | 0.0435 | 0.0449 | False | 2026-12-29T03:07:29Z |
@@ -80,6 +81,7 @@ Sizing is a manual step (`sizing_engine.py props size`, Session 6.4) -- this tab
 | draftkings|400383186|0QA400383186#2418605209_13L88808Q1739390840Q20 | draftkings | Jacory Croskey-Merritt | 2+ TDs | over | 0.1329 | 0.1 | 0.0329 | False | 2027-01-01T01:32:22Z |
 | draftkings|400380729|0QA400380729#2418592013_13L88808Q1-1158159522Q20 | draftkings | Kimani Vidal | Anytime TD Scorer | over | 0.0952 | 0.0625 | 0.0327 | False | 2027-01-01T22:23:57Z |
 | draftkings|400455684|0QA400455684#2418992744_13L88808Q1526503198Q20 | draftkings | Jerry Jeudy | Anytime TD Scorer | over | 0.1575 | 0.125 | 0.0325 | False | 2026-12-30T06:57:09Z |
+| draftkings|400381410|0QA400381410#2418594075_13L88808Q124659976Q20 | draftkings | Quentin Johnston | 2+ TDs | over | 0.0568 | 0.0244 | 0.0324 | False | 2027-01-02T06:54:28Z |
 | draftkings|400383144|0QA400383144#2418605298_13L88808Q11678347508Q20 | draftkings | Ben Sinnott | Anytime TD Scorer | over | 0.1232 | 0.0909 | 0.0322 | False | 2026-12-29T22:20:14Z |
 | draftkings|400383186|0QA400383186#2418604883_13L88808Q1163343434Q20 | draftkings | Bhayshul Tuten | 2+ TDs | over | 0.214 | 0.1818 | 0.0322 | False | 2026-12-29T22:20:14Z |
 | draftkings|400455684|0QA400455684#2418993080_13L88808Q1-297522584Q20 | draftkings | Tyler Warren | Anytime TD Scorer | over | 0.2802 | 0.25 | 0.0302 | False | 2026-12-30T06:57:09Z |
